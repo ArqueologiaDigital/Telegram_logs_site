@@ -1,0 +1,27 @@
+[2026-11-28 07:19:02] Shideravan: Vazaram o GDK do Xbox Series X/S
+[2026-11-28 07:21:15] Shideravan: É interessante como isso foi acontecer justamente quando tem vários projetos brigando para ver quem será o primeiro a fazer um port para PC do GTA VI 🤔
+[2026-11-28 07:24:57] Shideravan: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-11/42809.jpg
+[2026-11-28 11:25:54] Leão de Chácara: [message deleted on 2026-11-28 11:30 by Leão de Chácara]
+[2026-11-28 11:30:57] Leão de Chácara: [message deleted on 2026-11-28 11:31 by Leão de Chácara]
+[2026-11-28 11:41:29] Felipe "Juca" Sanches: Acabou de me cair a ficha de que os stickers são meio que uma releitura moderna dos cliparts!
+[2026-11-28 11:42:15] Felipe "Juca" Sanches: [message deleted on 2026-11-28 11:42 by Felipe "Juca" Sanches]
+[2026-11-28 11:56:20] Felipe "Juca" Sanches: gif: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-11/42814-happy-halloween-day-greetings.mp4
+[2026-11-28 13:55:47] Shideravan: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-11/42815.jpg
+[2026-11-28 13:55:47] Shideravan: Chocolate do Garoa na Gambiconf 🍫
+[2026-11-28 15:08:49] Pedro de Medeiros 👾: Microsoft tem seu próprio PIX? 😛
+[2026-11-28 15:15:28] RicBit: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-11/42817.jpg
+[2026-11-28 15:15:28] RicBit: 512kb de vram mas na pratica eu só consigo usar uns 60%, o resto fica vazio
+[2026-11-28 15:15:37] Pablo Vasques Bravo-Villalba: Fiquei surpreso também 😝
+[2026-11-28 15:16:09] RicBit: pra usar o espaco atras de cada strip eu teria que quebrar o sprite em duas partes, mas aí são dois comandos do vdp e o overhead é maior que o ganho de usar mais vram.
+[2026-11-28 15:18:43] Pedro de Medeiros 👾: Uma tartaruga é feita de quantos sprites?
+[2026-11-28 15:18:56] Pedro de Medeiros 👾: Parece... 5.
+[2026-11-28 15:19:12] RicBit: o maior é um frame do donatello que tem 23 sprites
+[2026-11-28 15:19:28] RicBit: mas como eu coloco sequencialmente na vram, copio os 23 sprites com um comando só
+[2026-11-28 15:19:42] RicBit: (sprites são 16x16)
+[2026-11-28 15:19:53] Pedro de Medeiros 👾: [message deleted on 2026-11-28 15:20 by Pedro de Medeiros 👾]
+[2026-11-28 15:20:01] RicBit: isso
+[2026-11-28 15:21:49] RicBit: de vez em quando aparece sprite pequeno que consegue preencher o espaco, tipo shuriken
+[2026-11-28 15:21:52] RicBit: mas é raro
+[2026-11-28 18:06:48] Leão de Chácara: [message deleted on 2026-11-28 18:07 by Leão de Chácara]
+[2026-11-28 18:07:02] user 1657334900: [message deleted on 2026-11-28 18:07 by Leão de Chácara]
+[2026-11-28 18:07:05] Leão de Chácara: [message deleted on 2026-11-28 18:07 by Leão de Chácara]

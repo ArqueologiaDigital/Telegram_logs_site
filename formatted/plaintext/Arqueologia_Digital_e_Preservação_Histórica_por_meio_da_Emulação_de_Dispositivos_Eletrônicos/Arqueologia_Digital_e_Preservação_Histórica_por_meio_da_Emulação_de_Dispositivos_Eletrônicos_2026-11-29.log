@@ -1,0 +1,7 @@
+[2026-11-29 00:11:35] RicBit: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-11/42832.jpg
+[2026-11-29 00:11:35] RicBit: eu nao entendia porque a bombinha 16x16 deixava o jogo lento. é porque cada frame da bombinha comia um slice inteiro do cache level 1. damn, vou colocar todos os frames num slice só e vai ficar mais rapido
+[2026-11-29 00:12:08] RicBit: 4 slices com bombinha, e inimigos de duas cores diferentes, nao é a toa que estava lento
+[2026-11-29 00:17:31] RicBit: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-11/42834.jpg
+[2026-11-29 00:17:31] RicBit: a cena inteira
+[2026-11-29 00:24:56] Shideravan: Gambiconf fenomenal!
+[2026-11-29 00:25:15] Shideravan: Só vou dizer isso, quem não foi tá perdendo
