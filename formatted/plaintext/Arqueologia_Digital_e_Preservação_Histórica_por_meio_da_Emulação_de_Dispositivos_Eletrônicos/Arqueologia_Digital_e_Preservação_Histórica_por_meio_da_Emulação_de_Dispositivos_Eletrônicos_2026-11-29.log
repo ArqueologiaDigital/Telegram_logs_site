@@ -5,3 +5,37 @@
 [2026-11-29 00:17:31] RicBit: a cena inteira
 [2026-11-29 00:24:56] Shideravan: Gambiconf fenomenal!
 [2026-11-29 00:25:15] Shideravan: Só vou dizer isso, quem não foi tá perdendo
+[2026-11-29 08:33:56] L.: Queria ter ido, mas as costas não deixaram :(
+[2026-11-29 09:46:10] L.: https://www.youtube.com/watch?v=7oqlMRPkilg <— coisas inusitadas feitas com o hypercard!
+[2026-11-29 11:05:59] Jecel Assumpcao Jr: para quem quiser ver o que perdeu - https://www.youtube.com/@gambiconf/streams
+[2026-11-29 12:03:58] L.: https://github.com/abedegno/borland-reborn
+
+Descompilação dos compiladores da Borland pra DOS
+[2026-11-29 12:40:07] Pablo Vasques Bravo-Villalba: Reborland? 😇
+[2026-11-29 13:46:06] Guilherme Ranoya: In 1982, David Horne coded “Chess in 1K” for the @sinclair_research_ltd ZX-81, published in “Your Computer” magazine for manual typing.  Shout out to my GenZ partners if you typed code from monthly magazines into your computer back then.  Today, AI setup a Z81 HTML emulator and used Horne’s original code.  Three.js added some 2026 dazzle to a fun memory for me.  1982 - 2026.
+
+Play it here:  https://patrickh50.github.io/ZX81_Chess_In_1K/
+[2026-11-29 16:13:37] Ismael Carvalho: acho que o roque tá meio estranho, ou eu fui meio lerdo, mas não consegui fazer
+[2026-11-29 18:40:48] Robson França: Pronto, dei uma revisada, e está aí o emulador de TRS Color em 4k!
+https://github.com/robsonfr/Cepecdbr
+[2026-11-29 18:47:12] L.: Como é PE, dá pra usar parte do stub do MZ que só é rodada em MS-DOS pra outra coisa (aquela que imprime "esse programa não roda em modo ms-dos"), se precisar de espaço
+[2026-11-29 19:42:17] Felipe "Juca" Sanches: https://github.com/mamedev/mame/pull/17039
+[2026-11-29 20:11:54] L.: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-11/42847.jpg
+[2026-11-29 22:38:03] Felipe "Juca" Sanches: Isso me faz pensar sobre o que eu faria se eu ganhasse um desses... dá vontade de comer. Mas também dá vontade de guardar. O problema é que chocolate é difícil de guardar por 30 anos... qualquer vacilo derrete :-P
+[2026-11-29 22:39:58] Felipe "Juca" Sanches: Será que alguém coleciona os chocolates da Nestlé com desenhos de bichos em alto-relevo?
+[2026-11-29 22:40:54] Felipe "Juca" Sanches: https://pt.wikipedia.org/wiki/Surpresa_(chocolate)
+[2026-11-29 22:41:57] L.: Certeza que depois de 30 anos vai ter uma surpresa dentro mesmo
+[2026-11-29 22:51:25] Felipe "Juca" Sanches: Barbaridade! https://archive.org/details/nestle-surpresa-albuns/1983 - Animais de Todo Mundo/
+[2026-11-29 22:52:03] Felipe "Juca" Sanches: Eu não sei quem é Alessandro Nicoli de Mattos, mas... obrigado! :-D
+[2026-11-29 22:58:06] L.: Fico imaginando aquela cena do filme A Fantástica Fábrica de Chocolate com a galera comprando pallets de chocolate e com um time gigante abrindo todas as embalagens pra achar o tíquete dourado
+[2026-11-29 22:58:49] Felipe "Juca" Sanches: só pra completar o ROM-set!
+[2026-11-29 22:59:13] Felipe "Juca" Sanches: tá parecendo eu com os livros de Pense Bem...
+[2026-11-29 23:00:54] L.: Livro de Pense Bem é tipo uma ROM pra tua cabeça
+[2026-11-29 23:08:05] Felipe "Juca" Sanches: kkkk
+[2026-11-29 23:08:13] Felipe "Juca" Sanches: eu sempre pensei nisso
+[2026-11-29 23:08:33] Felipe "Juca" Sanches: vira e mexe eu penso em declarar os livros como softlist
+[2026-11-29 23:08:46] Felipe "Juca" Sanches: e implementar um renderizador de PDF
+[2026-11-29 23:09:13] Felipe "Juca" Sanches: e adicionar arquivos de metadados indicando o bounding box de cada pergunta em cada livro
+[2026-11-29 23:10:54] Felipe "Juca" Sanches: e fazer o layout navegar no livro dando zoom in e zoom out conforme vai avançando o indice das perguntas (extraído em runtime de posições de memória específicas do driver)
+[2026-11-29 23:11:45] Felipe "Juca" Sanches: nas primeiras vezes que tive essa ideia, desisti pois daria muito trabalho catalogar os bounding boxes
+[2026-11-29 23:11:56] Felipe "Juca" Sanches: mas hoje em dia com IA... resurge a ideia...
