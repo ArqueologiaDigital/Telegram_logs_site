@@ -4,18 +4,18 @@
   "from": "2026-11",
   "to": "2027-10",
   "period": "2026-11..2027-10",
-  "messages": 250,
+  "messages": 809,
   "in_progress": true,
-  "until": "2026-11-12",
-  "until_id": 42296,
-  "made": "2026-11-13",
+  "until": "2026-11-30",
+  "until_id": 42896,
+  "made": "2026-12-01",
   "model": "claude-opus-5-5 (workflow agents, inherited from the session)",
-  "workflow": "topics/workflow_increment.js stage year (run wf_93eac5c6-2ad)",
+  "workflow": "topics/workflow_increment.js stage year (run wf_35b4f3c4-d01)",
   "transcripts": "topics/transcript.py --chunks 2026-11..2026-11"
  },
  "chunks": [
   {
-   "overview": "A primeira quinzena de novembro de 2026 girou em torno do MSX turbo R e do V9990. RicBit consertou um turbo R e, ao testar no hardware real a versão de Ys III para V9990, achou um comportamento não documentado: no modo P1, os comandos do V9990 escrevem nos dois chips de VRAM ao mesmo tempo. Daí saíram vários PRs de correção para o openMSX. Felipe \"Juca\" Sanches corrigiu, com replay de entradas comparado a uma implementação de referência, o último bug da VM de Another World no teclado Technics KN7000 e passou aos ajustes finais. Também contou que o Claude identificou o kernel μITRON num sistema que Felipe investiga há cinco anos, e começou um backend LLVM para TLCS-900 baseado no kit de desenvolvimento da Toshiba. O grupo discutiu os atrasos nos lançamentos do MAME, a fila de 400 PRs sem revisão e propostas de automação no CI. Houve ainda a emulação do Consul 2717 no MAME, o jingle do caminhão de gás e sua versão em Z80, a escolha de nome para uma linguagem de programação com alvos retrô e links como o catálogo de CD-ROMs do Portal Digerati.",
+   "overview": "Em novembro de 2026 o grupo concentrou-se em desenvolvimento para MSX com o chip de vídeo V9990: RicBit depurou no hardware real o Ys3 que desenvolve, documentou comportamentos não documentados do V9990, enviou várias correções ao openMSX e publicou a primeira fase do port do TMNT de arcade para MSX turbo R, com longas conversas sobre trilha sonora (MSX-Audio, Moonsound) e uso de VRAM. Felipe \"Juca\" Sanches relatou avanços em projetos feitos com o Claude (a VM do Another World no KN7000, a identificação do kernel µITRON em um firmware, um backend LLVM para TLCS-900 a partir do devkit da Toshiba e a reimplementação do Pinball Dreams) e também mostrou uma réplica de mesa de pinball em miniatura e o Consul 2717 no MAME. Também anunciou a nova versão do site arqueologiadigital.org. O ritmo do MAME (lançamento atrasado, mais de 400 PRs sem revisão, propostas de CI e de limite de contribuições) gerou vários debates. Jecel Assumpcao Jr trouxe relatos históricos sobre o SISNE, a Scopus, os Unix brasileiros, o projeto SINDE/SOR do LSI-USP e a proteção das ROMs do Ego PC. Houve ainda lançamentos (emulador de TRS Color em 4 KB, jogo para Intellivision, emulador web de ZX Spectrum e, encaminhada por Felipe, uma continuação de The Dreadnaught Factor para MSX2), a GambiConf e a ideia de tratar os livros do Pense Bem como softlist no MAME.",
    "conversations": [
     {
      "first_id": 42020,
@@ -25,8 +25,8 @@
       42024,
       42045
      ],
-     "title": "Conserto do MSX turbo R de RicBit",
-     "summary": "RicBit relatou que, depois de deixar um programa BASIC rodando por uma hora, o flash cart de 2 MB voltou a funcionar no turbo R. A IDE do Carchano não funcionou. Sobre o cartucho V9990, que não tem ROM, RicBit observou que ?inp(&h66) não retornou 255, sinal de que a porta estava no barramento. RicBit mostrou as pilhas antigas da máquina, ainda da marca National, e o capacitor C10, que não estava estufado, e disse que ainda ia examiná-lo com o osciloscópio. Érico Andrei se perguntou se o Brasil seria hoje o país com mais exemplares do turbo R depois do Japão. Emerson BRANCORP2000 lembrou a capa da revista CPU MSX com um carro de Fórmula 1 falando do turbo R, e Felipe \"Juca\" Sanches citou uma capa antiga de revista que chamava o 486 DX4 de \"a Ferrari dos PCs\".",
+     "title": "Reparo do MSX turbo R de RicBit",
+     "summary": "RicBit deixou o turbo R rodando um programa em BASIC por uma hora e depois disso o flash cart de 2 MB funcionou (a IDE do Carchano não). Um teste com ?inp(&h66) não retornou 255, indicando que a porta do cartucho V9990 estava no barramento. RicBit também mostrou as pilhas antigas da máquina e o capacitor C10, que não estava estufado. Érico Andrei comentou que o turbo R foi o sonho de consumo de uma geração no Brasil, e Emerson BRANCORP2000 lembrou a capa da revista CPU MSX com um carro de F1 falando do turbo R.",
      "participants": [
       "RicBit",
       "Érico Andrei",
@@ -35,37 +35,37 @@
      ],
      "tags": [
       "MSX turbo R",
-      "V9990",
-      "restauração de hardware"
+      "reparo de hardware",
+      "V9990"
      ],
      "resources": [],
-     "weight": 2
+     "weight": 1
     },
     {
      "first_id": 42029,
      "last_id": 42047,
      "key_ids": [
       42030,
-      42033,
+      42034,
       42046
      ],
-     "title": "VM de Another World no KN7000: bug de shift right e acabamento",
-     "summary": "Felipe \"Juca\" Sanches jogou Another World inteiro na VM implementada para o teclado KN7000 e achou, perto do fim, um bug que impedia concluir o jogo. Para localizá-lo, o Claude gerou uma versão que registrava as entradas; Felipe usou a tela de códigos de fase para começar na fase problemática e jogou até o bug aparecer. O Claude então reproduziu esse log de entradas no MAME e na implementação de referência rustyworld, calculando checksums de todos os quadros e registrando as 256 variáveis da VM. O ponto de divergência levou a uma instrução de shift right implementada de forma errada; com a correção, Felipe conseguiu zerar o jogo. Depois vieram ajustes finais: tela preta nas transições de fase em vez da interface do KN7000, renderização num buffer de 384x240 em vez de 320x200 e um efeito estilo ambilight com truques de paleta nas áreas laterais da tela.",
+     "title": "Another World no KN7000: bug da VM corrigido por comparação com o rustyworld",
+     "summary": "Felipe \"Juca\" Sanches jogou até o fim a VM do Another World que roda no KN7000 e encontrou um bug que impedia terminar o jogo. O Claude gerou uma versão com log de entradas e reproduziu a partida no MAME e na implementação de referência rustyworld, comparando checksums de quadros e as 256 variáveis da VM, e localizou uma implementação errada de \"shift right\". Depois vieram ajustes: tela preta nas transições de fase, renderização em buffer de 384x240 em vez de 320x200 e um efeito \"ambilight\" com truques de paleta nas laterais da tela.",
      "participants": [
       "Felipe \"Juca\" Sanches"
      ],
      "tags": [
-      "Technics KN7000",
       "Another World",
+      "Technics KN7000",
       "MAME"
      ],
      "resources": [
       {
        "ref": "https://github.com/EdMcBane/rustyworld",
-       "what": "rustyworld, implementação em Rust da engine de Another World usada como referência"
+       "what": "Implementação em Rust do motor do Another World, usada como referência"
       }
      ],
-     "weight": 3
+     "weight": 2
     },
     {
      "first_id": 42037,
@@ -95,11 +95,11 @@
      "last_id": 42082,
      "key_ids": [
       42050,
-      42060,
+      42065,
       42070
      ],
-     "title": "Atrasos nos lançamentos do MAME",
-     "summary": "Shideravan brincou que o MAME passou de lançamentos mensais a nenhum lançamento. Diante da sugestão de RicBit de compilar a partir do HEAD, Felipe \"Juca\" Sanches defendeu os lançamentos como forma de atender usuários que não sabem compilar, receber mais feedback, celebrar um ciclo concluído e criar um prazo. Shideravan acrescentou que frontends e mantenedores dos extras do MAME dependem das versões oficiais e disse esperar um novo ciclo antes de contribuir; Felipe citou um driver de impressora 3D que não considerava adequado enviar às vésperas de um lançamento. Felipe relatou que a política mudou de lançamentos mensais para bimestrais, que houve atraso até o terceiro mês e que o ciclo atual já entra no quarto. Os dois também especularam sobre a condução do projeto, o que Felipe apresentou como especulação própria.",
+     "title": "Atraso no lançamento da versão 0.290 do MAME",
+     "summary": "Shideravan brincou com o atraso da versão 0.290 do MAME e RicBit sugeriu compilar a partir do HEAD. Felipe \"Juca\" Sanches defendeu que lançamentos são um cuidado com usuários que não compilam, um momento de receber feedback e de celebrar um ciclo, e Shideravan acrescentou que mantenedores de extras e frontends dependem dos lançamentos oficiais. Felipe contou que a política passou de mensal para bimestral e que o lançamento já entrava no quarto mês. Discutiram a incerteza para quem contribui e a condução do projeto, e Felipe deixou claro que suas ideias sobre uma mudança na coordenação eram especulação.",
      "participants": [
       "Shideravan",
       "RicBit",
@@ -107,7 +107,7 @@
      ],
      "tags": [
       "MAME",
-      "lançamentos"
+      "lançamentos do MAME"
      ],
      "resources": [],
      "weight": 2
@@ -120,35 +120,94 @@
       42133,
       42134
      ],
-     "title": "Ys III no V9990: escrita dupla não documentada no modo P1",
-     "summary": "RicBit, que antes atribuía ao WebMSX os problemas do Ys III, passou a suspeitar do openMSX e testou o jogo no hardware: no Hotbit, a imagem saía com glitches e em preto e branco, do mesmo jeito que no turbo R, e os sprites apareciam com um pixel sim, outro não. RicBit suspeitou de entrelaçamento de pixels ligado ao modo P1; Pedro de Medeiros 👾 sugeriu o bit de transparência da paleta, hipótese que RicBit descartou. A causa: no V9990, os comandos sempre escrevem nos dois chips ao mesmo tempo, mesmo no modo P1, e com os registros 46 e 47 ambos em FF o pixel escrito no plano A vaza para o plano B. RicBit observou que nenhum emulador reproduzia isso e que o problema só aparecia no Ys III por ser o único dos seus jogos a usar comandos do VDP. O jogo passou a funcionar no hardware, e RicBit achou mais dois erros no openMSX. Na conversa, Pedro elogiou o debugger com visualizador de tiles, bitmaps e sprites do V9990 que RicBit tinha enviado, e RicBit descreveu o plano de pôr um agente para controlar o MSX diretamente, criando e verificando casos de teste, inclusive para medir os tempos dos comandos do VDP.",
+     "title": "Ys3 no V9990: escrita dupla não documentada no modo P1",
+     "summary": "RicBit, que passou a achar que o WebMSX estava certo e o openMSX errado, testou no Hotbit o Ys3 que desenvolve para V9990: assim como no turbo R, a imagem saía com glitches e em preto e branco. Pedro de Medeiros 👾 sugeriu que fosse o bit de transparência, hipótese que RicBit descartou. RicBit descobriu que, no modo P1, os comandos do VDP escrevem nos dois planos ao mesmo tempo, e que deixar os registros 46 e 47 em FF faz o pixel vazar para o plano B, comportamento que nenhum emulador reproduzia. Contou também que tinha enviado um debugger de V9990 (Pedro de Medeiros 👾 comentou o visualizador de tiles, bitmaps e sprites) e que planejava um agente que controla o MSX real para criar e checar casos de teste. Em 5/11 o jogo rodou no hardware.",
      "participants": [
       "RicBit",
       "Pedro de Medeiros 👾",
       "Pablo Vasques Bravo-Villalba",
-      "Felipe \"Juca\" Sanches",
-      "L.",
-      "Shideravan"
+      "Felipe \"Juca\" Sanches"
      ],
      "tags": [
       "V9990",
       "Ys III",
-      "openMSX",
-      "MSX"
+      "MSX",
+      "openMSX"
      ],
      "resources": [],
      "weight": 3
     },
     {
-     "first_id": 42091,
-     "last_id": 42112,
+     "first_id": 42164,
+     "last_id": 42455,
      "key_ids": [
-      42096,
+      42175,
+      42195,
+      42452
+     ],
+     "title": "Correções da emulação do V9990 enviadas ao openMSX",
+     "summary": "RicBit enviou PRs ao openMSX: a escrita dupla não documentada no modo P1 (#2267), uma PR com 11 commits, um por bug, que corrige registros após o fim de comandos (#2270) e o efeito \"snow\" ao alterar um registro de paleta durante o trace (#2280), que RicBit descreveu como um bug do próprio chip. Pedro de Medeiros 👾, que teve aprovado um patch de depuração (step_back) no openMSX, comentou que os comandos do V9990 não são canceláveis. RicBit observou que o Claude escreve o menor código que funciona no openMSX e que esse código costuma falhar no MSX real. Em 13/11 contou que três PRs enviadas na véspera tiveram o código refeito do zero na manutenção do projeto e que, entre o envio e a correção entrar no master, passaram-se menos de 12 horas.",
+     "participants": [
+      "RicBit",
+      "Pedro de Medeiros 👾",
+      "Felipe \"Juca\" Sanches",
+      "Shideravan"
+     ],
+     "tags": [
+      "openMSX",
+      "V9990",
+      "MSX"
+     ],
+     "resources": [
+      {
+       "ref": "https://github.com/openMSX/openMSX/pull/2267",
+       "what": "PR: escrita dupla não documentada no modo P1 do V9990"
+      },
+      {
+       "ref": "https://github.com/openMSX/openMSX/pull/2270",
+       "what": "PR: correção de registros do V9990 após o fim de comandos (11 commits)"
+      },
+      {
+       "ref": "https://github.com/openMSX/openMSX/pull/2280",
+       "what": "PR: snow ao mudar registro de paleta durante o trace"
+      }
+     ],
+     "weight": 3
+    },
+    {
+     "first_id": 42526,
+     "last_id": 42527,
+     "key_ids": [
+      42526
+     ],
+     "title": "Documento de comportamentos não documentados do V9990",
+     "summary": "RicBit publicou um documento com tudo o que encontrou de não documentado no V9990 até então, e observou que metade ainda não estava no openMSX.",
+     "participants": [
+      "RicBit"
+     ],
+     "tags": [
+      "V9990",
+      "documentação",
+      "openMSX"
+     ],
+     "resources": [
+      {
+       "ref": "https://ilafox.com.br/ricbit/V9990_undocumented.html",
+       "what": "Comportamentos não documentados do V9990"
+      }
+     ],
+     "weight": 3
+    },
+    {
+     "first_id": 42091,
+     "last_id": 42111,
+     "key_ids": [
+      42098,
       42107,
       42110
      ],
-     "title": "Nome para nova linguagem com alvos retrô",
-     "summary": "Ismael Luceno pediu sugestões de nome para uma linguagem compilada em desenvolvimento, que já gera código x86_64 e deve ganhar suporte completo a x86 de 16 e 32 bits e depois a alguma CPU de 8 bits. RicBit sugeriu Capivara e Guarda-chuva. Jecel Assumpcao Jr citou Self e Go como nomes difíceis de buscar e apresentou a Bla, linguagem que definiu para o processador de 8 bits Baby8, que também criou. RicBit contou ter acompanhado no Google a escolha do nome Go e o lançamento do Android, quando teve de retirar da busca um aviso associado a um remédio chamado Android. RicBit também compartilhou a descrição de Namagiri, a última linguagem que fez.",
+     "title": "Nome para uma linguagem compilada com alvos retrô; Bla e Namagiri",
+     "summary": "Ismael Luceno pediu sugestões de nome para uma linguagem compilada que já gera x86_64 e deve ganhar suporte a x86 de 16/32 bits e depois a alguma CPU de 8 bits. Jecel Assumpcao Jr comentou a dificuldade de buscar linguagens com nomes como Self e Go, e RicBit contou episódios dos lançamentos do Go e do Android no Google. Jecel apresentou a linguagem Bla, feita para o processador Baby8, e RicBit compartilhou a descrição da linguagem Namagiri.",
      "participants": [
       "Ismael Luceno",
       "RicBit",
@@ -157,13 +216,12 @@
      ],
      "tags": [
       "linguagens de programação",
-      "compiladores",
       "Baby8"
      ],
      "resources": [
       {
        "ref": "https://github.com/jeceljr/baby8/blob/main/examples/bla/bla.md",
-       "what": "Documentação da linguagem Bla para o processador Baby8"
+       "what": "Linguagem Bla para o processador Baby8"
       },
       {
        "ref": "https://gist.github.com/ricbit/9c6caa08682de26a2771cf4451070da6",
@@ -180,22 +238,21 @@
       42171
      ],
      "title": "Contribuições ao Pinball Fantasies Encore",
-     "summary": "Felipe \"Juca\" Sanches compartilhou uma issue sobre a fonte ARCADE (MICR) e um PR de sua autoria que nomeia endereços, registros e flags da engine no projeto pinball-fantasies-encore.",
+     "summary": "Felipe \"Juca\" Sanches compartilhou uma issue sobre a fonte ARCADE (MICR) e uma PR sua que dá nomes a endereços, registros e flags do motor no projeto Pinball Fantasies Encore.",
      "participants": [
       "Felipe \"Juca\" Sanches"
      ],
      "tags": [
-      "Pinball Fantasies",
-      "engenharia reversa"
+      "Pinball Fantasies"
      ],
      "resources": [
       {
        "ref": "https://github.com/pedrocatalao/pinball-fantasies-encore/issues/63",
-       "what": "Issue #63: fonte ARCADE (Magnetic Ink Character Recognition)"
+       "what": "Issue sobre a fonte ARCADE (MICR)"
       },
       {
        "ref": "https://github.com/pedrocatalao/pinball-fantasies-encore/pull/66",
-       "what": "PR #66: nomeação de endereços, registros e flags da engine"
+       "what": "PR que nomeia endereços, registros e flags do motor"
       }
      ],
      "weight": 1
@@ -206,59 +263,19 @@
      "key_ids": [
       42161
      ],
-     "title": "Projeto para jogar Wing Commander de DOS em conjunto",
-     "summary": "L. compartilhou o relato \"An 11 year journey to play DOS Wing Commander together\", sobre um projeto de 11 anos para jogar Wing Commander de DOS em conjunto.",
+     "title": "Wing Commander de DOS em multijogador",
+     "summary": "L. compartilhou o relato de um projeto de 11 anos para jogar em conjunto o Wing Commander de DOS.",
      "participants": [
       "L."
      ],
      "tags": [
-      "DOS",
-      "Wing Commander"
+      "Wing Commander",
+      "DOS"
      ],
      "resources": [
       {
        "ref": "https://fireflyk64.github.io/wcmulti/",
        "what": "An 11 year journey to play DOS Wing Commander together"
-      }
-     ],
-     "weight": 1
-    },
-    {
-     "first_id": 42164,
-     "last_id": 42164,
-     "key_ids": [
-      42164
-     ],
-     "title": "Patch de step_back no openMSX aprovado",
-     "summary": "Pedro de Medeiros 👾 informou que seu patch para a função step_back do depurador do openMSX foi aprovado.",
-     "participants": [
-      "Pedro de Medeiros 👾"
-     ],
-     "tags": [
-      "openMSX",
-      "depuração"
-     ],
-     "resources": [],
-     "weight": 1
-    },
-    {
-     "first_id": 42165,
-     "last_id": 42165,
-     "key_ids": [
-      42165
-     ],
-     "title": "Artigo do phoboslab sobre o codec ULC para N64",
-     "summary": "L. compartilhou um artigo do phoboslab sobre o codec ULC para Nintendo 64.",
-     "participants": [
-      "L."
-     ],
-     "tags": [
-      "Nintendo 64"
-     ],
-     "resources": [
-      {
-       "ref": "https://phoboslab.org/log/2026/11/n64-ulc-codec",
-       "what": "Artigo do phoboslab sobre o codec ULC para N64"
       }
      ],
      "weight": 1
@@ -271,15 +288,14 @@
       42168
      ],
      "title": "Dia Mundial da Preservação Digital",
-     "summary": "Guilherme Ranoya lembrou que 5 de novembro é o Dia Mundial da Preservação Digital; Felipe \"Juca\" Sanches perguntou a fonte, e Pablo Vasques Bravo-Villalba indicou a página do evento.",
+     "summary": "Guilherme Ranoya lembrou o Dia Mundial da Preservação Digital; Felipe \"Juca\" Sanches perguntou a fonte e Pablo Vasques Bravo-Villalba indicou a página oficial da data.",
      "participants": [
       "Guilherme Ranoya",
       "Felipe \"Juca\" Sanches",
       "Pablo Vasques Bravo-Villalba"
      ],
      "tags": [
-      "preservação digital",
-      "Digital Preservation Coalition"
+      "preservação digital"
      ],
      "resources": [
       {
@@ -297,82 +313,27 @@
       42178,
       42180
      ],
-     "title": "Emulação do Consul 2717 no MAME",
-     "summary": "Felipe \"Juca\" Sanches compartilhou imagens e o PR #16710 do MAME referentes ao Consul 2717, computador de uma empresa estatal da República Tcheca usado em escolas. Felipe contou que a emulação foi pedida por alguém de Praga, indicado por meio de um vídeo sobre software tcheco antigo em disquetes de 8 polegadas.",
+     "title": "Consul 2717 no MAME",
+     "summary": "Felipe \"Juca\" Sanches compartilhou fotos do Consul 2717 e a PR #16710 do MAME. Explicou que é um computador de uma empresa estatal tcheca usado em escolas e que a emulação foi um pedido de alguém de Praga, autor do vídeo \"Vintage Czech software on 8-inch floppies\".",
      "participants": [
       "Felipe \"Juca\" Sanches",
       "Shideravan"
      ],
      "tags": [
-      "Consul 2717",
       "MAME",
-      "computadores tchecos"
+      "Consul 2717"
      ],
      "resources": [
       {
        "ref": "https://github.com/mamedev/mame/pull/16710",
-       "what": "PR #16710 do MAME"
+       "what": "PR do MAME compartilhada junto com as fotos do Consul 2717"
       },
       {
        "ref": "https://www.youtube.com/watch?v=bqpZoSFTap0",
-       "what": "Vídeo Vintage Czech software on 8-inch floppies"
+       "what": "Vídeo: Vintage Czech software on 8-inch floppies"
       }
      ],
      "weight": 2
-    },
-    {
-     "first_id": 42174,
-     "last_id": 42208,
-     "key_ids": [
-      42175,
-      42194,
-      42195
-     ],
-     "title": "PRs de correção do V9990 no openMSX",
-     "summary": "RicBit enviou ao openMSX o PR #2267, que emula a escrita dupla não documentada no modo P1, como primeira de três partes previstas. Em seguida, o bug que estava sendo corrigido se desdobrou em 11, e RicBit enviou o PR #2270, com 11 commits, um por bug, para corrigir os registros do V9990 após o término de um comando. Pedro de Medeiros 👾 comentou que, até onde lembra, os comandos do V9990 não podem ser cancelados; RicBit respondeu que iniciar um comando novo antes do fim do anterior talvez o cancele e que só testando para saber.",
-     "participants": [
-      "RicBit",
-      "Pedro de Medeiros 👾"
-     ],
-     "tags": [
-      "V9990",
-      "openMSX",
-      "MSX"
-     ],
-     "resources": [
-      {
-       "ref": "https://github.com/openMSX/openMSX/pull/2267",
-       "what": "PR #2267 do openMSX: escrita dupla não documentada no modo P1 do V9990"
-      },
-      {
-       "ref": "https://github.com/openMSX/openMSX/pull/2270",
-       "what": "PR #2270 do openMSX: correção de registros do V9990 após o fim de um comando"
-      }
-     ],
-     "weight": 2
-    },
-    {
-     "first_id": 42181,
-     "last_id": 42181,
-     "key_ids": [
-      42181
-     ],
-     "title": "Vídeo do lft sobre efeito de demo de C64",
-     "summary": "L. compartilhou um vídeo do lft que explica o efeito de chuva com bump mapping da demo Lunatico para Commodore 64.",
-     "participants": [
-      "L."
-     ],
-     "tags": [
-      "Commodore 64",
-      "demoscene"
-     ],
-     "resources": [
-      {
-       "ref": "https://www.youtube.com/watch?v=F2TkzDaa8A4",
-       "what": "C64 Demo Effect Explained: The Bumpmapped Rain in Lunatico"
-      }
-     ],
-     "weight": 1
     },
     {
      "first_id": 42183,
@@ -380,42 +341,42 @@
      "key_ids": [
       42183,
       42187,
-      42201
+      42196
      ],
-     "title": "Kernel μITRON identificado",
-     "summary": "Felipe \"Juca\" Sanches perguntou se alguém conhecia o sistema operacional μITRON e compartilhou um artigo sobre o μITRON 3.0. Contou que o Claude reconheceu nomes de funções da API e, por eles, identificou o kernel e até a versão específica usada no sistema que Felipe investiga há cinco anos. Jecel Assumpcao Jr contou ter acompanhado o projeto TRON na época, incluindo o BTRON e processadores japoneses projetados para ele. L. observou que hoje o sistema é usado em nichos de produtos no Japão, mas já foi uma resposta japonesa aos sistemas operacionais ocidentais.",
+     "title": "Kernel µITRON identificado em firmware estudado há anos",
+     "summary": "Felipe \"Juca\" Sanches contou que o Claude reconheceu nomes de funções da API do µITRON e assim identificou o kernel, e até a versão, do firmware que Felipe estuda há cinco anos. Compartilhou um artigo sobre o µITRON 3.0 e uma reportagem sobre o projeto TRON. Jecel Assumpcao Jr lembrou que acompanhou o projeto na época (iTRON, bTRON e processadores japoneses feitos para ele), e L. comentou que hoje o sistema é de nicho em produtos no Japão.",
      "participants": [
       "Felipe \"Juca\" Sanches",
       "Jecel Assumpcao Jr",
       "L."
      ],
      "tags": [
-      "ITRON",
       "TRON",
+      "µITRON",
       "engenharia reversa"
      ],
      "resources": [
       {
        "ref": "https://www.semanticscholar.org/paper/uITRON-3.0-%3A-an-open-and-portable-real-time-system-%E5%9D%82%E6%9D%91/b3fa39096772f7ef4fb2f9c2dc45b2e13d275e4d",
-       "what": "Artigo sobre o μITRON 3.0"
+       "what": "Artigo sobre o µITRON 3.0"
       },
       {
        "ref": "https://www.xda-developers.com/japan-tried-build-operating-system-entire-world-us-government-intervened/",
-       "what": "Artigo da XDA sobre a história do projeto TRON"
+       "what": "Reportagem sobre a história do projeto TRON"
       }
      ],
-     "weight": 2
+     "weight": 3
     },
     {
      "first_id": 42209,
      "last_id": 42248,
      "key_ids": [
-      42210,
       42219,
-      42238
+      42238,
+      42240
      ],
-     "title": "Fila de PRs sem revisão no MAME e propostas para o CI",
-     "summary": "Shideravan apontou que o MAME acumula 400 PRs sem revisão; Tataizinha observou que há PRs de 2018 e que eles ficam incompatíveis com o código atual, e RicBit respondeu que a IA é boa para fazer rebase. Shideravan propôs ampliar o CI com análise estática, testes de regressão nos drivers alterados e resumos automáticos com ferramentas como CodeRabbit ou PR-Agent; quando Felipe \"Juca\" Sanches perguntou o quanto isso equivalia à skill /mame-review, Shideravan respondeu que quase nada se sobrepõe, pois a skill roda do lado do cliente, e que uma coisa complementa a outra. Felipe pediu um protótipo; Shideravan apontou os workflows em .github/workflows, e Paulo lembrou que mudanças no CI exigem demonstrar domínio do assunto. Felipe sugeriu um fork amigável para testar outros métodos de revisão e criticou o fechamento, sem orientação a quem o enviou, do PR #16695 sobre bitmap_printer.",
+     "title": "400 PRs sem revisão no MAME e proposta de CI",
+     "summary": "Shideravan apontou que o MAME tinha 400 PRs sem revisão, e Tataizinha observou que algumas são de 2018. Shideravan propôs ampliar o CI com análise estática, testes de regressão nos drivers alterados e resumos automáticos (CodeRabbit, PR-Agent), como complemento ao skill /mame-review, que roda do lado de quem contribui. Paulo lembrou que mudar o CI exige cuidado. Felipe \"Juca\" Sanches sugeriu um fork amigável experimental (\"MEIME\") e criticou o fechamento da PR #16695 (bitmap_printer) sem indicação do que melhorar.",
      "participants": [
       "Shideravan",
       "Tataizinha",
@@ -435,38 +396,38 @@
       },
       {
        "ref": "https://github.com/mamedev/mame/pull/16695",
-       "what": "PR #16695 do MAME (bitmap_printer), fechado"
+       "what": "PR do bitmap_printer fechada no MAME"
       }
      ],
      "weight": 2
     },
     {
      "first_id": 42242,
-     "last_id": 42270,
+     "last_id": 42297,
      "key_ids": [
       42249,
-      42250,
+      42256,
       42261
      ],
-     "title": "Jingle do caminhão de gás e sua versão em Z80",
-     "summary": "Felipe \"Juca\" Sanches compartilhou fotos e um áudio do jingle tocado pelos caminhões de gás e perguntou se ele era usado só na capital paulista. RicBit lembrou que a primeira versão do equipamento da Ultragaz usava um Z80 e perguntou se alguém havia refeito o projeto; Felipe citou Guido Stolfi. L. contou que em Campinas era buzina até a troca pela música e mencionou uma versão em Z80 do Carchano, que não tinha nem RAM. Leonardo Roman relatou o jingle em Florianópolis, Pablo Vasques Bravo-Villalba disse que em Brasília não havia, e Shideravan lembrou de outras músicas, como Für Elise. Felipe compartilhou uma entrevista com o compositor, Hélio Ziskind.",
+     "title": "O aparelho da música do caminhão de gás",
+     "summary": "Felipe \"Juca\" Sanches compartilhou fotos e áudio do aparelho que toca a música dos caminhões de gás e perguntou em que cidades ele era usado. RicBit comentou que a primeira versão usava um Z80, e L. mencionou a versão Z80 de Carchano. Houve relatos de Campinas, Florianópolis e Santa Catarina; em Brasília, segundo Pablo Vasques Bravo-Villalba, não havia. Felipe indicou uma entrevista com Hélio Ziskind, autor da música.",
      "participants": [
       "Felipe \"Juca\" Sanches",
       "RicBit",
       "L.",
       "Shideravan",
       "Pablo Vasques Bravo-Villalba",
-      "Leonardo Roman"
+      "Leonardo Roman",
+      "FTMaciel"
      ],
      "tags": [
       "Ultragaz",
-      "Z80",
-      "eletrônica embarcada"
+      "Z80"
      ],
      "resources": [
       {
        "ref": "https://www.instagram.com/reel/DOQldYyDi37",
-       "what": "Entrevista com o compositor Hélio Ziskind"
+       "what": "Entrevista com Hélio Ziskind, autor da música"
       }
      ],
      "weight": 2
@@ -476,11 +437,10 @@
      "last_id": 42269,
      "key_ids": [
       42263,
-      42266,
-      42268
+      42266
      ],
-     "title": "Kit de desenvolvimento Toshiba TLCS-900 e backend LLVM",
-     "summary": "Felipe \"Juca\" Sanches pediu ao Claude que comparasse o CD-ROM de ferramentas de desenvolvimento da Toshiba para TLCS-900 com as ROMs dos teclados e sintetizadores Technics que emula no MAME, e o Claude encontrou semelhanças. Com o código-fonte C e os binários do kit, Felipe está inferindo detalhes da ABI para criar um backend LLVM que sirva como substituto direto, útil para homebrew de Neo Geo Pocket. Depois, uma flag que altera o comportamento do backend deve permitir compilar trechos das ROMs do KN5000 e do WSA1R, abrindo caminho para decompilar esses instrumentos.",
+     "title": "CD-ROM de devtools TLCS-900 da Toshiba e backend LLVM",
+     "summary": "Felipe \"Juca\" Sanches pediu ao Claude que comparasse o CD-ROM de ferramentas de desenvolvimento TLCS-900 da Toshiba com as ROMs dos teclados e sintetizadores Technics que emula no MAME, e foram encontradas semelhanças. Com o código C e os binários do devkit, Felipe está inferindo detalhes de ABI para criar um backend LLVM que substitua o compilador original, útil para homebrew de Neo Geo Pocket. Uma flag adicional permitirá compilar trechos das ROMs do KN5000 e do WSA1R, abrindo caminho para uma descompilação.",
      "participants": [
       "Felipe \"Juca\" Sanches"
      ],
@@ -494,207 +454,967 @@
      "weight": 3
     },
     {
-     "first_id": 42271,
-     "last_id": 42286,
+     "first_id": 42369,
+     "last_id": 42385,
      "key_ids": [
-      42271,
-      42286
+      42369,
+      42383
      ],
-     "title": "Carga da VRAM no Ys III e efeito snow do V9990",
-     "summary": "RicBit explicou que, mesmo em cartucho, o Ys III demora para carregar porque precisa preencher os 512 KB de VRAM do V9990, e cogitou uma tela de carregamento; L. lembrou a animação de tambor do Windows. Mais tarde, RicBit achou mais um bug, desta vez no próprio chip: o efeito snow quando um registro de paleta muda durante o traço, e enviou o PR #2280 ao openMSX para emulá-lo.",
+     "title": "Nova versão do site arqueologiadigital.org",
+     "summary": "Felipe \"Juca\" Sanches anunciou a reformulação do site do grupo, que passou a categorizar as principais conversas, e uma página da comunidade que lista só os perfis autorizados por cada pessoa. Guilherme, recém-chegado ao grupo, contou que aprende a programar para Nintendo 64 e que soube do grupo por Hugo (Agaelebê).",
      "participants": [
-      "RicBit",
-      "L.",
-      "Felipe \"Juca\" Sanches"
+      "Felipe \"Juca\" Sanches",
+      "Ismael Carvalho",
+      "Guilherme",
+      "Hugo (Agaelebê)"
      ],
      "tags": [
-      "V9990",
-      "Ys III",
+      "Arqueologia Digital",
+      "site do grupo"
+     ],
+     "resources": [
+      {
+       "ref": "https://arqueologiadigital.org/",
+       "what": "Site do grupo Arqueologia Digital"
+      }
+     ],
+     "weight": 3
+    },
+    {
+     "first_id": 42374,
+     "last_id": 42398,
+     "key_ids": [
+      42380,
+      42389,
+      42396
+     ],
+     "title": "SISNE em C: o kernel reconstruído e a história da Scopus",
+     "summary": "Lendo o perfil de RicBit no novo site, Jecel Assumpcao Jr perguntou se o SISNE não era em Pascal. RicBit explicou que a v1 era em Pascal e a v2 em C e compartilhou o kernel reconstruído; os trechos em assembly não seguem o uso de registradores do C, e algumas funções aritméticas (como mul32_by_word), que terminam com ret 8, parecem vir da versão Pascal. Jecel contou um episódio com o Nexus 1600 na Philco-Ford e o processo da Microsoft contra a Scopus, depois da lei de software do fim de 1987, por um trecho de cerca de 30 linhas de assembly copiado do MS-DOS.",
+     "participants": [
+      "Jecel Assumpcao Jr",
+      "Felipe \"Juca\" Sanches",
+      "RicBit"
+     ],
+     "tags": [
+      "SISNE",
+      "Scopus",
+      "engenharia reversa"
+     ],
+     "resources": [
+      {
+       "ref": "https://github.com/ricbit/sisne/blob/main/sisne_sis.asm",
+       "what": "Kernel do SISNE reconstruído por RicBit"
+      },
+      {
+       "ref": "https://arqueologiadigital.org/logs/39/#m39249",
+       "what": "Mensagem anterior do grupo indicada em resposta à dúvida sobre o SISNE"
+      }
+     ],
+     "weight": 3
+    },
+    {
+     "first_id": 42372,
+     "last_id": 42644,
+     "key_ids": [
+      42372,
+      42642,
+      42644
+     ],
+     "title": "Dumps de jogos não lançados do Zeebo",
+     "summary": "Shideravan perguntou a Shelton Ribeiro pelos dumps de jogos não lançados do Zeebo, como Street Fighter Alpha, e depois disse já tê-los conseguido. Relatou uma discussão em uma comunidade de Zeebo segundo a qual o Street Fighter Alpha seria uma ROM inserida no emulador de arcade usado em alguns ports, e não um protótipo; Shideravan não se convenceu, porque esses ports são de jogos da Data East, enquanto o SFA roda em CPS.",
+     "participants": [
+      "Shideravan",
+      "Shelton Ribeiro"
+     ],
+     "tags": [
+      "Zeebo",
+      "dump de ROM",
+      "Street Fighter Alpha"
+     ],
+     "resources": [],
+     "weight": 1
+    },
+    {
+     "first_id": 42399,
+     "last_id": 42451,
+     "key_ids": [
+      42402,
+      42410,
+      42436
+     ],
+     "title": "Proposta de limitar as PRs do MAME a 50 por mês",
+     "summary": "Shideravan compartilhou uma proposta de gurudumps para limitar as contribuições ao MAME a 50 PRs por mês, fechando o envio sempre que a cota fosse atingida. Felipe \"Juca\" Sanches observou que a proposta não vinha de quem mantém o código, e Shideravan lembrou o longo envolvimento de gurudumps com dumps de hardware. Shideravan defendeu alternativas para o processo de revisão e a renovação da coordenação do projeto, e Pablo Vasques Bravo-Villalba criticou a proposta.",
+     "participants": [
+      "Shideravan",
+      "Felipe \"Juca\" Sanches",
+      "Pablo Vasques Bravo-Villalba"
+     ],
+     "tags": [
+      "MAME",
+      "revisão de código"
+     ],
+     "resources": [],
+     "weight": 2
+    },
+    {
+     "first_id": 42456,
+     "last_id": 42498,
+     "key_ids": [
+      42459,
+      42466,
+      42474
+     ],
+     "title": "Scopus, Edson Fregni e professores da Poli",
+     "summary": "Paulo perguntou se a Scopus era do Bradesco. Jecel Assumpcao Jr disse que, segundo uma busca, o Bradesco a comprou em 1989 e a vendeu à IBM do Brasil em 2014. Felipe \"Juca\" Sanches citou Edson Fregni, projetista da unidade de controle do Patinho Feio, e Jecel citou a Revista Pesquisa FAPESP: Fregni, Celso Ikeda e Josef Manasterski, de uma turma da Poli, fundaram a Scopus em 1975. Jecel contou que assistiu ao curso de pós de Wilson Ruggiero e trabalhou com João Antônio Zuffo; RicBit relembrou aulas com Fregni e Zuffo e citou o modelo Ebers-Moll, usado na emulação netlist do Rally-X. A conversa seguiu para o valor de aprender coisas sem uso imediato.",
+     "participants": [
+      "Paulo",
+      "Jecel Assumpcao Jr",
+      "Felipe \"Juca\" Sanches",
+      "RicBit",
+      "L.",
+      "Shideravan"
+     ],
+     "tags": [
+      "Scopus",
+      "Patinho Feio",
+      "Poli-USP"
+     ],
+     "resources": [
+      {
+       "ref": "https://revistapesquisa.fapesp.br/o-legado-do-patinho-feio/",
+       "what": "Reportagem da Revista Pesquisa FAPESP: O legado do Patinho Feio"
+      },
+      {
+       "ref": "https://repositorio.usp.br/item/000951409",
+       "what": "Item do repositório da USP compartilhado por Paulo"
+      }
+     ],
+     "weight": 2
+    },
+    {
+     "first_id": 42483,
+     "last_id": 42516,
+     "key_ids": [
+      42492,
+      42504,
+      42512
+     ],
+     "title": "Unix brasileiros e o projeto SINDE/SOR do LSI-USP",
+     "summary": "L. e Jecel Assumpcao Jr falaram do SOX, um Unix certificado brasileiro descartado depois do fim da reserva de mercado, e do Plurix, da UFRJ. Jecel contou que em 1987 avaliou Unix nacionais (Edix, SiD, SOR e SOX) e narrou o projeto do LSI-USP de 1982 a 1984: o SINDE, com placas VME e 68010, e o SOR, baseado em microkernel. Narrou também o protótipo SP-32, financiado pela Prológica, e a máquina com 64 processadores 68020 iniciada em 1987. Compartilhou um artigo sobre o MS-8701 e uma dissertação de 1990 com a lista de sistemas do LSI-USP.",
+     "participants": [
+      "L.",
+      "Jecel Assumpcao Jr",
+      "Felipe \"Juca\" Sanches",
+      "RicBit"
+     ],
+     "tags": [
+      "LSI-USP",
+      "Unix",
+      "SOX",
+      "reserva de mercado"
+     ],
+     "resources": [
+      {
+       "ref": "https://sol.sbc.org.br/index.php/sbac-pad/article/view/23550",
+       "what": "Artigo com a descrição do MS-8701"
+      },
+      {
+       "ref": "https://teses.usp.br/teses/disponiveis/3/3141/tde-03022025-161040/publico/WangKueiYuDissert.pdf",
+       "what": "Dissertação de 1990 com sistemas e máquinas do LSI-USP (SP-32I, EG-880X, MS-8701)"
+      }
+     ],
+     "weight": 3
+    },
+    {
+     "first_id": 42517,
+     "last_id": 42520,
+     "key_ids": [
+      42517,
+      42518
+     ],
+     "title": "Monkey Island em 13 versões e jogos de Nokia no Game Boy",
+     "summary": "L. compartilhou um site que compara lado a lado as 13 versões de The Secret of Monkey Island. Shideravan indicou um projeto que reimplementa em C jogos de celulares Nokia para Game Boy e Game Boy Advance.",
+     "participants": [
+      "L.",
+      "Shideravan",
+      "Pedro de Medeiros 👾"
+     ],
+     "tags": [
+      "Monkey Island",
+      "Game Boy"
+     ],
+     "resources": [
+      {
+       "ref": "https://monkeyisland.pages.dev/",
+       "what": "As 13 versões de The Secret of Monkey Island lado a lado"
+      },
+      {
+       "ref": "https://github.com/lukesau/nokia-gb-games",
+       "what": "Jogos Nokia reimplementados para Game Boy/GBA"
+      }
+     ],
+     "weight": 1
+    },
+    {
+     "first_id": 42523,
+     "last_id": 42868,
+     "key_ids": [
+      42523,
+      42844,
+      42845
+     ],
+     "title": "Emulador de TRS Color em 4 KB (Cepecdbr)",
+     "summary": "Robson França anunciou e, depois de revisar o código, publicou o repositório de um emulador de TRS Color em 4 KB. L. sugeriu aproveitar o stub MZ do executável PE para ganhar espaço.",
+     "participants": [
+      "Robson França",
+      "RicBit",
+      "L."
+     ],
+     "tags": [
+      "TRS Color",
+      "emulador",
+      "sizecoding"
+     ],
+     "resources": [
+      {
+       "ref": "https://github.com/robsonfr/Cepecdbr",
+       "what": "Emulador de TRS Color em 4 KB"
+      }
+     ],
+     "weight": 2
+    },
+    {
+     "first_id": 42529,
+     "last_id": 42607,
+     "key_ids": [
+      42529,
+      42607
+     ],
+     "title": "Emulador web de ZX Spectrum e TK90X com jogos por URL",
+     "summary": "Emerson BRANCORP2000 montou com IA, a partir de um emulador existente, um emulador de ZX Spectrum/TK90X para o navegador que carrega arquivos (como tap e sna) diretamente por URL. Contou depois que o Claude encontrou um bug no emulador original, para o qual já havia uma correção igual proposta.",
+     "participants": [
+      "Emerson BRANCORP2000",
+      "RicBit"
+     ],
+     "tags": [
+      "ZX Spectrum",
+      "TK90X",
+      "emulador"
+     ],
+     "resources": [
+      {
+       "ref": "https://oldplayers.com.br/wp/2026/11/17/emulador-online-roda-tk90x-e-zx-spectrum-no-navegador-com-mapeamento-de-teclas-e-jogos-por-link",
+       "what": "Artigo sobre o emulador online de TK90X/ZX Spectrum"
+      }
+     ],
+     "weight": 2
+    },
+    {
+     "first_id": 42542,
+     "last_id": 42804,
+     "key_ids": [
+      42545,
+      42770,
+      42783
+     ],
+     "title": "Reimplementação do Pinball Dreams e réplica de mesa em miniatura",
+     "summary": "Felipe \"Juca\" Sanches reimplementou com o Claude o motor do Pinball Dreams usando os arquivos de dados originais, com a mesma metodologia do Pinball Fantasies Encore, e trouxe para ele características da física de bola do Pinball Fantasies. Desenhou o SVG da arte da mesa \"Ignition\" para uma réplica em miniatura; com a chegada dos displays de 14 segmentos, redimensionou o playfield e juntou PCBs pequenas para reduzir cabos. L. sugeriu uma impressora UV para imprimir sobre madeira e acrílico.",
+     "participants": [
+      "Felipe \"Juca\" Sanches",
+      "Robson França",
+      "L."
+     ],
+     "tags": [
+      "Pinball Dreams",
+      "Pinball Fantasies",
+      "réplica"
+     ],
+     "resources": [
+      {
+       "ref": "https://www.eufymake.com/",
+       "what": "Impressora UV sugerida para imprimir sobre madeira e acrílico"
+      }
+     ],
+     "weight": 2
+    },
+    {
+     "first_id": 42550,
+     "last_id": 42613,
+     "key_ids": [
+      42550,
+      42566,
+      42569
+     ],
+     "title": "TMNT de arcade para MSX turbo R: primeira fase completa",
+     "summary": "RicBit publicou a primeira fase completa do port do TMNT de arcade para MSX, com todos os frames do arcade e efeitos de fogo e fumaça. O turbo R é obrigatório, principalmente por causa do timer. A conversa comparou as versões de TMNT (NES, SNES, Mega Drive e os arcades, incluindo um recente, de 2017/2018), e Pablo Vasques Bravo-Villalba compartilhou a trilha completa do Turtles in Time. RicBit observou que o TMNT do NES só mostra um tipo de inimigo por vez, enquanto no port para MSX qualquer combinação é possível.",
+     "participants": [
+      "RicBit",
+      "Felipe \"Juca\" Sanches",
+      "L.",
+      "Pedro de Medeiros 👾",
+      "Shideravan",
+      "Pablo Vasques Bravo-Villalba",
+      "Érico Andrei"
+     ],
+     "tags": [
+      "TMNT",
+      "MSX turbo R"
+     ],
+     "resources": [
+      {
+       "ref": "https://www.ilafox.com.br/ricbit/tmnt/",
+       "what": "Primeira fase do TMNT para MSX turbo R"
+      },
+      {
+       "ref": "Teenage_Mutant_Ninja_Turtles_Turtles_in_Time_Complete_Soundtrack.zip",
+       "what": "Trilha completa do Turtles in Time, com músicas do SNES e do Hyperstone Heist"
+      },
+      {
+       "ref": "https://primetimeamusements.com/product/teenage-mutant-ninja-turtles-2018/",
+       "what": "Arcade TMNT de 2018"
+      }
+     ],
+     "weight": 3
+    },
+    {
+     "first_id": 42649,
+     "last_id": 42806,
+     "key_ids": [
+      42652,
+      42680,
+      42792
+     ],
+     "title": "Trilha sonora do TMNT no MSX: MSX-Audio, Moonsound e music test",
+     "summary": "RicBit pediu opiniões sobre quatro versões da música da fase 2. O instrumento 33h do original usa quatro senoides e o MSX-Audio só tem duas por canal; os efeitos sonoros foram feitos de ouvido e cabem só 5 ou 6 sons em ADPCM nos 32 KB. Pablo Vasques Bravo-Villalba identificou o canal 8 como orchestra hit, propôs parâmetros FM e sugeriu baixar o volume do FM em relação ao PCM. RicBit pôs a música original do arcade no music test, comprou uma Moonsound, enviou ao openMSX uma PR sobre escrita durante a reprodução e rodou o jogo, lento, num Hotbit com Powergraph, Wozblaster, GR8NET e MegaFlashROM.",
+     "participants": [
+      "RicBit",
+      "Pablo Vasques Bravo-Villalba",
+      "L."
+     ],
+     "tags": [
+      "TMNT",
+      "MSX-Audio",
+      "Moonsound",
       "openMSX"
      ],
      "resources": [
       {
-       "ref": "https://github.com/openMSX/openMSX/pull/2280",
-       "what": "PR #2280 do openMSX: snow quando um registro de paleta muda durante o traço"
+       "ref": "https://ilafox.com.br/ricbit/tmnt2/musictest/",
+       "what": "Music test do TMNT, com as versões MSX e a original do arcade"
+      },
+      {
+       "ref": "https://www.ilafox.com.br/ricbit/tmnt2/samples.html",
+       "what": "Página para ajustar os efeitos sonoros"
+      },
+      {
+       "ref": "https://github.com/openMSX/openMSX/pull/2332",
+       "what": "PR do openMSX: Moonsound, escrita durante a reprodução"
       }
      ],
      "weight": 2
+    },
+    {
+     "first_id": 42692,
+     "last_id": 42834,
+     "key_ids": [
+      42693,
+      42819,
+      42832
+     ],
+     "title": "TMNT no MSX: debugger, uso de VRAM e lentidão por cache",
+     "summary": "RicBit mostrou o debugger que fez para o TMNT. Dos 512 KB de VRAM só usa cerca de 60%, porque aproveitar o espaço atrás de cada faixa exigiria quebrar o sprite em dois comandos do VDP. O maior frame, do Donatello, tem 23 sprites de 16x16 copiados com um só comando. RicBit também descobriu que cada frame da bomba ocupava um slice inteiro do cache de nível 1, o que deixava o jogo lento.",
+     "participants": [
+      "RicBit",
+      "Pedro de Medeiros 👾"
+     ],
+     "tags": [
+      "TMNT",
+      "MSX",
+      "VDP"
+     ],
+     "resources": [],
+     "weight": 2
+    },
+    {
+     "first_id": 42610,
+     "last_id": 42650,
+     "key_ids": [
+      42611,
+      42650
+     ],
+     "title": "Evento Canal 3",
+     "summary": "Shideravan perguntou quem iria ao evento Canal 3, onde um irmão de RicBit daria palestra, e RicBit disse que talvez fosse. RicBit mostrou um i-7000 exposto no evento.",
+     "participants": [
+      "Shideravan",
+      "RicBit"
+     ],
+     "tags": [
+      "Canal 3",
+      "eventos"
+     ],
+     "resources": [],
+     "weight": 1
+    },
+    {
+     "first_id": 42614,
+     "last_id": 42615,
+     "key_ids": [
+      42614
+     ],
+     "title": "Vídeo de demonstração do VET 3000",
+     "summary": "Leonardo Roman compartilhou a segunda parte de um vídeo de demonstração do VET 3000.",
+     "participants": [
+      "Leonardo Roman",
+      "Felipe \"Juca\" Sanches"
+     ],
+     "tags": [
+      "VET 3000"
+     ],
+     "resources": [
+      {
+       "ref": "https://youtu.be/J1W40ioiG90",
+       "what": "VET 3000, parte 2: vídeo de demonstração"
+      }
+     ],
+     "weight": 1
+    },
+    {
+     "first_id": 42623,
+     "last_id": 42623,
+     "key_ids": [
+      42623
+     ],
+     "title": "Restauração do terminal Hazeltine 1420",
+     "summary": "Emerson BRANCORP2000 compartilhou uma matéria sobre a restauração do terminal Hazeltine 1420, o da capa do Computerwelt do Kraftwerk, que ganhou uma fonte de alimentação moderna.",
+     "participants": [
+      "Emerson BRANCORP2000"
+     ],
+     "tags": [
+      "Hazeltine 1420",
+      "restauração"
+     ],
+     "resources": [
+      {
+       "ref": "https://oldplayers.com.br/wp/2026/11/21/oldplayers-ai-2322/",
+       "what": "Matéria sobre a restauração do Hazeltine 1420"
+      }
+     ],
+     "weight": 1
+    },
+    {
+     "first_id": 42634,
+     "last_id": 42648,
+     "key_ids": [
+      42634,
+      42645,
+      42648
+     ],
+     "title": "Continuação de The Dreadnaught Factor para MSX2",
+     "summary": "Felipe \"Juca\" Sanches encaminhou o anúncio de Marcus . de uma \"continuação\" de The Dreadnaught Factor (Desafio Estelar, do Intellivision) para MSX2, em MegaROM de 256 KB feita com o Claude. O jogo tem armas novas, botão de \"pânico\", um dreadnaught da versão de Atari 800/5200 e um novo, o Mighty Arrow, criado com um editor de dreadnaughts feito pelo Claude; a música de abertura é de Pedro Pimenta. Pedro de Medeiros 👾 preferiu a versão de Danilo Angelo, ainda em andamento, e mostrou um vídeo dela.",
+     "participants": [
+      "Felipe \"Juca\" Sanches",
+      "RicBit",
+      "Pedro de Medeiros 👾"
+     ],
+     "tags": [
+      "The Dreadnaught Factor",
+      "MSX2",
+      "Intellivision"
+     ],
+     "resources": [
+      {
+       "ref": "TDF2_FINAL [ASCII16] (1).rom",
+       "what": "ROM MSX2 da continuação de The Dreadnaught Factor"
+      }
+     ],
+     "weight": 2
+    },
+    {
+     "first_id": 42663,
+     "last_id": 42663,
+     "key_ids": [
+      42663
+     ],
+     "title": "tranZPUter: troca de CPU com depuração por USB",
+     "summary": "L. compartilhou o tranZPUter, placa que substitui a CPU de micros antigos e permite depuração via USB na máquina real.",
+     "participants": [
+      "L."
+     ],
+     "tags": [
+      "tranZPUter",
+      "hardware"
+     ],
+     "resources": [
+      {
+       "ref": "https://eaw.app/tranzputer/",
+       "what": "tranZPUter"
+      }
+     ],
+     "weight": 1
+    },
+    {
+     "first_id": 42694,
+     "last_id": 42818,
+     "key_ids": [
+      42695,
+      42734,
+      42807
+     ],
+     "title": "Recompilação do GTA 6 (projeto Leonida) e vazamento do GDK do Xbox",
+     "summary": "Shideravan comparou o backlog do MAME com as mais de 4700 PRs abertas em três dias no projeto Leonida, de recompilação do GTA 6. RicBit considerou um erro recompilar um jogo recém-lançado, e L. compartilhou um site que acompanha o port para PC. Shideravan noticiou depois o vazamento do GDK do Xbox Series X/S.",
+     "participants": [
+      "Shideravan",
+      "RicBit",
+      "L.",
+      "Pedro de Medeiros 👾",
+      "Pablo Vasques Bravo-Villalba"
+     ],
+     "tags": [
+      "recompilação",
+      "GTA 6",
+      "Xbox"
+     ],
+     "resources": [
+      {
+       "ref": "https://portwatch-vi.xyz/",
+       "what": "Site que acompanha o port do GTA VI para PC"
+      }
+     ],
+     "weight": 1
+    },
+    {
+     "first_id": 42729,
+     "last_id": 42896,
+     "key_ids": [
+      42839,
+      42890,
+      42882
+     ],
+     "title": "GambiConf 2026",
+     "summary": "L. perguntou quem iria à GambiConf no sábado, 28/11, e algumas pessoas confirmaram ou avisaram que não poderiam ir. Shideravan relatou o evento, que teve um painel sobre copyright com Alexandre Oliva e Thiago Ayub, e Jecel Assumpcao Jr compartilhou as transmissões gravadas no YouTube.",
+     "participants": [
+      "L.",
+      "Shideravan",
+      "Macabeus",
+      "Paulo",
+      "Flávio Amieiro",
+      "Jecel Assumpcao Jr",
+      "Emerson BRANCORP2000"
+     ],
+     "tags": [
+      "GambiConf",
+      "eventos"
+     ],
+     "resources": [
+      {
+       "ref": "https://www.youtube.com/@gambiconf/streams",
+       "what": "Transmissões da GambiConf"
+      }
+     ],
+     "weight": 2
+    },
+    {
+     "first_id": 42772,
+     "last_id": 42785,
+     "key_ids": [
+      42773,
+      42779,
+      42785
+     ],
+     "title": "Linhas A15/A13 trocadas em cartuchos Namco e a proteção das ROMs do Ego PC",
+     "summary": "RicBit confirmou com um Rally-X recém-comprado a teoria de que jogos da Namco têm as linhas A15 e A13 trocadas; segundo RicBit, nesse cartucho a troca foi mal feita e ele não funciona em slot expandido. L. explicou que essa troca costuma facilitar o layout da placa e exige desembaralhar a ROM ao fazer o dump. Jecel Assumpcao Jr contou que a Softec trocou duas linhas de dados de uma ROM do BASIC no Ego PC para impedir que donos de Nexus 1600 e PC2001 copiassem o BASIC. Felipe \"Juca\" Sanches explicou que o MAME costuma carregar a ROM embaralhada e desembaralhá-la no driver.",
+     "participants": [
+      "RicBit",
+      "Emerson BRANCORP2000",
+      "L.",
+      "Jecel Assumpcao Jr",
+      "Felipe \"Juca\" Sanches"
+     ],
+     "tags": [
+      "Namco",
+      "Rally-X",
+      "dump de ROM",
+      "Ego PC"
+     ],
+     "resources": [],
+     "weight": 3
+    },
+    {
+     "first_id": 42846,
+     "last_id": 42847,
+     "key_ids": [
+      42846
+     ],
+     "title": "Driver do Nokia N-Gage no MAME",
+     "summary": "Felipe \"Juca\" Sanches compartilhou a PR que adiciona ao MAME um driver para o Nokia N-Gage.",
+     "participants": [
+      "Felipe \"Juca\" Sanches",
+      "L."
+     ],
+     "tags": [
+      "MAME",
+      "Nokia N-Gage"
+     ],
+     "resources": [
+      {
+       "ref": "https://github.com/mamedev/mame/pull/17039",
+       "what": "PR do MAME: novo driver do Nokia N-Gage"
+      }
+     ],
+     "weight": 2
+    },
+    {
+     "first_id": 42848,
+     "last_id": 42870,
+     "key_ids": [
+      42852,
+      42860,
+      42863
+     ],
+     "title": "Álbuns do Nestlé Surpresa e livros do Pense Bem como softlist",
+     "summary": "Felipe \"Juca\" Sanches perguntou se alguém coleciona os chocolates Surpresa e compartilhou os álbuns digitalizados no archive.org. Depois descreveu a ideia de declarar os livros do Pense Bem como softlist no MAME, com renderização de PDF e metadados com a área de cada pergunta, para que o layout navegue pelo livro conforme o índice lido da memória do driver.",
+     "participants": [
+      "Felipe \"Juca\" Sanches",
+      "L.",
+      "Shideravan",
+      "Pablo Vasques Bravo-Villalba",
+      "Emerson BRANCORP2000"
+     ],
+     "tags": [
+      "Pense Bem",
+      "Nestlé Surpresa",
+      "MAME",
+      "softlist"
+     ],
+     "resources": [
+      {
+       "ref": "https://archive.org/details/nestle-surpresa-albuns/1983 - Animais de Todo Mundo/",
+       "what": "Álbuns do Nestlé Surpresa no archive.org"
+      },
+      {
+       "ref": "https://pt.wikipedia.org/wiki/Surpresa_(chocolate)",
+       "what": "Verbete sobre o chocolate Surpresa"
+      }
+     ],
+     "weight": 2
+    },
+    {
+     "first_id": 42871,
+     "last_id": 42876,
+     "key_ids": [
+      42871,
+      42873
+     ],
+     "title": "Lançamento de jogo para Intellivision (1001nights-intv)",
+     "summary": "Leonardo Roman lançou um jogo para Intellivision, com editor de fases. Os comentários notaram a inspiração em Prince of Persia e o fato de o jogo não usar o sprite humano padrão do Intellivision.",
+     "participants": [
+      "Leonardo Roman",
+      "meleu",
+      "Robson França",
+      "Emerson BRANCORP2000"
+     ],
+     "tags": [
+      "Intellivision",
+      "homebrew"
+     ],
+     "resources": [
+      {
+       "ref": "https://github.com/lrrosa/1001nights-intv/releases/tag/v1.0.1",
+       "what": "Versão 1.0.1 do jogo para Intellivision"
+      }
+     ],
+     "weight": 2
+    },
+    {
+     "first_id": 42840,
+     "last_id": 42841,
+     "key_ids": [
+      42840
+     ],
+     "title": "borland-reborn: descompilação dos compiladores Borland para DOS",
+     "summary": "L. compartilhou o borland-reborn, que recupera o código-fonte dos compiladores da Borland para DOS de modo a recompilar os binários originais byte a byte, começando pelo BCC.EXE do Borland C++ 2.0.",
+     "participants": [
+      "L.",
+      "Pablo Vasques Bravo-Villalba"
+     ],
+     "tags": [
+      "descompilação",
+      "Borland",
+      "DOS"
+     ],
+     "resources": [
+      {
+       "ref": "https://github.com/abedegno/borland-reborn",
+       "what": "borland-reborn"
+      }
+     ],
+     "weight": 2
+    },
+    {
+     "first_id": 42842,
+     "last_id": 42843,
+     "key_ids": [
+      42842
+     ],
+     "title": "Chess in 1K do ZX-81 rodando no navegador",
+     "summary": "Guilherme Ranoya compartilhou uma versão no navegador do \"Chess in 1K\" de 1982 para ZX-81, que roda o código original em um emulador montado com IA. Ismael Carvalho relatou dificuldade com o roque.",
+     "participants": [
+      "Guilherme Ranoya",
+      "Ismael Carvalho"
+     ],
+     "tags": [
+      "ZX81",
+      "xadrez"
+     ],
+     "resources": [
+      {
+       "ref": "https://patrickh50.github.io/ZX81_Chess_In_1K/",
+       "what": "Chess in 1K do ZX-81 no navegador"
+      }
+     ],
+     "weight": 1
     }
    ],
    "corrections": [
-    "Overview: 'catálogo de CD-ROMs da revista Digerati' corrigido para 'Portal Digerati' (o link fala em portal, não em revista).",
-    "Overview: 'mais de 400 PRs' corrigido para '400 PRs' (#42210 diz que a fila atingiu 400).",
-    "Overview: 'concluiu a VM de Another World' trocado por correção do último bug e passagem aos ajustes finais (#42032 fala em controle de qualidade final, não em conclusão).",
-    "Overview: 'kernel μITRON 3.0 em firmware' suavizado; quem identificou o kernel foi o Claude, e a versão 3.0 aparece apenas no título do artigo compartilhado; 'seu port de Ys III' trocado por 'versão de Ys III para V9990'.",
-    "Turbo R: o cartucho V9990 não 'respondeu' com certeza (#42024: RicBit só viu que ?inp(&h66) não retornou 255); separado o que Érico Andrei disse (popularidade no Brasil) do que disse Emerson BRANCORP2000 (capa da CPU MSX); acrescentada a fala de Felipe sobre o 486 DX4, que justifica a participação de Felipe.",
-    "Another World: first_id movido de 42028 para 42029, porque #42028 responde a #41714, fora deste arquivo, e não é claramente o mesmo assunto; detalhado que o Claude gerou a versão com log de entradas e Felipe jogou para gerar o log.",
-    "Atrasos no MAME: acrescentados o argumento de Shideravan, a espera por um novo ciclo e o driver de impressora 3D citado por Felipe; registrado que a especulação foi apresentada como tal (#42079).",
-    "Ys III/V9990: removida a atribuição falsa 'com sugestões de Pedro de Medeiros e Pablo Vasques Bravo-Villalba'. A hipótese do modo P1 foi de RicBit (#42120), Pedro sugeriu o bit de transparência, que RicBit descartou, e Pablo só perguntou qual era o cartucho; removido 'enviado ao openMSX' para o debugger, que o transcript não especifica (#42143).",
-    "Linguagem: Namagiri identificada como linguagem criada por RicBit (#42109), não apenas 'especificação compartilhada'; acrescentadas as sugestões Capivara e Guarda-chuva e o contexto do caso Android.",
-    "Wing Commander: 'modo cooperativo' trocado por 'em conjunto' (o título diz 'play together'; 'cooperativo' não está no transcript).",
-    "Dia da Preservação Digital: incluída a pergunta de Felipe (#42167), que justifica a participação.",
-    "Consul 2717: título 'Driver' trocado por 'Emulação'; 'amigo' e 'autor do vídeo' reescritos de forma neutra e menos assertiva (#42179-#42180 só dizem 'esse cara aqui' e linkam o vídeo); 'tcheca' alinhado a 'República Tcheca', como em #42178.",
-    "PRs V9990: acrescentadas as 'três partes previstas' (#42176) e a origem dos 11 bugs (#42192); 'só testando no hardware' trocado pela resposta real de RicBit em #42208.",
-    "μITRON: título e resumo não afirmam mais a versão 3.0 como identificada (ela vem apenas do artigo em #42184); 'firmware' trocado por 'sistema', pois #42201 não diz o que é; resumo de L. ajustado ao texto de #42197.",
-    "Fila de PRs do MAME: 'alguns de 2018' atribuído a Tataizinha (#42216), não a Shideravan; incluídas as falas de RicBit (rebase) e de Paulo; 'sem orientação ao autor' trocado por 'a quem o enviou' (forma neutra quanto a gênero).",
-    "Jingle do gás: Brasília não teve relato de uso; Pablo disse que lá não havia (#42262). Corrigidas também a pergunta de Felipe (só na capital paulista?) e a fala de L. sobre Campinas.",
-    "TLCS-900: last_id movido de 42277 para 42269 e key_id 42277 trocado por 42268, porque #42276-#42277 são fotos sem relação clara com o backend; 'variante do backend' trocado por 'flag que altera o comportamento' (#42266); incluídos os sintetizadores.",
-    "Ys III/snow: o título não liga mais o bug de snow ao Ys III, pois #42286 o descreve como bug do chip; acrescentadas a ideia da tela de carregamento e a sugestão de L. (#42274), que justifica a participação."
+    "Overview: o driver do Consul 2717 e a réplica de pinball não foram descritos como feitos com IA; separei-os da lista de projetos assistidos pelo Claude.",
+    "Overview: a continuação de The Dreadnaught Factor é de Marcus . (mensagem encaminhada por Felipe), não um lançamento de membro; reescrito. Também tirei 'membros' (palavra com marca de gênero) e 'correções aceitas', que generalizava demais.",
+    "Reparo do turbo R: last_id passou de 42045 para 42053, porque as mensagens de Emerson (#42051) e de Felipe (#42053) estavam fora do intervalo. Troquei 'lembraram como o turbo R foi recebido' pelo que foi dito de fato: sonho de consumo e a capa da revista CPU MSX. A afirmação 'respondeu na porta &h66' virou 'não retornou 255'.",
+    "Another World: first_id passou de 42028 para 42029, porque #42028 responde a uma mensagem de outro mês e o assunto é incerto. Deixei explícito que o Claude gerou a versão com log de entradas.",
+    "MAME 0.290: o argumento sobre frontends e mantenedores de extras é de Shideravan, não de Felipe; atribuição corrigida. Acrescentei a sugestão de RicBit de compilar a partir do HEAD.",
+    "Ys3/V9990: Pedro só comentou o visualizador; foi RicBit quem disse ter enviado o debugger. Atribuição corrigida, e 'para o openMSX' saiu porque não foi dito. Registrei que RicBit descartou a hipótese do bit de transparência.",
+    "openMSX PRs: 'durante o traço' virou 'durante o trace'. Corrigi a afirmação de 13/11: foram três PRs enviadas na véspera, refeitas do zero, e 'alguma coisa' entrou no master em menos de 12 h, não 'as correções'. Troquei 'manutenção/mantenedor' por uma forma neutra e acrescentei a observação de RicBit sobre o código do Claude no openMSX contra o MSX real.",
+    "Linguagem: 'especificação' da Namagiri virou 'descrição' (o link é NAMAGIRI.md, sem detalhe); mencionadas as histórias do Go e do Android contadas por RicBit.",
+    "Pinball Fantasies Encore: indicado que a PR #66 é de Felipe.",
+    "Dia da Preservação Digital: incluída a pergunta de Felipe, que já constava em participants.",
+    "Consul 2717: o transcript não diz que a PR #16710 é o driver do Consul 2717; reformulei para fotos + PR. O vídeo é da pessoa de Praga que pediu a emulação; tirei o 'amigo', que marca gênero. last_id passou para 42182.",
+    "µITRON: o comentário de L. foi reformulado para refletir 'hoje é de nicho em produtos no Japão'.",
+    "400 PRs: acrescentei que o /mame-review roda do lado de quem contribui (#42222).",
+    "Caminhão de gás: Brasília não foi um relato de uso (Pablo disse que lá não havia); corrigido. 'compositor' virou 'autor da música', sem marca de gênero.",
+    "TLCS-900: a comparação foi pedida ao Claude, não feita por Felipe; ajustado.",
+    "Site: 'Um novo membro' (marca de gênero) virou 'Guilherme, recém-chegado ao grupo'.",
+    "SISNE: a data do processo foi corrigida para 'depois da lei de software do fim de 1987' e acrescentado o trecho de ~30 linhas. A descrição do recurso #39249 deixou de afirmar o conteúdo, que não é conhecido.",
+    "Zeebo: acrescentado que Shideravan disse já ter conseguido os dumps e que a tese da ROM inserida veio de uma comunidade externa; o peso baixou de 2 para 1 (conversa pequena).",
+    "Limite de 50 PRs: 'mantenedores do código' virou 'quem mantém o código'. As alternativas e a renovação da coordenação foram defendidas por Shideravan, não 'discutiram'.",
+    "Scopus: a ordem e a atribuição foram corrigidas. Felipe citou Fregni, e Jecel citou a FAPESP sobre a fundação em 1975, depois de ter dito antes que os fundadores eram professores. Troquei 'ex-alunos' por 'de uma turma da Poli'. Jecel não teve aula com Zuffo; ajustado. O link do repositório USP foi atribuído a Paulo.",
+    "Unix brasileiros: o SP-32 foi financiado pela Prológica (protótipo de placa única). O nome MS-8701 aparece só no artigo, e a máquina de 64 processadores foi descrita como iniciada em 1987.",
+    "TRS Color: incluído #42523 em key_ids.",
+    "Emulador ZX Spectrum: 'tap, tzx e sna' corrigido; a mensagem diz 'tap, taxa, sna', e 'tzx' seria palpite.",
+    "Pinball Dreams: os displays de 14 segmentos levaram a redimensionar o playfield, o que faltava; precisão sobre o backport da física de bola.",
+    "TMNT fase 1: 'Os membros compararam' virou formulação neutra. Os arcades de 2017 e 2018 não são necessariamente dois jogos; ajustado. Incluída a comparação de RicBit com os inimigos do TMNT do NES.",
+    "Canal 3: 'Membros combinaram a ida' não procede; Shideravan perguntou e RicBit disse que talvez fosse.",
+    "VET 3000: o peso baixou de 2 para 1 (só um link e uma reação).",
+    "Dreadnaught Factor: o editor de dreadnaughts foi uma ferramenta feita pelo Claude para criar o Mighty Arrow, não um recurso do jogo; corrigido. Pedro disse preferir a versão de Danilo Angelo.",
+    "GTA 6: last_id passou de 42816 para 42818, para incluir Pablo (participante); 'arriscado' virou 'um erro' ('tiro no pé').",
+    "GambiConf: 'Membros combinaram a ida' virou descrição neutra (L. perguntou; houve confirmações e desistências).",
+    "Namco A15/A13: deixado claro que é RicBit quem diz que nesse cartucho a troca foi mal feita, e incluído o contexto do Nexus 1600/PC2001 na história do Ego PC.",
+    "Nestlé/Pense Bem: last_id passou de 42869 para 42870, para incluir Emerson BRANCORP2000, que estava em participants.",
+    "1001 Nights: o nome do jogo não aparece no transcript, só o repositório 1001nights-intv; título e recurso ajustados. 'Sprites próprios' virou 'não usa o sprite humano padrão', como disse Robson França."
    ]
   }
  ],
  "taxonomy": {
-  "intro": "No décimo ano, iniciado em novembro de 2026 e ainda em andamento, as primeiras semanas (de 1º a 12 de novembro) giraram em torno do MSX turbo R e do V9990. RicBit trabalhou no conserto de um turbo R e, ao testar no hardware a versão de Ys III para V9990, descobriu que os comandos do V9990 escrevem nos dois chips ao mesmo tempo, mesmo no modo P1. Segundo RicBit, nenhum emulador reproduzia esse comportamento não documentado. RicBit enviou ao openMSX uma série de PRs de correção, entre eles um que emula o efeito snow, outro comportamento do chip encontrado depois. Na VM de Another World para o teclado Technics KN7000, um bug que impedia concluir o jogo foi localizado reproduzindo um log de entradas no MAME e na implementação de referência rustyworld, e com a correção Felipe \"Juca\" Sanches zerou o jogo. Felipe também contou que o Claude identificou o kernel μITRON num sistema que investiga há cinco anos, e está inferindo detalhes da ABI a partir do kit de desenvolvimento da Toshiba para TLCS-900 para criar um backend LLVM. O grupo discutiu ainda os atrasos nos lançamentos do MAME e a fila de 400 PRs sem revisão, com propostas de automação no CI, acompanhou a emulação do Consul 2717 no MAME e conversou sobre o jingle do caminhão de gás e sua versão em Z80 e sobre o nome de uma nova linguagem com alvos retrô.",
+  "intro": "No décimo ano, iniciado em novembro de 2026 e ainda em andamento, as primeiras semanas, até o fim de novembro, tiveram como um dos assuntos principais o desenvolvimento para MSX com o chip de vídeo V9990. RicBit testou no hardware real o Ys3 que desenvolve, documentou comportamentos não documentados do chip, enviou correções ao openMSX e publicou a primeira fase do port do TMNT de arcade para o MSX turbo R. Felipe \"Juca\" Sanches relatou projetos de engenharia reversa e emulação, vários deles com o Claude, como a correção da VM do Another World no KN7000, a identificação do kernel µITRON em um firmware, um backend LLVM para TLCS-900 em preparação e a reimplementação do Pinball Dreams. Também compartilhou PRs do MAME para o Consul 2717 e o Nokia N-Gage e anunciou a nova versão do site arqueologiadigital.org. O atraso da versão 0.290 do MAME e a fila de 400 PRs sem revisão foram discutidos, junto com propostas de ampliar o CI e de limitar as contribuições. RicBit compartilhou o kernel reconstruído do SISNE v2, e Jecel Assumpcao Jr contou episódios sobre a Scopus, os Unix brasileiros e o projeto SINDE/SOR do LSI-USP. O mês teve ainda lançamentos de emuladores de TRS Color e ZX Spectrum, de jogos para Intellivision e MSX2, além da GambiConf.",
   "themes": [
    {
-    "slug": "msx-turbo-r-e-v9990",
-    "title": "MSX turbo R e V9990",
-    "summary": "RicBit trabalhou no conserto de um MSX turbo R e, ao testar no hardware o Ys III para V9990, encontrou um comportamento do chip que, segundo RicBit, nenhum emulador reproduzia, além de erros no openMSX. As descobertas viraram PRs de correção para o openMSX, que também aprovou um patch de depuração enviado por Pedro de Medeiros 👾.",
+    "slug": "msx-e-v9990",
+    "title": "MSX e o chip de vídeo V9990",
+    "summary": "RicBit trabalhou no reparo do próprio MSX turbo R e testou no hardware real o Ys3 que desenvolve para V9990. Nesses testes descobriu comportamentos não documentados do chip, que documentou e levou ao openMSX em PRs, parte delas já incorporada. Também publicou a primeira fase do port do TMNT de arcade para o turbo R, com conversas sobre trilha sonora, VRAM e desempenho.",
     "subtopics": [
      {
-      "slug": "conserto-turbo-r",
-      "title": "Conserto do turbo R",
-      "summary": "RicBit relatou que o flash cart de 2 MB voltou a funcionar depois de um programa BASIC rodar por uma hora, enquanto a IDE do Carchano não funcionou. RicBit verificou que a porta do cartucho V9990 respondia no barramento, mostrou as pilhas antigas e o capacitor C10, que ainda ia examinar com o osciloscópio. Emerson BRANCORP2000 lembrou a capa da revista CPU MSX sobre o turbo R, e Felipe \"Juca\" Sanches, uma capa que chamava o 486 DX4 de \"a Ferrari dos PCs\".",
+      "slug": "reparo-do-turbo-r",
+      "title": "Reparo do MSX turbo R",
+      "summary": "Depois de uma hora rodando um programa em BASIC, o turbo R de RicBit passou a aceitar o flash cart de 2 MB (a IDE do Carchano não funcionou), e um teste de porta indicou que o cartucho V9990 estava no barramento.",
       "conversation_ids": [
        42020
       ]
      },
      {
-      "slug": "ys-iii-v9990",
-      "title": "Ys III e o V9990 no hardware real",
-      "summary": "No Hotbit e no turbo R, o Ys III mostrava glitches até RicBit descobrir que os comandos do V9990 escrevem nos dois chips ao mesmo tempo, mesmo no modo P1. Depois RicBit explicou a demora para carregar os 512 KB de VRAM e encontrou no chip o efeito snow, que aparece quando um registro de paleta muda durante o traço.",
+      "slug": "v9990-e-openmsx",
+      "title": "Ys3, comportamentos não documentados do V9990 e correções no openMSX",
+      "summary": "RicBit descobriu que, no modo P1, os comandos do VDP escrevem nos dois planos ao mesmo tempo, fez o Ys3 rodar no hardware real e enviou ao openMSX várias PRs. Em três delas o código foi refeito do zero na manutenção do projeto, e a correção entrou no master menos de 12 horas depois do envio. Também publicou um documento que reúne os comportamentos não documentados do V9990 encontrados até então, metade dos quais ainda não estava no openMSX.",
       "conversation_ids": [
        42061,
-       42271
+       42164,
+       42526
       ]
      },
      {
-      "slug": "correcoes-openmsx",
-      "title": "Correções no openMSX",
-      "summary": "RicBit enviou ao openMSX os PRs #2267 (escrita dupla no modo P1), #2270 (11 correções nos registros do V9990 depois do fim de um comando) e #2280 (efeito snow). O openMSX também aprovou um patch de Pedro de Medeiros 👾 para a função step_back do depurador.",
+      "slug": "tmnt-msx-turbo-r",
+      "title": "Port do TMNT de arcade para MSX turbo R",
+      "summary": "RicBit publicou a primeira fase completa do port, com todos os frames do arcade. Depois discutiu a trilha em MSX-Audio e Moonsound, o debugger feito para o jogo, o uso de cerca de 60% dos 512 KB de VRAM e uma lentidão causada pelo cache de nível 1.",
       "conversation_ids": [
-       42164,
-       42174,
-       42271
+       42550,
+       42649,
+       42692
+      ]
+     },
+     {
+      "slug": "cartuchos-namco",
+      "title": "Linhas de endereço trocadas em cartuchos Namco",
+      "summary": "Com um Rally-X recém-comprado, RicBit confirmou a teoria de que jogos da Namco têm as linhas A15 e A13 trocadas, e L. explicou que essa troca exige desembaralhar a ROM ao fazer o dump.",
+      "conversation_ids": [
+       42772
       ]
      }
     ]
    },
    {
-    "slug": "kn7000-tlcs-900-engenharia-reversa",
-    "title": "KN7000, TLCS-900 e engenharia reversa",
-    "summary": "Felipe \"Juca\" Sanches conseguiu zerar Another World na VM do KN7000 depois da correção de um bug localizado por replay de entradas, e está inferindo a ABI do kit de desenvolvimento da Toshiba para criar um backend LLVM para TLCS-900. Também contou que o Claude identificou o kernel μITRON num sistema que Felipe investiga há cinco anos e compartilhou uma issue e um PR seu no projeto pinball-fantasies-encore.",
+    "slug": "engenharia-reversa-com-o-claude",
+    "title": "Engenharia reversa e emulação com o Claude",
+    "summary": "Felipe \"Juca\" Sanches relatou projetos de engenharia reversa e emulação, vários deles com o Claude: a correção da VM do Another World no KN7000, a identificação do kernel µITRON em um firmware, um backend LLVM para TLCS-900 em preparação e a reimplementação do Pinball Dreams. Também levou ao grupo novos drivers e ideias para o MAME.",
     "subtopics": [
      {
       "slug": "another-world-kn7000",
       "title": "Another World no KN7000",
-      "summary": "Felipe \"Juca\" Sanches gravou as entradas de uma partida, e o Claude as reproduziu no MAME e na implementação de referência rustyworld comparando checksums dos quadros. Assim foi localizada uma instrução de shift right implementada de forma errada. Com a correção, Felipe conseguiu zerar o jogo, e vieram os ajustes finais: tela preta nas transições de fase, buffer de 384x240 e um efeito estilo ambilight nas laterais.",
+      "summary": "Felipe jogou até o fim a VM do Another World no KN7000 e encontrou um bug que impedia terminar o jogo. O Claude gerou uma versão com log de entradas, reproduziu a partida no MAME e no rustyworld, comparou as duas execuções e localizou um \"shift right\" mal implementado. Depois vieram ajustes de transição, de buffer e um efeito \"ambilight\".",
       "conversation_ids": [
        42029
       ]
      },
      {
-      "slug": "kernel-uitron",
-      "title": "Kernel μITRON",
-      "summary": "Felipe \"Juca\" Sanches contou que, pelos nomes de funções da API, o Claude identificou o kernel μITRON, e até a versão usada, no sistema que Felipe investiga há cinco anos. Jecel Assumpcao Jr contou ter acompanhado o projeto TRON na época, incluindo o BTRON, e L. comentou o uso atual do sistema em nichos de produtos no Japão.",
+      "slug": "firmware-technics-tlcs900",
+      "title": "µITRON, TLCS-900 e os firmwares Technics",
+      "summary": "O Claude identificou o kernel µITRON, inclusive a versão, de um firmware que Felipe estuda há cinco anos. O Claude também comparou o CD-ROM de devtools TLCS-900 da Toshiba com as ROMs dos teclados Technics e encontrou semelhanças; a partir do devkit, Felipe infere detalhes de ABI para um backend LLVM, útil para homebrew de Neo Geo Pocket, e uma flag adicional deve abrir caminho para uma descompilação das ROMs do KN5000 e do WSA1R.",
       "conversation_ids": [
-       42183
-      ]
-     },
-     {
-      "slug": "backend-llvm-tlcs-900",
-      "title": "Backend LLVM para TLCS-900",
-      "summary": "O Claude encontrou semelhanças entre o kit de desenvolvimento da Toshiba para TLCS-900 e as ROMs dos instrumentos Technics. Com o kit, Felipe \"Juca\" Sanches infere detalhes da ABI para um backend LLVM útil para homebrew de Neo Geo Pocket; depois, uma flag no backend deve permitir compilar trechos das ROMs do KN5000 e do WSA1R, abrindo caminho para decompilá-las.",
-      "conversation_ids": [
+       42183,
        42263
       ]
      },
      {
-      "slug": "pinball-fantasies-encore",
-      "title": "Pinball Fantasies Encore",
-      "summary": "Felipe \"Juca\" Sanches compartilhou uma issue sobre a fonte ARCADE (MICR) e um PR de sua autoria que nomeia endereços, registros e flags da engine do jogo.",
+      "slug": "pinball-fantasies-e-dreams",
+      "title": "Pinball Fantasies Encore, Pinball Dreams e réplica em miniatura",
+      "summary": "Felipe compartilhou uma issue e uma PR sua para o Pinball Fantasies Encore e reimplementou com o Claude o motor do Pinball Dreams usando os arquivos de dados originais. Também desenhou a arte da mesa \"Ignition\" para uma réplica em miniatura com displays de 14 segmentos.",
       "conversation_ids": [
-       42153
+       42153,
+       42542
+      ]
+     },
+     {
+      "slug": "novos-drivers-mame",
+      "title": "Consul 2717, Nokia N-Gage e o Pense Bem no MAME",
+      "summary": "Felipe compartilhou as PRs do Consul 2717, um computador tcheco usado em escolas, e de um driver para o Nokia N-Gage. Também descreveu a ideia de declarar os livros do Pense Bem como softlist, com renderização de PDF e navegação conforme a memória do driver.",
+      "conversation_ids": [
+       42172,
+       42846,
+       42848
       ]
      }
     ]
    },
    {
-    "slug": "mame",
-    "title": "Desenvolvimento do MAME",
-    "summary": "O grupo discutiu os atrasos nos lançamentos do MAME, cuja política, segundo Felipe \"Juca\" Sanches, passou de mensal a bimestral e cujo ciclo atual já entra no quarto mês. Também discutiu a fila de 400 PRs sem revisão e propostas de automação no CI, e Felipe compartilhou a emulação do Consul 2717.",
+    "slug": "rumos-do-mame",
+    "title": "O ritmo de desenvolvimento do MAME",
+    "summary": "O atraso da versão 0.290 e a fila de 400 PRs sem revisão levaram a debates sobre a importância dos lançamentos, sobre ampliar o CI e sobre a coordenação do projeto. Também foi discutida uma proposta de limitar as contribuições a 50 PRs por mês.",
     "subtopics": [
      {
-      "slug": "atrasos-nos-lancamentos",
-      "title": "Atrasos nos lançamentos",
-      "summary": "Felipe \"Juca\" Sanches defendeu as versões oficiais para atender quem não sabe compilar, receber feedback, celebrar um ciclo concluído e criar prazos. Shideravan acrescentou que frontends e mantenedores dos extras dependem dessas versões.",
+      "slug": "lancamento-0-290",
+      "title": "Atraso no lançamento da versão 0.290",
+      "summary": "Felipe \"Juca\" Sanches e Shideravan defenderam os lançamentos oficiais, importantes para quem não compila o MAME e para quem mantém extras e frontends, quando o ciclo já entrava no quarto mês.",
       "conversation_ids": [
        42048
       ]
      },
      {
-      "slug": "fila-de-prs-e-ci",
-      "title": "Fila de PRs sem revisão e o CI",
-      "summary": "Shideravan propôs ampliar o CI com análise estática, testes de regressão nos drivers alterados e resumos automáticos, como complemento à skill /mame-review. Felipe \"Juca\" Sanches pediu um protótipo e sugeriu um fork amigável para testar outros métodos de revisão.",
+      "slug": "fila-de-prs",
+      "title": "Fila de PRs, CI e limite de contribuições",
+      "summary": "Shideravan propôs ampliar o CI com análise estática e testes de regressão, e Felipe sugeriu um fork amigável experimental. Uma proposta de gurudumps de limitar as contribuições a 50 PRs por mês recebeu críticas, e Shideravan comparou o backlog do MAME às PRs do projeto Leonida, de recompilação do GTA 6.",
       "conversation_ids": [
-       42209
-      ]
-     },
-     {
-      "slug": "consul-2717",
-      "title": "Consul 2717",
-      "summary": "Felipe \"Juca\" Sanches compartilhou imagens e o PR #16710 com a emulação do Consul 2717, computador tcheco usado em escolas, pedida por alguém de Praga.",
-      "conversation_ids": [
-       42172
+       42209,
+       42399,
+       42694
       ]
      }
     ]
    },
    {
-    "slug": "linguagens-e-eletronica-embarcada",
-    "title": "Linguagens de programação e eletrônica embarcada",
-    "summary": "Ismael Luceno pediu sugestões de nome para uma linguagem compilada com alvos retrô. O grupo também comparou o jingle dos caminhões de gás em várias cidades e lembrou o equipamento da Ultragaz baseado em Z80.",
+    "slug": "historia-da-computacao-brasileira",
+    "title": "História da computação brasileira",
+    "summary": "RicBit compartilhou o kernel reconstruído do SISNE v2, e Jecel Assumpcao Jr contou episódios sobre a Scopus, os Unix nacionais da época da reserva de mercado, o projeto SINDE/SOR do LSI-USP e a proteção das ROMs do Ego PC. RicBit acrescentou lembranças das aulas na Poli.",
     "subtopics": [
      {
-      "slug": "nome-de-linguagem-retro",
-      "title": "Nome para uma linguagem com alvos retrô",
-      "summary": "A linguagem de Ismael Luceno já gera código x86_64 e deve ganhar suporte completo a x86 de 16 e 32 bits e depois a alguma CPU de 8 bits. Jecel Assumpcao Jr apresentou a Bla, linguagem que definiu para o processador Baby8, e RicBit contou ter acompanhado no Google a escolha do nome Go.",
+      "slug": "sisne-e-scopus",
+      "title": "SISNE e a história da Scopus",
+      "summary": "RicBit compartilhou o kernel reconstruído do SISNE v2, escrito em C. Jecel contou o processo da Microsoft contra a Scopus e, citando a Revista Pesquisa FAPESP, a fundação da empresa em 1975 por Edson Fregni, Celso Ikeda e Josef Manasterski.",
       "conversation_ids": [
-       42091
+       42374,
+       42456
       ]
      },
      {
-      "slug": "jingle-do-caminhao-de-gas",
-      "title": "Jingle do caminhão de gás",
-      "summary": "RicBit lembrou que a primeira versão do equipamento da Ultragaz usava um Z80, e L. citou uma versão em Z80 do Carchano sem RAM. Felipe \"Juca\" Sanches compartilhou uma entrevista com o compositor, Hélio Ziskind.",
+      "slug": "unix-brasileiros-lsi-usp",
+      "title": "Unix brasileiros e o projeto SINDE/SOR do LSI-USP",
+      "summary": "Jecel relatou a avaliação de Unix nacionais que fez em 1987 (Edix, SiD, SOR e SOX) e o projeto do LSI-USP de 1982 a 1984, com placas VME e um sistema baseado em microkernel, e falou também do protótipo SP-32.",
       "conversation_ids": [
-       42242
+       42483
+      ]
+     },
+     {
+      "slug": "protecao-rom-ego-pc",
+      "title": "Linhas trocadas como proteção: o BASIC do Ego PC",
+      "summary": "Jecel contou que a Softec trocou duas linhas de dados de uma ROM do BASIC no Ego PC para impedir cópias por donos de Nexus 1600 e PC2001. Felipe explicou que o MAME costuma carregar essas ROMs embaralhadas e desembaralhá-las no driver.",
+      "conversation_ids": [
+       42772
       ]
      }
     ]
    },
    {
-    "slug": "links-e-datas",
-    "title": "Links e datas",
-    "summary": "Foram compartilhados links sobre um catálogo de CD-ROMs, Wing Commander de DOS, um codec para Nintendo 64 e uma demo de Commodore 64, e o grupo lembrou o Dia Mundial da Preservação Digital.",
+    "slug": "lancamentos-eventos-e-achados",
+    "title": "Lançamentos, eventos e achados",
+    "summary": "O grupo acompanhou lançamentos de homebrew e emuladores, a nova versão do site arqueologiadigital.org, os eventos Canal 3 e GambiConf e projetos de preservação e descompilação compartilhados por participantes.",
     "subtopics": [
      {
-      "slug": "artigos-e-videos",
-      "title": "Artigos, vídeos e catálogos",
-      "summary": "L. compartilhou o catálogo de CD-ROMs do Portal Digerati, o relato de um projeto de 11 anos para jogar Wing Commander de DOS em conjunto, um artigo do phoboslab sobre o codec ULC para Nintendo 64 e um vídeo do lft sobre um efeito da demo Lunatico para Commodore 64.",
+      "slug": "homebrew-e-emuladores",
+      "title": "Homebrew e emuladores",
+      "summary": "Foram lançados um emulador de TRS Color em 4 KB, um emulador web de ZX Spectrum/TK90X, um jogo para Intellivision com editor de fases e uma \"continuação\" de The Dreadnaught Factor para MSX2. Também circulou uma versão para navegador do Chess in 1K do ZX-81.",
+      "conversation_ids": [
+       42523,
+       42529,
+       42634,
+       42842,
+       42871
+      ]
+     },
+     {
+      "slug": "site-e-preservacao",
+      "title": "Nova versão do site e preservação digital",
+      "summary": "Felipe \"Juca\" Sanches anunciou o site reformulado, que categoriza as principais conversas e tem uma página da comunidade só com os perfis autorizados. Guilherme Ranoya lembrou o Dia Mundial da Preservação Digital.",
+      "conversation_ids": [
+       42166,
+       42369
+      ]
+     },
+     {
+      "slug": "eventos",
+      "title": "Canal 3 e GambiConf",
+      "summary": "RicBit mostrou um i-7000 exposto no evento Canal 3. Shideravan relatou a GambiConf de 28/11, que teve um painel sobre copyright, e Jecel compartilhou as transmissões gravadas.",
+      "conversation_ids": [
+       42610,
+       42729
+      ]
+     },
+     {
+      "slug": "achados-compartilhados",
+      "title": "Projetos e materiais compartilhados",
+      "summary": "Foram compartilhados um catálogo de CD-ROMs, o projeto de multijogador do Wing Commander, comparações de Monkey Island, um vídeo do VET 3000, a restauração de um Hazeltine 1420, a placa tranZPUter e o borland-reborn. Também se falou dos dumps de jogos não lançados do Zeebo.",
       "conversation_ids": [
        42037,
        42161,
-       42165,
-       42181
+       42372,
+       42517,
+       42614,
+       42623,
+       42663,
+       42840
       ]
      },
      {
-      "slug": "dia-mundial-da-preservacao-digital",
-      "title": "Dia Mundial da Preservação Digital",
-      "summary": "Guilherme Ranoya lembrou que 5 de novembro é o Dia Mundial da Preservação Digital, e Pablo Vasques Bravo-Villalba indicou a página do evento.",
+      "slug": "conversas-diversas",
+      "title": "Linguagens retrô e a música do caminhão de gás",
+      "summary": "Ismael Luceno pediu nomes para uma linguagem compilada com alvos retrô, e Jecel apresentou a linguagem Bla, do Baby8. Em outra conversa, o grupo falou do aparelho que toca a música dos caminhões de gás, cuja primeira versão, segundo RicBit, usava um Z80.",
       "conversation_ids": [
-       42166
+       42091,
+       42242
       ]
      }
     ]
@@ -702,45 +1422,52 @@
   ],
   "highlights": [
    {
-    "first_id": 42029,
-    "why": "Um log de entradas reproduzido no MAME e na implementação de referência rustyworld localizou o bug que impedia concluir Another World na VM do KN7000; com a correção, o jogo foi zerado."
-   },
-   {
     "first_id": 42061,
-    "why": "Testando o Ys III no hardware, RicBit descobriu que os comandos do V9990 escrevem nos dois chips ao mesmo tempo, mesmo no modo P1, comportamento não documentado que, segundo RicBit, nenhum emulador reproduzia."
-   },
-   {
-    "first_id": 42174,
-    "why": "A correção virou PRs para o openMSX, entre eles o #2270, com 11 commits, um por bug, para corrigir os registros do V9990 depois do fim de um comando."
+    "why": "RicBit descobriu a escrita dupla não documentada do V9990 no modo P1, que nenhum emulador reproduzia, e fez o Ys3 rodar no hardware real."
    },
    {
     "first_id": 42263,
-    "why": "Felipe \"Juca\" Sanches está inferindo a ABI a partir do kit de desenvolvimento da Toshiba para criar um backend LLVM para TLCS-900, útil para homebrew de Neo Geo Pocket e, mais adiante, para abrir caminho à decompilação do KN5000 e do WSA1R."
+    "why": "Felipe \"Juca\" Sanches está inferindo detalhes de ABI a partir do devkit TLCS-900 da Toshiba para criar um backend LLVM, que deve abrir caminho para uma descompilação das ROMs do KN5000 e do WSA1R."
+   },
+   {
+    "first_id": 42369,
+    "why": "Saiu a nova versão do site arqueologiadigital.org, que categoriza as principais conversas e tem uma página da comunidade só com os perfis autorizados."
+   },
+   {
+    "first_id": 42550,
+    "why": "RicBit publicou a primeira fase completa do port do TMNT de arcade para o MSX turbo R."
    }
   ]
  },
  "taxonomy_check": {
   "corrections": [
-   "intro: adicionado 'ainda em andamento' para dizer explicitamente que o ano está em curso.",
-   "intro e resumo do tema msx-turbo-r-e-v9990: 'RicBit consertou um turbo R' trocado por 'trabalhou no conserto', porque a IDE do Carchano não funcionou e o capacitor C10 ainda seria examinado (42020).",
-   "intro, ys-iii-v9990 e destaque 42061: 'dois chips de VRAM' trocado por 'dois chips', e 'no modo P1' por 'mesmo no modo P1', como diz o resumo de 42061.",
-   "intro: 'a descoberta levou a uma série de PRs... entre eles a emulação do efeito snow' corrigido, porque o efeito snow é outro comportamento, encontrado depois (42271) e não decorrente da escrita dupla.",
-   "intro, tema kn7000 e destaque 42029: removido 'último bug', sem apoio no resumo (era um bug que impedia concluir o jogo), e removido 'Felipe corrigiu', pois quem corrigiu não é dito. Incluído o MAME ao lado da rustyworld na comparação.",
-   "intro e destaque 42263: 'começou um backend LLVM' trocado por 'está inferindo detalhes da ABI para criar um backend LLVM'. Na intro a frase também foi refeita porque podia atribuir o backend ao Claude.",
-   "destaque 42263 e backend-llvm-tlcs-900: a decompilação do KN5000/WSA1R passa a ser apresentada como plano futuro (uma flag que deve permitir compilar trechos das ROMs, abrindo caminho para decompilar).",
-   "tema msx-turbo-r-e-v9990: 'comportamentos do chip que nenhum emulador reproduzia' reduzido a um comportamento (a escrita dupla), mais os erros no openMSX. O resumo não diz que o efeito snow era ausente de todos os emuladores.",
-   "conserto-turbo-r: 'RicBit fez o flash cart voltar a funcionar' trocado por 'relatou que voltou a funcionar depois de um programa BASIC rodar por uma hora'. 'Examinou as pilhas e o capacitor' trocado por 'mostrou', com a nota de que o C10 ainda seria examinado no osciloscópio. Mencionada a IDE que não funcionou.",
-   "conserto-turbo-r: 'O grupo lembrou capas de revistas sobre o turbo R' corrigido, porque a capa citada por Felipe era sobre o 486 DX4, não sobre o turbo R. As duas capas agora aparecem atribuídas cada uma a quem a citou.",
-   "tema kn7000: 'compartilhou contribuições ao projeto' precisado como 'uma issue e um PR seu'. O resumo de 42153 não diz que a issue é de Felipe.",
-   "kernel-uitron: a identificação pelo Claude passa a ser apresentada como relato de Felipe ('contou que'). 'Jecel lembrou o projeto TRON' trocado por 'contou ter acompanhado o projeto TRON na época'.",
-   "tema mame: a mudança de política e o ciclo no quarto mês passam a ser atribuídos ao relato de Felipe. 'Apresentou' trocado por 'compartilhou' (42172).",
-   "atrasos-nos-lancamentos: acrescentado 'celebrar um ciclo concluído' entre os motivos de Felipe; 'lembrou' trocado por 'acrescentou' (42048).",
-   "nome-de-linguagem-retro: 'RicBit contou como foi escolhido o nome Go' trocado por 'contou ter acompanhado no Google a escolha do nome Go'. A ordem dos alvos foi alinhada ao resumo (x86 de 16 e 32 bits completo e depois alguma CPU de 8 bits), e foi dito que Jecel definiu a Bla.",
-   "tema links-e-datas: 'links sobre CD-ROMs, jogos e demos de outras plataformas' substituído pela lista do que foi de fato compartilhado. O artigo do ULC é sobre um codec, não sobre um jogo.",
-   "another-world-kn7000: o resultado foi atribuído a Felipe ('Felipe conseguiu zerar o jogo'), e 'transições' passou a 'transições de fase', como no resumo.",
-   "destaque 42174: 'A descoberta virou PRs' trocado por 'A correção virou PRs', porque o #2270 veio do desdobramento do bug em 11, não diretamente da descoberta da escrita dupla.",
-   "Verificados sem alteração: todos os ids pertencem ao ano, as 19 conversas aparecem em pelo menos um subtópico, os slugs são únicos e em ASCII minúsculo com hífens, e não há termos que marquem gênero de pessoas fora da lista.",
-   "Revisão (2026-11-13): 'nenhum emulador reproduzia' atribuído a RicBit ('segundo RicBit'), como no resumo da conversa #42061."
+   "Intro: passou a dizer explicitamente que o ano está \"ainda em andamento\".",
+   "Intro: \"giraram em torno do desenvolvimento para MSX\" virou \"tiveram como um dos assuntos principais\", porque o mês teve muitos outros assuntos.",
+   "Intro: \"depurou no hardware real o Ys3\" virou \"testou no hardware real\", que é o que o resumo diz.",
+   "Intro: o backend LLVM está em preparação, então virou \"em preparação\"; e \"feitos com o Claude\" virou \"vários deles com o Claude\".",
+   "Intro e tema rumos-do-mame: \"mais de 400 PRs\" virou \"400 PRs\", como no resumo 42209.",
+   "Intro: o atraso e a fila de PRs não \"levaram\" à proposta de limite, que veio de gurudumps; o texto agora só diz que foram discutidos junto com as propostas.",
+   "Intro e tema historia-da-computacao-brasileira: o SISNE foi atribuído a Jecel por engano. Jecel só perguntou sobre ele; quem explicou o SISNE e compartilhou o kernel foi RicBit.",
+   "Intro: \"emuladores para TRS Color, Intellivision, ZX Spectrum e MSX2\" separado em emuladores (TRS Color, ZX Spectrum) e jogos (Intellivision, MSX2).",
+   "Tema msx-e-v9990: \"consertou o próprio MSX turbo R\" virou \"trabalhou no reparo\", porque só o flash cart passou a funcionar e a IDE não. \"Corrigiu no openMSX\" virou \"levou ao openMSX em PRs, parte delas já incorporada\", porque metade dos comportamentos ainda não estava no openMSX.",
+   "Subtópico reparo-do-turbo-r: \"voltou a aceitar\" virou \"passou a aceitar\", e foi acrescentado que a IDE do Carchano não funcionou.",
+   "Subtópico v9990-e-openmsx: \"várias PRs, incorporadas em menos de 12 horas\" exagerava. Só três PRs tiveram o código refeito do zero pela manutenção do projeto e entraram no master em menos de 12 horas. Também foi acrescentado que metade dos comportamentos documentados ainda não estava no openMSX.",
+   "Subtópico cartuchos-namco: a explicação sobre desembaralhar a ROM foi atribuída a L., como no resumo.",
+   "Tema engenharia-reversa-com-o-claude: \"reimplementações de jogos de pinball\" virou \"a reimplementação do Pinball Dreams\", porque a contribuição ao Encore foi uma issue e uma PR, sem menção ao Claude. \"Feitos com o Claude\" virou \"vários deles com o Claude\".",
+   "Subtópico another-world-kn7000: corrigida a atribuição. Felipe jogou até o fim e encontrou o bug; o Claude gerou o log de entradas, reproduziu a partida e localizou o erro. Antes o texto dizia \"Felipe e o Claude reproduziram\".",
+   "Subtópico firmware-technics-tlcs900: \"deve servir à descompilação\" virou \"uma flag adicional deve abrir caminho para uma descompilação\". Também foi acrescentada a comparação do CD-ROM com as ROMs Technics.",
+   "Subtópico pinball-fantasies-e-dreams: \"contribuiu com\" virou \"compartilhou uma issue e uma PR sua\", e foi acrescentado que a reimplementação foi feita com o Claude.",
+   "Subtópico novos-drivers-mame: \"propôs\" virou \"descreveu a ideia\", que é o que o resumo diz sobre o Pense Bem.",
+   "Subtópico fila-de-prs: \"fork experimental\" virou \"fork amigável experimental\", e a comparação com o projeto Leonida foi atribuída a Shideravan.",
+   "Tema historia-da-computacao-brasileira: \"Outros participantes acrescentaram lembranças das aulas na Poli\" virou \"RicBit acrescentou\", que é quem relembrou as aulas segundo o resumo.",
+   "Subtópico protecao-rom-ego-pc: o texto foi alinhado ao resumo, que diz que o MAME carrega a ROM embaralhada e a desembaralha no driver.",
+   "Subtópico homebrew-e-emuladores: a palavra \"continuação\" voltou a ficar entre aspas, como na fonte.",
+   "Subtópico site-e-preservacao: \"O grupo também lembrou\" virou \"Guilherme Ranoya lembrou\".",
+   "Subtópico eventos: \"Participantes foram ao evento Canal 3\" não tem apoio no resumo, que diz só que RicBit talvez fosse e mostrou um i-7000 exposto. A GambiConf foi reescrita: Shideravan relatou o evento e Jecel compartilhou as transmissões gravadas.",
+   "Subtópico achados-compartilhados: os dumps do Zeebo não foram compartilhados no grupo, porque Shideravan perguntou por eles e depois disse já tê-los. O item saiu da lista de materiais compartilhados e virou uma frase à parte.",
+   "Subtópico conversas-diversas: a informação de que a primeira versão usava um Z80 foi atribuída a RicBit.",
+   "Destaque 42263: \"começou um backend LLVM ... que abre caminho para descompilar as ROMs do KN5000\" exagerava. Agora diz que Felipe está inferindo a ABI para criar o backend e que uma flag deve abrir caminho para uma descompilação das ROMs do KN5000 e do WSA1R.",
+   "Verificados sem mudança: as 42 conversas aparecem em pelo menos um subtópico, todos os ids dos destaques são válidos e os slugs são únicos, em minúsculas ascii com hífens."
   ],
   "by": "agent"
  }

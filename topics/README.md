@@ -133,6 +133,15 @@ First run, 2026-11-13, for year 10 up to message #42296 (12 November 2026, 250 m
 
 Changed by hand afterwards, each logged in the corrections of its text: one note that opened with an empty framing sentence, and five sentences that stated as fact what RicBit had said ("nenhum emulador reproduzia"), now attributed to RicBit.
 
+Second run, 2026-12-01, for year 10 up to message #42896 (30 November 2026, 809 messages,
+one chunk `2026-11..2026-11` of ~32k tokens); stage "year" only, kept on the local branch
+`topicos-ano-10-novembro` until stage "topics" has run, because `main` renders without CHECK
+lines only when every year-10 subtopic is in a cross-year topic:
+
+| stage  | run             | agents | tokens  | result                                                                                       |
+|--------|-----------------|--------|---------|----------------------------------------------------------------------------------------------|
+| year   | wf_35b4f3c4-d01 | 4      | 314,121 | 42 conversations (33 verifier corrections); 5 themes, 18 subtopics (27 taxonomy corrections) |
+
 ## Links inside the summaries
 
 Summaries name online resources ("o repositório kn5000_homebrew"); `inline_links.py` turns those
