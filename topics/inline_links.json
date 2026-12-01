@@ -343,30 +343,25 @@
     "rule": "repo"
    }
   ],
-  "conv:10:42165": [
+  "conv:10:42550": [
    {
-    "phrase": "phoboslab",
-    "url": "https://phoboslab.org/log/2026/11/n64-ulc-codec",
-    "rule": "site"
+    "phrase": "TMNT",
+    "url": "https://www.ilafox.com.br/ricbit/tmnt/",
+    "rule": "path"
    }
   ],
-  "conv:10:42174": [
+  "conv:10:42663": [
    {
-    "phrase": "PR #2267",
-    "url": "https://github.com/openMSX/openMSX/pull/2267",
-    "rule": "pull"
-   },
-   {
-    "phrase": "PR #2270",
-    "url": "https://github.com/openMSX/openMSX/pull/2270",
-    "rule": "pull"
+    "phrase": "tranZPUter",
+    "url": "https://eaw.app/tranzputer/",
+    "rule": "path"
    }
   ],
-  "conv:10:42271": [
+  "conv:10:42840": [
    {
-    "phrase": "PR #2280",
-    "url": "https://github.com/openMSX/openMSX/pull/2280",
-    "rule": "pull"
+    "phrase": "borland-reborn",
+    "url": "https://github.com/abedegno/borland-reborn",
+    "rule": "repo"
    }
   ],
   "conv:1:1023": [
@@ -2469,9 +2464,9 @@
   ],
   "note:desmontagens-msx-e-emuladores-4kb:10": [
    {
-    "phrase": "PR #2280",
-    "url": "https://github.com/openMSX/openMSX/pull/2280",
-    "rule": "pull"
+    "phrase": "TMNT",
+    "url": "https://www.ilafox.com.br/ricbit/tmnt/",
+    "rule": "path"
    }
   ],
   "note:desmontagens-msx-e-emuladores-4kb:9": [
@@ -2590,9 +2585,14 @@
   ],
   "note:historia-da-computacao:10": [
    {
-    "phrase": "phoboslab",
-    "url": "https://phoboslab.org/",
-    "rule": "site"
+    "phrase": "borland-reborn",
+    "url": "https://github.com/abedegno/borland-reborn",
+    "rule": "repo"
+   },
+   {
+    "phrase": "tranZPUter",
+    "url": "https://eaw.app/tranzputer/",
+    "rule": "path"
    }
   ],
   "note:historia-da-computacao:4": [
@@ -3002,18 +3002,23 @@
     "rule": "site"
    }
   ],
-  "sub:10/kn7000-tlcs-900-engenharia-reversa/another-world-kn7000": [
+  "sub:10/engenharia-reversa-com-o-claude/another-world-kn7000": [
    {
     "phrase": "rustyworld",
     "url": "https://github.com/EdMcBane/rustyworld",
     "rule": "repo"
    }
   ],
-  "sub:10/links-e-datas/artigos-e-videos": [
+  "sub:10/lancamentos-eventos-e-achados/achados-compartilhados": [
    {
-    "phrase": "phoboslab",
-    "url": "https://phoboslab.org/",
-    "rule": "site"
+    "phrase": "borland-reborn",
+    "url": "https://github.com/abedegno/borland-reborn",
+    "rule": "repo"
+   },
+   {
+    "phrase": "tranZPUter",
+    "url": "https://eaw.app/tranzputer/",
+    "rule": "path"
    }
   ],
   "sub:2/noticias-eventos-e-museus/museus-e-visitas": [
@@ -3610,6 +3615,13 @@
     "rule": "site"
    }
   ],
+  "theme:10/msx-e-v9990": [
+   {
+    "phrase": "TMNT",
+    "url": "https://www.ilafox.com.br/ricbit/tmnt/",
+    "rule": "path"
+   }
+  ],
   "theme:2/pc-minimo-e-pc-retro": [
    {
     "phrase": "booterify",
@@ -3905,11 +3917,6 @@
   ],
   "topic:desmontagens-msx-e-emuladores-4kb": [
    {
-    "phrase": "PR #2280",
-    "url": "https://github.com/openMSX/openMSX/pull/2280",
-    "rule": "pull"
-   },
-   {
     "phrase": "Antarctic",
     "url": "https://github.com/ricbit/antarctic",
     "rule": "repo"
@@ -3918,6 +3925,11 @@
     "phrase": "No-Intro",
     "url": "https://no-intro.org/",
     "rule": "site"
+   },
+   {
+    "phrase": "TMNT",
+    "url": "https://www.ilafox.com.br/ricbit/tmnt/",
+    "rule": "path"
    }
   ],
   "topic:dumps-e-decapping": [
@@ -4065,6 +4077,11 @@
   ],
   "topic:historia-da-computacao": [
    {
+    "phrase": "borland-reborn",
+    "url": "https://github.com/abedegno/borland-reborn",
+    "rule": "repo"
+   },
+   {
     "phrase": "Epson QX-10",
     "url": "https://en.wikipedia.org/wiki/Epson_QX-10",
     "rule": "wikipedia"
@@ -4105,11 +4122,6 @@
     "rule": "site"
    },
    {
-    "phrase": "phoboslab",
-    "url": "https://phoboslab.org/",
-    "rule": "site"
-   },
-   {
     "phrase": "Processador-ICMC",
     "url": "https://github.com/simoesusp/Processador-ICMC",
     "rule": "repo"
@@ -4128,6 +4140,11 @@
     "phrase": "Sony SMC-70",
     "url": "https://en.m.wikipedia.org/wiki/Sony_SMC-70",
     "rule": "wikipedia"
+   },
+   {
+    "phrase": "tranZPUter",
+    "url": "https://eaw.app/tranzputer/",
+    "rule": "path"
    },
    {
     "phrase": "WebOne",
@@ -4376,11 +4393,6 @@
   ],
   "topic:organizacao-do-grupo": [
    {
-    "phrase": "ArqueologiaDigital",
-    "url": "http://arqueologiadigital.org/",
-    "rule": "site"
-   },
-   {
     "phrase": "Garoa",
     "url": "https://garoa.net.br/",
     "rule": "site"
@@ -4605,9 +4617,9 @@
   ],
   "year:10": [
    {
-    "phrase": "rustyworld",
-    "url": "https://github.com/EdMcBane/rustyworld",
-    "rule": "repo"
+    "phrase": "TMNT",
+    "url": "https://www.ilafox.com.br/ricbit/tmnt/",
+    "rule": "path"
    }
   ],
   "year:2": [

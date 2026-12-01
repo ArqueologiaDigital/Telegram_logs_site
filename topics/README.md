@@ -134,13 +134,22 @@ First run, 2026-11-13, for year 10 up to message #42296 (12 November 2026, 250 m
 Changed by hand afterwards, each logged in the corrections of its text: one note that opened with an empty framing sentence, and five sentences that stated as fact what RicBit had said ("nenhum emulador reproduzia"), now attributed to RicBit.
 
 Second run, 2026-12-01, for year 10 up to message #42896 (30 November 2026, 809 messages,
-one chunk `2026-11..2026-11` of ~32k tokens); stage "year" only, kept on the local branch
-`topicos-ano-10-novembro` until stage "topics" has run, because `main` renders without CHECK
-lines only when every year-10 subtopic is in a cross-year topic:
+one chunk `2026-11..2026-11` of ~32k tokens). `crossyear.json` was restored from `a081f516^`
+first, so the first run's additions were replaced, not stacked. The two stages ran with a
+review in between, on the local branch `topicos-ano-10-novembro`, because `main` renders
+without CHECK lines only when every year-10 subtopic is in a cross-year topic:
 
-| stage  | run             | agents | tokens  | result                                                                                       |
-|--------|-----------------|--------|---------|----------------------------------------------------------------------------------------------|
-| year   | wf_35b4f3c4-d01 | 4      | 314,121 | 42 conversations (33 verifier corrections); 5 themes, 18 subtopics (27 taxonomy corrections) |
+| stage  | run             | agents | tokens    | result                                                                                       |
+|--------|-----------------|--------|-----------|----------------------------------------------------------------------------------------------|
+| year   | wf_35b4f3c4-d01 | 4      | 314,121   | 42 conversations (33 verifier corrections); 5 themes, 18 subtopics (27 taxonomy corrections) |
+| topics | wf_6e4ff922-ea8 | 33     | 1,346,738 | 18 subtopics placed in 16 existing topics, no new topic; 16 additions and notes checked      |
+
+Changed by hand afterwards, each logged in the corrections of its topic: the opening of 12
+additions ("No décimo ano, ainda em curso", "No grupo-ano 10", with and without a month), now
+"No ano 10 (2026-2027), ainda em andamento" or, in topics that name years by ordinal, "No
+décimo ano (2026-2027), ainda em andamento"; and three notes (a "propôs" the year's checker had
+already turned into "descreveu a ideia", and two notes that repeated the year). Every changed
+summary was checked to start with its text from before the increment.
 
 ## Links inside the summaries
 
