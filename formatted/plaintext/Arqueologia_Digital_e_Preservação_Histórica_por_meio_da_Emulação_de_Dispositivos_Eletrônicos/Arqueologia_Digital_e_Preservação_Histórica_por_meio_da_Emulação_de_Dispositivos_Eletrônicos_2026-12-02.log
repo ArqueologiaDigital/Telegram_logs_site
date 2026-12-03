@@ -1,0 +1,65 @@
+[2026-12-02 09:17:23] Pablo Vasques Bravo-Villalba: TMNT de MSX1? 😳
+[2026-12-02 09:19:45] Pablo Vasques Bravo-Villalba: Legal essa matéria, né?
+[2026-12-02 13:25:53] Felipe "Juca" Sanches: Muito!
+
+É incrível como pessoas interessadas em tipografia são obsessivas!
+[2026-12-02 13:36:46] Felipe "Juca" Sanches: Em 2014 eu ganhei uma placa eletronica de um orelhão Icatel de presente de um frequentador do Garoa.
+[2026-12-02 13:38:02] Felipe "Juca" Sanches: Aí eu fiz algumas atividades de engenharia reversa no Garoa em que eu inspecionava os circuitos da placa para tentar entender como funciona. E o resultado foi um repositório no GitHub onde postei o esquemático da placa, levantado empiricamente: https://github.com/felipesanches/Icatel
+[2026-12-02 13:38:35] Felipe "Juca" Sanches: E também fiz o dump da ROM e escrevi um esboço de driver de emulação no MAME
+[2026-12-02 13:39:24] Felipe "Juca" Sanches: E de lá pra cá nunca mais lidei com isso. Passaram-se 12 anos com esse skeleton driver abandonado... Até que hoje isso aconteceu:
+[2026-12-02 13:40:08] Felipe "Juca" Sanches: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/42914.jpg
+[2026-12-02 13:40:08] Felipe "Juca" Sanches: https://github.com/mamedev/mame/pull/17067
+[2026-12-02 13:44:01] Felipe "Juca" Sanches: Uma pessoa que eu não conhecia ainda (parece ser um belga chamado Kenny Van de Maele - username vdmkenny no github), desenvolveu o resto do driver -- com auxílio do Claude Code -- e fez até um layout gráfico. Segundo a descrição do pull-request, aparentemente o orelhão emulado já faz o boot, entra em modo de serviço, volta pro modo normal, faz ligações, fala com a central, etc... Eu ainda não testei. Mas estou agora compilando pra experimentar.
+[2026-12-02 13:45:36] Felipe "Juca" Sanches: E ele fez também, em um repositório à parte, um conjunto de scripts para interagir com o orelhão emulado. Não inspecionei os detalhes ainda, mas acho que deve ser para implementar o protocolo da central talvez.
+[2026-12-02 13:45:38] Felipe "Juca" Sanches: https://github.com/vdmkenny/payphone-tools
+[2026-12-02 14:44:04] RicBit: yup https://ilafox.com.br/ricbit/tmntx
+[2026-12-02 15:01:06] Pedro de Medeiros 👾: Tem um limite dessa versão de só dois inimigos por tela?
+[2026-12-02 15:02:45] Pedro de Medeiros 👾: Me parece que a hitbox nos inimigos parece muito generosa.
+[2026-12-02 15:03:13] Pedro de Medeiros 👾: Eu joguei um pouco ontem de noite. Não sei se teve alteração.
+[2026-12-02 15:04:35] RicBit: Algumas, mas só cosméticas. A lógica dos inimigos é placeholder por enquanto.
+[2026-12-02 16:20:46] Felipe "Juca" Sanches: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/42923.jpg
+[2026-12-02 16:20:46] Felipe "Juca" Sanches: Tão divertido ver isso aqui!
+[2026-12-02 16:21:35] Felipe "Juca" Sanches: E pensar que isso começou com uma piada... "MAME emula até forno micro-ondas!"
+[2026-12-02 16:22:37] Felipe "Juca" Sanches: (eu acho que ainda não temos um micro-ondas... mas agora temos orelhão e caminhão da ultragaz)
+[2026-12-02 16:47:54] Ismael Carvalho: pessoalmente esse da ultragaz me impressionou muito
+[2026-12-02 16:48:38] Ismael Carvalho: eu tinha visto um video a tarde sobre o cara que fez a música da ultragaz  e a noite já tava saindo as imagens aqui da emulação
+[2026-12-02 16:56:03] L.: Tem que achar a ROM da versão Z80 do Carchano!
+[2026-12-02 16:56:55] L.: Se não me engano, inclusive, era um Z80 sem RAM, só ROM
+[2026-12-02 16:59:51] Felipe "Juca" Sanches: versão em Z80 do que? De uma placa de música para caminhão de gás? Sabe dizer para qual empresa era? Ultragaz também? Ou algumas outra empresa?
+[2026-12-02 17:00:21] L.: A primeira versão da Ultragaz era do Carchano, pelo que ele contou em um MSX Jaú
+[2026-12-02 17:00:49] Felipe "Juca" Sanches: Eu obviamente me incluo no grupo de pessoas obsessivas que são interessadas por tipografia...
+[2026-12-02 17:00:51] L.: E era baseado em Z80. Não sei se tinha PSG igual do MSX ou se era outra coisa.
+[2026-12-02 17:01:31] Felipe "Juca" Sanches: ...ou vice-versa! 🤣
+[2026-12-02 17:31:07] RicBit: O que eu lembro é que não tinha RAM e o DAC era uma R2R.
+[2026-12-02 17:33:08] RicBit: Eu lembro do Dal Poz fazendo uma R2R na mão com resistor 5%. Eu falei pô, 5%, os 8 bits vão virar 5 bits no máximo com o erro acumulando. Aí ele corretamente me mostrou que tinha comprado um saco de 5%, e estava medindo com o multimetro quais 5% eram 0.1% por sorte. Sempre tem né, é uma gaussiana.
+[2026-12-02 17:42:13] Felipe "Juca" Sanches: Quando eu era estagiário do LSI-USP, o DalPoz me ensinou a inicializar registradores do VDP do MSX a partir de um array de bytes e usando a instrução OTIR
+[2026-12-02 18:11:29] RicBit: isso funciona
+[2026-12-02 18:11:40] RicBit: se voce perguntar por ai, vão falar que não funciona, mas funciona sim
+[2026-12-02 20:08:01] FTMaciel: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/42940.jpg
+[2026-12-02 20:08:01] FTMaciel: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/42941.jpg
+[2026-12-02 20:08:01] FTMaciel: Essas fontes DIN 16 e DIN 17 usada na Europa sempre achei bacana. Eu tinha uns livros técnicos alemães bem antigos e era usada essa fonte nos esquemáticos e desenhos técnicos
+[2026-12-02 20:16:01] Leonardo Roman: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/42942.jpg
+[2026-12-02 20:16:01] Leonardo Roman: TEASER
+[2026-12-02 20:19:45] Felipe "Juca" Sanches: barbaridade!
+[2026-12-02 20:20:32] Felipe "Juca" Sanches: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/42944.jpg
+[2026-12-02 20:47:43] L.: https://m.youtube.com/watch?v=LXjkNY3He50
+[2026-12-02 21:00:14] RicBit: Ouch, eu usei muito a segunda, na época dos dinossauros quando a gente ainda usava normógrafo.
+[2026-12-02 21:03:22] L.: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/42947.jpg
+[2026-12-02 21:03:22] L.: Eu usei bastante a da norma brasileira, quando eu ainda fazia desenho técnico na mão 🙃
+[2026-12-02 21:59:37] Felipe "Juca" Sanches: Eu me lembro do dia em que esse video foi gravado. Mas eu acho que eu não estava lá.
+[2026-12-02 22:02:54] L.: Foi no lhc
+[2026-12-02 22:28:30] Felipe "Juca" Sanches: acho que você compartilhou esse video na época por que eu também tinha um aparelho desse modelo
+[2026-12-02 22:56:40] Pablo Vasques Bravo-Villalba: [message deleted on 2026-12-02 22:56 by Pablo Vasques Bravo-Villalba]
+[2026-12-02 22:57:06] Pablo Vasques Bravo-Villalba: Quando eu montei um DAC para o meu velho 386, procurei e não achei resistor de baixa tolerância. Fiz com resistor de 5% mesmo achando que ficaria uma porcaria. E não é que ficou bem bonzinho? Mais tarde naquele ano comprei um kit multimídia da Creative Labs com uma SB16 e não olhei mais pra trás.
+[2026-12-02 23:02:34] Felipe "Juca" Sanches: Eu fico imaginando os jovens lendo isso... não sei se eles tem noção de que isso significa que você soldou componentes eletrônicos numa plaquinha improvisada pra ligar no seu computador e poder ouvir sons nos jogos...
+[2026-12-02 23:03:27] Felipe "Juca" Sanches: Era o que? Uma Covox? Aquelas plaquinhas com DAC de 8 bits que se ligava na porta paralela atrás do gabinete do 386?
+[2026-12-02 23:04:36] Felipe "Juca" Sanches: https://en.wikipedia.org/wiki/Covox_Speech_Thing
+[2026-12-02 23:05:07] Felipe "Juca" Sanches: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/42956.jpg
+[2026-12-02 23:15:36] Pablo Vasques Bravo-Villalba: Eu soldei numa ponte de terminais, não sabia fazer placa 🙃
+[2026-12-02 23:16:25] Pablo Vasques Bravo-Villalba: Sim, achei um esquema em um arquivo texto guardado em algum lugar obscuro de uma BBS, montei e conectei no meu computador com o maior medo de explodir tudo 😝
+[2026-12-02 23:16:45] Pablo Vasques Bravo-Villalba: O meu era BEM MENOS bonito
+[2026-12-02 23:16:57] Pablo Vasques Bravo-Villalba: Parecia que a porta paralela tinha vomitado uns resistores
+[2026-12-02 23:19:19] Felipe "Juca" Sanches: Bem MAIS FEIO então, né?!
+[2026-12-02 23:19:33] Pablo Vasques Bravo-Villalba: Sim, era medonho. Ainda bem que ficava escondido atrás do computador
+[2026-12-02 23:26:45] Felipe "Juca" Sanches: Peraí! Eu tava lá sim! Essas são as minhas mãos! E a minha risada!
+[2026-12-02 23:33:08] Pablo Vasques Bravo-Villalba: E eu que não sabia que realmente existe computador que faz barulhinho a cada tecla que você pressiona
