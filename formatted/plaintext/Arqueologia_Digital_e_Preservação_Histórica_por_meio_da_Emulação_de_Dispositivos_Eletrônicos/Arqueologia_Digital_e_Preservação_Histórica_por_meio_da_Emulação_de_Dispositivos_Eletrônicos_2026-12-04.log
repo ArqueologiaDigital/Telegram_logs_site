@@ -1,0 +1,15 @@
+[2026-12-04 14:21:05] RicBit: Vocês sabem que eu não uso REA nem ghidra para fazer reverse engineering, eu tenho meu sistema próprio que eu fiz do zero.
+[2026-12-04 14:21:17] RicBit: Aí eu notei que o meu sistema não tem nome ainda
+[2026-12-04 14:21:34] RicBit: Então a partir de hoje meu sistema de engenharia reversa chama AUTOJUCA
+[2026-12-04 14:22:13] Hugo (Agaelebê): Achei que fosse namagiri, ou namagiri é algo de assembly etc?
+[2026-12-04 14:22:56] RicBit: namagiri é o sistema para fazer código em 4kb
+[2026-12-04 14:24:52] Hugo (Agaelebê): :D Eu achava que ele já era seu proprio harness que fazia tudo :)
+[2026-12-04 14:25:15] RicBit: ela!
+[2026-12-04 14:25:56] Hugo (Agaelebê): ELA, mas qual a origem desse nome?
+[2026-12-04 14:27:07] RicBit: eu não estava conseguindo fazer o msx em 4kb, a AI não estava conseguindo fazer em 4kb, então pra conseguir só com inspiração divina
+[2026-12-04 14:27:38] RicBit: aí na hora de escolher uma divindade eu lembrei da Namagiri que era a deusa que passava cola pro Ramanujan
+[2026-12-04 14:27:49] RicBit: se funciona pro Ramanujan funciona pra mim também
+[2026-12-04 15:30:44] Hugo (Agaelebê): ehehe, ah tá, viu essa historia em algum filme/livro?
+[2026-12-04 16:06:26] Felipe "Juca" Sanches: https://en.wikipedia.org/wiki/Srinivasa_Ramanujan
+[2026-12-04 16:07:51] Felipe "Juca" Sanches: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/42986.jpg
+[2026-12-04 22:47:42] L.: https://github.com/needlestack/lest-c64
