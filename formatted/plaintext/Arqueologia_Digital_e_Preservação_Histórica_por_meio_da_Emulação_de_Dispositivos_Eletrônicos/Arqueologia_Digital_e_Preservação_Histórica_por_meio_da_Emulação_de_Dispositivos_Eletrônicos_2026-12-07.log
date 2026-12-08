@@ -7,3 +7,99 @@
 [2026-12-07 03:52:10] RicBit: bug fixed
 [2026-12-07 04:54:52] Felipe "Juca" Sanches: obrigado! ;-D
 [2026-12-07 05:41:23] Toy: trampo muito bacana, obrigado por compartilhar!
+[2026-12-07 09:31:43] Jecel Assumpcao Jr: Conheci vários escritores americanos que gostam de incluir personagens brasileiros. Sempre tenho que explicar para eles que "Rodriguez" é espanhol enquanto "Rodrigues" é português. Claro que existem pessoas com nomes de tudo quanto é língua no Brasil, inclusive espanhol. Mas "s" é mais comum que "z"
+[2026-12-07 09:32:47] Pablo Vasques Bravo-Villalba: Meu "pet peeve" é o brasileiro sempre ser "daCosta" ou "daSilva". Dá agonia
+[2026-12-07 09:38:43] Jecel Assumpcao Jr: é como a velha piada da agenda do português onde faltavam páginas para o "T": "telefone da Maria", "telefone do Joaquim", "telefone do Jorge"... no caso dos brasileiros os estrangeiros colocam todos no "D". Como num vôo da Inglaterra para Estados Unidos onde a compania insistia que minha mãe não tinha embarcado pois não estava nem no "W" nem no "A". Só horas mais tarde acharam "Wanda de Assumpção" no "D"
+[2026-12-07 09:39:57] Jecel Assumpcao Jr: (isso foi anos anos 1970 - antes dos celulares ou mesmo telefonemas internacionais fáceis)
+[2026-12-07 09:40:11] Pablo Vasques Bravo-Villalba: Acho que isso é contra-intuitivo pros gringos, porque a preposição faz parte do nosso sobrenome mas é ignorada para fins de ordenação
+[2026-12-07 10:02:24] L.: Outra coisa que confunde gringo é a falta de nome do meio. Quando fui fazer meu SSN (CPF americano), tive que colocar o nome do meu pai. Ele não tem nome do meio. O cara disse: "então, cê tem que botar o nome completo do seu pai", virando a folha para que eu preenchesse. Eu respondi que o nome estava completo, e virei a folha para ele. Ele fez isso umas 3x, até que eu disse que ele não tinha nome do meio.
+[2026-12-07 10:02:43] L.: Ele ainda ficou numa cara de "mas como assim não tem nome do meio?"
+[2026-12-07 12:21:11] Shideravan: Comecei um projeto tão legal e tão empolgante
+[2026-12-07 12:21:35] Shideravan: Porque eu queria fazer algo para usar mais o claude code
+[2026-12-07 12:22:41] Shideravan: Eu resolvi criar uma engine para portar dentro dela mais de 20 jogos de mobile antigo, em todas as versões deles, o que dá 474 jar de J2ME, mas não para por aí
+[2026-12-07 12:23:23] Shideravan: Eu percebi que muitos jogos de J2ME ali dá época, tinham coisas legais em versões mais simples que não estão presentes em versões para celulares mais parrudos
+[2026-12-07 12:27:38] Shideravan: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43020.jpg
+[2026-12-07 12:27:38] Shideravan: Por exemplo, pegando aqui o jogo Guitar Hero World Tour Backstage Pass.
+
+A esquerda temos a versão para o Nokia N5800, mais potente, que rodava numa resolução de 360x640
+E a direita temos a versão para Nokia N80, mais fraco, rodando em resolução de 352x416
+
+Esta mesma cena está rodando em ambos
+
+Percebem como a versão "mais fraca" tem muito mais elementos visuais no palco?
+
+Minha teoria é que como a versão de N5800 precisava rodar coisas como a touchscreen que consumia muita memória, eles precisaram remover elementos. Isso acontece o tempo todo. Versões mais fracas com mais assets e som melhor, etc
+[2026-12-07 12:28:47] Shideravan: Aí você pode adicionar quantos .jar quiser em cada jogo. Esse GHWT BSP por exemplo, teve 16 versões diferentes. Tem jogo que eu estou suportando que tem quase 100 versões diferentes de jar
+[2026-12-07 12:30:07] Shideravan: E ele abre a possibilidade de você gerar sua versão "personalizada" ou "ultimate" do jogo, importando elementos que só existiam em determinadas versões. Claro que conforme a quantidade de .jar que você forneça porque eu parto do princípio que a pessoa não vai ter todos os celulares da época para dumpar como eu supostamente tenho
+[2026-12-07 12:30:54] Shideravan: Na prática, eu estou tendo que portar 474 variações jogos para possibilitar esse recurso e a ideia é ter intercâmbio entre elas
+[2026-12-07 12:31:13] Shideravan: 474 variações para 20 jogos diferentes
+[2026-12-07 12:31:44] Shideravan: Eu nunca vi nenhum projeto fazendo isso com essa profundidade, então fiquei muito animado de fazer
+[2026-12-07 12:32:26] Shideravan: E tudo é visualizado num launcher bonitinho, que inclusive tem recursos que expandem a experiência. Por exemplo, um explorador de assets
+[2026-12-07 12:33:27] Shideravan: Esse GHWT BSP por exemplo, nunca emulou bem em nenhum emulador de J2ME. O KEmulator que era o melhorzinho, crashava em várias partes do jogo
+[2026-12-07 12:37:53] Shideravan: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43028.jpg
+[2026-12-07 12:38:28] Shideravan: [message deleted on 2026-12-07 12:38 by Shideravan]
+[2026-12-07 12:38:54] Shideravan: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43030.jpg
+[2026-12-07 12:49:58] Shideravan: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43031.jpg
+[2026-12-07 12:49:58] Shideravan: Ele também permite pressionar (Tab) ou (Back/Select) no controle e abrir opções que você pode mudar em tempo real, a qualquer momento
+[2026-12-07 12:50:18] Shideravan: Inclusive esse "mixer" de versões
+[2026-12-07 14:18:58] Shideravan: Eu comecei a perceber que minha engine estava robusta o suficiente para portar outros jogos de J2ME e estou aumentando a lista de compatibilidade. Começou para eu portar especificamente o Guitar Hero World Tour Backstage Pass, aí passei a suportar a série Guitar Hero inteira, aumentei para Rock Band e outros jogos de Guitarra, fui para jogos musicais... E agora eu estou suportando uma miscelânea de jogos interessantes para J2ME
+[2026-12-07 14:19:44] Shideravan: O legal de já ter criado o projeto pensando em escalabilidade permitiu isso. E essa minha loucura de suportar centenas de versões em jar, deu robustez para a engine kkkkkkkkkkkkk
+[2026-12-07 14:20:36] Shideravan: Agora ele já começou a dar suporte a God of War Betrayal, Doom RPG, Ratchet & Clank (o que foi lançado e o que não foi), etc
+[2026-12-07 14:21:56] Shideravan: Era Mobile Guitar Engine, se tornou Mobile Game Engine kkkkkkkkkk
+
+Mas aceito sugestões melhores de nome (de preferência que mantenha a sigla MGE para eu não ter que refatorar um monte de coisa kkkkkkkkk)
+[2026-12-07 14:22:44] Shideravan: Já estou cogitando de dar suporte a BlackBerry, BREW e iOS antigo na engine também, em etapas futuras
+[2026-12-07 14:24:43] Shideravan: E o mais legal é que é tudo nativo
+[2026-12-07 14:25:06] Shideravan: Já tem versão para Windows e Linux, mas dar suporte a Android é um caminho bem natural kkkkkkkkk
+[2026-12-07 18:53:18] Felipe "Juca" Sanches: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43040.jpg
+[2026-12-07 19:50:26] Robson França: Tem um personagem de livro e série assim: Jack Reacher
+[2026-12-07 19:52:40] Shideravan: Achei que iam deixar para o Natal
+[2026-12-07 19:52:46] Shideravan: Que data estranha para fazer isso
+[2026-12-07 19:54:36] Shideravan: Qual será que vem antes? O lançamento do novo MAME (que eu acho que deveria se chamar 0.300 e não 0.290 tamanha a quantidade de melhoria que teve no mês retrasado) ou o as PR chegando a marca histórica de 500 acumulados?
+
+De uma forma ou de outra, poderemos comemorar kkkkkkkkkkkkkkk
+[2026-12-07 19:55:05] Shideravan: Porque 500 viram 600, 800, mil...
+[2026-12-07 19:55:21] Shideravan: kkkkkkkkkkkkkk
+[2026-12-07 20:51:07] Felipe "Juca" Sanches: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43047.jpg
+[2026-12-07 20:51:07] Felipe "Juca" Sanches: Hoje eu fiz uma coisa divertida. Tem um software de CAD para LEGO chamado LeoCAD. E eu pedi pro Claude implementar nele um novo renderizador com características semelhantes ao do jogo LEGO Builder's Journey.
+[2026-12-07 20:51:53] Felipe "Juca" Sanches: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43048.jpg
+[2026-12-07 20:51:53] Felipe "Juca" Sanches: O renderizador padrão do LeoCAD tem essa cara
+[2026-12-07 20:52:14] Felipe "Juca" Sanches: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43049.jpg
+[2026-12-07 20:52:14] Felipe "Juca" Sanches: E com o novo renderizador ficou assim
+[2026-12-07 20:55:16] Felipe "Juca" Sanches: Fiz também uns experimentos usando os joy-cons do Nintendo Switch pareados via bluetooth no meu Debian, para serem usados como controles de edição no LeoCAD, seguindo um layout de botões e analog sticks equivalente ao usado no jogo, e até mesmo com vibração de feedback. Mas o patch dos joycons ainda tá bem experimental e acho que ainda precisa melhorar usabilidade, apesar de já estar minimamente funcional.
+[2026-12-07 21:20:46] RicBit: fiz o zanac com scroll fino no msx1 -> https://ilafox.com.br/ricbit/zanac
+[2026-12-07 22:34:56] Shideravan: O cara que desenvolveu se chama Leonardo? Porque não vejo outro motivo para se chamar LeoCAD ao invés de LEGO CAD kkkkkkkk
+[2026-12-07 22:35:59] Felipe "Juca" Sanches: sim, é exatamente esse o motivo. O nome dele é Leonardo Zide
+[2026-12-07 22:36:04] Shideravan: kkkkkkkkkkkkkkkk
+[2026-12-07 22:36:10] Felipe "Juca" Sanches: Mas o nome do software fica parecendo um typo
+[2026-12-07 22:36:19] Shideravan: Sim kkkkkkkkkk
+[2026-12-07 22:37:30] Felipe "Juca" Sanches: https://github.com/leozide/
+[2026-12-07 22:37:48] Shideravan: Eu pensei "não é possível que o Juca cometeu o mesmo typo 3 vezes" kkkkkkkk
+[2026-12-07 22:38:27] Shideravan: E tá no título da aplicação, então se em algum momento foi um typo, já oficializou kkkkkkkkk
+[2026-12-07 22:39:55] Shideravan: Mas ele realmente se chamando Leonardo, tudo faz sentido. É apenas um dev com um grande ego kkkkkkk
+[2026-12-07 22:40:05] Shideravan: Ou um grande Lego kkkkkkkk
+[2026-12-07 23:42:33] Felipe "Juca" Sanches: https://github.com/leozide/leocad/pull/1086
+[2026-12-07 23:42:49] Shideravan: O Claude é muito legal, pena que consome token como se não houvesse amanhã...
+
+Só quinta-feira para eu voltar nos meus projetos de hobby kkkkkkk
+[2026-12-07 23:43:07] Shideravan: Mas... Aproveitei tão beeeem os limites dessa semana kkkkkkkk
+[2026-12-07 23:43:44] Felipe "Juca" Sanches: toda semana é um processo de ficar monitorando consumo e decidindo o que é mais prioritário
+[2026-12-07 23:44:33] Shideravan: Sim e otimizar quais os níveis de esforço e modelo vai usar e aproveitar bem cada janela de 5 horas enquanto o limite semanal ainda existe kkkkkkkkk
+[2026-12-07 23:45:25] Shideravan: Eu queria que aumentassem o plano Pro ou otimizassem
+[2026-12-07 23:45:41] Shideravan: Eu já fui um crítico, mas hoje em dia viciei em ficar vibecodando kkkkkkkkkk
+[2026-12-07 23:46:02] Shideravan: O Claude melhorou demais a experiência de vibecodar
+[2026-12-07 23:47:04] Shideravan: Engraçado que eu sou de uma geração de devs que a acompanhava uma galera parecia odiar galera reportando bugs ou pedindo features
+[2026-12-07 23:47:33] Shideravan: Mas hoje em dia é o contrário, muito do esforço nos projetos está justamente em encontrar os bugs e fazer bons reports, detalhados
+[2026-12-07 23:48:23] Shideravan: Para quem está vibecodando, é só jogar esses reports para o Claude e dizer "se vira" kkkkkkkkkkk
+[2026-12-07 23:49:20] Shideravan: Geralmente eu já mando a lista de bugs no início de um novo ciclo quando os limites resetam, para ele resolver antes de focar no cronograma de implementação do plano estabelecido
+[2026-12-07 23:49:48] Shideravan: É meu ritual
+[2026-12-07 23:50:09] Shideravan: Aí depois que ele termina a cota, é o momento que eu faço a revisão manual
+[2026-12-07 23:50:44] Shideravan: Que já gera material para o próximo ciclo pós-reset
+[2026-12-07 23:51:06] Shideravan: Eu não tenho ideia de como os outros "vibecoders" fazem, mas é um ritual que tem funcionado muito bem
+[2026-12-07 23:51:37] Shideravan: Que nem interrompe o modelo quando ele está desenvolvendo, nem gera uma bola de neve em bugs não tratados
+[2026-12-07 23:52:33] Shideravan: Minha metodologia de programação que garantia maior performance evitando coisa quebrada, se adaptou bem desenvolvendo em conjunto com a IA
+[2026-12-07 23:53:18] Shideravan: O projeto vai se construindo em bases sólidas e tem permitido escalonamento depois
+[2026-12-07 23:54:38] Shideravan: Foi o que aconteceu no projeto do J2ME. Era para ter sido um projeto só para portar um jogo que nunca foi emulado bem, mas gerou uma base tão sólida que já está suportando 37 jogos únicos em quase 700 variações jar, uma parada bem massiva para um projeto do tipo hahaha
+[2026-12-07 23:55:24] Shideravan: Com uma plataforma de modding/substituição de assets tão simplificada, que literalmente é possível fazer mods em coisa de segundos
+[2026-12-07 23:56:21] Shideravan: É tão legal ver jogos inicialmente tão limitados, ganhando superpoderes hahaha
+[2026-12-07 23:57:14] Shideravan: Nem vou falar muito que eu me empolgo kkkkkkk
