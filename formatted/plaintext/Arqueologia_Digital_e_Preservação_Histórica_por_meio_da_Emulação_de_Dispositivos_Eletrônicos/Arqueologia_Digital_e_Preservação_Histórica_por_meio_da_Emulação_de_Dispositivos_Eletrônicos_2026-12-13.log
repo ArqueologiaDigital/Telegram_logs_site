@@ -1,0 +1,7 @@
+[2026-12-13 17:53:17] L.: emulador de 286 usando microcódigo! https://oldbytes.space/@gloriouscow/117770820137524000
+[2026-12-13 22:44:21] RicBit: uia aí sim
+[2026-12-13 22:52:11] Jecel Assumpcao Jr: Uma cursiosidade que sempre tive sobre o 286: quando estava escrevendo um sistema operacional para o modo protegido em [phone number] eu descobri que o processador se perdia se eu pulava para o deslocamento 0 de um segmento. Contornei isso colocando um pequeno "header" em cada segmento de modo que o código nunca começava no 0.  Como não tinha nenhuma outra máquina para testar eu nunca soube se era um defeito geral do 286 ou se só aquele processador específico tinha o problema
+[2026-12-13 23:21:49] L.: eu ainda não curto vibe coding mas passei o fim de semana usando o modo IA do Google mesmo pra fazer um compilador de python que gera wasm (e deixa você importar componentes wasm pra fazer coisa nativa). empolguei e mandei botar umas coisas legais, tipo monomorfização de funções, inferência de tipo, valores usando nan boxing e um gczinho básico, parte dos builtins feitos em python mesmo, dentre inúmeras outras coisas. o negócio já suporta tipo uns 90% de um python 3 razoavelmente recente.
+
+o foda é me sentir completamente vazia depois de ter feito isso. além dos problemas éticos, ambientais e políticos, eu gosto da "pain of creation".
+[2026-12-13 23:23:20] L.: pode ser bug no stepping dele. a intel só aprendeu que microcodigo atualizavel era uma boa ideia depois daquele bug da fpu nos pentium p54
