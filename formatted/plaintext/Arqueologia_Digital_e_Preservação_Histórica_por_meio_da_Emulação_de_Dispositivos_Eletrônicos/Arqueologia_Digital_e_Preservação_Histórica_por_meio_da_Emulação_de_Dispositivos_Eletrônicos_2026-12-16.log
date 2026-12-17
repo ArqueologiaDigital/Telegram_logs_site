@@ -1,0 +1,46 @@
+[2026-12-16 10:33:23] Lord Spy: Tem esse ponto também. Mesmo para um projeto simples era necessário algum conhecimento. Agora, qualquer dizinfilliz acerebrado consegue se passar por um de nós pros que são ignorantes na área... desvalorizando a percepção geral do nosso valor. E embora o nosso valor real na área não tenha sido efetivamente reduzido, temos que dispender esforço extra para combater desinformações ou falsas crenças que acabam surgindo por conta desses...
+[2026-12-16 10:40:03] Lord Spy: Exato.. e é nesse contexto que a IA vai mais impactar. Os educadores estão há séculos usando a mesma comprovada metodologia, com alguns se aventurando bem com o uso da tecnologia. Mas ainda assim a tecnologia era um facilitador para a metodologia. Com IA agora a coisa mudou de forma brusca para todos, principalmente pq quem aprende geralmente tende a buscar atalhos... e os atalhos foram de um encurtamento de distância, ainda transmitindo aprendizado, para um teleporte direto... em que o aprendiz só tem o resultado e não há nenhuma aplicação de processo. O problema está em como garantir que o aprendizado realmente ocorra.
+[2026-12-16 15:28:12] L.: Depois de vários anos, eis aqui o mistério dos livros do Pense Bem. Não é um LFSR, é um LCG. E o negócio usa parte do código como tabela mesmo, como eu suspeitava!
+Aqui tá uma versão em JS do LCG do Pense Bem, já atualizada no simulador:
+
+getAnswerForQuestion(bookCode, questionNumber) {
+  const section = Math.floor((questionNumber - 1) / 30) + 1;
+  const multiplier = 2 * (questionNumber > 30 * section - 15 ? section + 1 : section) - 1;
+  const remainder = (multiplier * ((questionNumber + Math.floor(bookCode / 10)) % 100)) % 100 % 16;
+
+  return "CDDBAADCBDAADCBB"[remainder];
+},
+[2026-12-16 15:30:24] L.: O simulador já foi atualizado, inclusive: https://tia.mat.br/pense-bem/
+
+Eu aproveitei também para limpar várias coisas, tipo usar WebAudio ao invés de gerar WAV na mão, as rotinas de pontuação, dentre outras coisas.
+[2026-12-16 15:31:32] L.: Tem até o modo de teste do Pense Bem que é ativado pressionando teclas específicas enquanto liga. No simulador é apertar LIGA com Shift apertado ou apertar e segurar LIGA. :)
+
+Nesse modo, depois que terminar de testar o display, ele mostra o scancode das teclas: apertar qualquer tecla que não a DESLIGA mostra o número dela.
+[2026-12-16 19:06:42] Pablo Vasques Bravo-Villalba: @fsanches , parabéns e muitas felicidades! Que este seja um ano ainda mais produtivo e gratificante para quem curte a arqueologia digital e a preservação por meio da emulação! Para você, muita paz e saúde, e um abração! 👏🏽👏🏽👏🏽🥳🎊🎈🎁👏🏽👏🏽👏🏽
+[2026-12-16 19:11:24] Shideravan: @fsanches Feliz aniversário! 🎉🥳🎂
+
+Que este dia especial seja repleto de alegria, risadas, abraços apertados e momentos inesquecíveis ao lado de quem você ama! 💖✨ Desejo que este novo ciclo venha carregado de muita saúde, paz, conquistas incríveis e sonhos realizados! 🚀🌟🍀
+
+Aproveite muito o seu dia, celebre cada instante e que a felicidade seja constante na sua vida! 🥂🎈🎁🎊
+
+* AI disclosure: birthday message assisted by Google Gemini 4 Hydrogen.
+[2026-12-16 19:17:36] Shideravan: Sacanagem... Não podia perder a piada kkkk
+
+Mas sério, que seja um dia com muitas alegrias e que sua vida seja cheia de realizações!
+[2026-12-16 19:24:15] Toy: felicidades @fsanches ! muita paz e saúde! 🎁🎉🎁🎈🎂🥳
+[2026-12-16 19:36:34] RicBit: Happy birthday !
+[2026-12-16 19:53:45] Robson França: Eita, parabéns @fsanches !!!
+[2026-12-16 20:12:23] Felipe "Juca" Sanches: Valeu gente! Happy Hacking! :-D
+[2026-12-16 20:24:09] Hugo (Agaelebê): 🖖 Feliz aniversário, vida longa e próspera!
+[2026-12-16 22:14:16] Ismael Carvalho: Feliz aniversário @fsanches , muitos anos de vida, paz e saúde!
+[2026-12-16 23:14:43] Luciana Marques: Feliz aniversário @fsanches !!!
+[2026-12-16 23:23:45] RicBit: algumas respostas aparecem mais que outras então? esse gerador não parece uniforme para mim
+[2026-12-16 23:24:55] L.: parece ser o caso, sim. a tectoy inclusive fez vários livros que repetiam o mesmo número de livros de atividade do livro que vinha com o brinquedo, então a repetição não era mesmo um problema.
+[2026-12-16 23:25:50] RicBit: sem simular, eu chuto que B aparece menos que os outros
+[2026-12-16 23:26:04] L.: tem inclusive alguns livros, se me lembro bem, com respostas erradas ou coisas que são até difíceis de responder (por exemplo, em um deles tem formas geométricas e você precisa dizer qual é; em uma das questões tem um quadrado e você precisa dizer se é quadrado ou retângulo ou outras duas formas. aí é foda.)
+[2026-12-16 23:26:32] RicBit: deixa simular perai
+[2026-12-16 23:27:00] L.: ahan, dá pra fazer uma planilha com todas as 150 questões pra bookcode 001 até o máximo que fizer sentido
+[2026-12-16 23:28:49] RicBit: 50% de chance e eu chutei errado haha
+[2026-12-16 23:30:09] RicBit: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43191.jpg
+[2026-12-16 23:30:18] RicBit: é o C que aparece menos
+[2026-12-16 23:32:13] RicBit: o cara que projetou esse LCG não leu o taocp vol. 2
