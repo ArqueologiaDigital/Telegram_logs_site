@@ -1,0 +1,40 @@
+[2026-12-20 12:48:18] Leão de Chácara: [message deleted on 2026-12-20 12:53 by Leão de Chácara]
+[2026-12-20 12:53:21] Leão de Chácara: [message deleted on 2026-12-20 12:53 by Leão de Chácara]
+[2026-12-20 13:56:43] Felipe "Juca" Sanches: Chamam perjorativamente quem faz isso de "meat proxy"... :-P
+[2026-12-20 14:15:40] Leonardo Roman: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43215.jpg
+[2026-12-20 14:15:40] Leonardo Roman: Para completar a história do Pense Bem, fiz um port para MSX e Spectrum do simulador. Podem baixar em: https://github.com/lrrosa/PenseBem/releases
+[2026-12-20 14:55:44] RicBit: o display ficou massa
+[2026-12-20 15:48:28] Felipe "Juca" Sanches: wow! Fantástico!
+[2026-12-20 16:05:29] L.: o legal é que a arquitetura ficou similar à do simulador. :)
+[2026-12-20 16:06:31] L.: (quando a gente fez originalmente a ideia era eventualmente fazer algo similar mesmo!)
+[2026-12-20 16:07:35] Felipe "Juca" Sanches: Uma sugestão: No disassembly comentado, todas as variaveis se chamam VAR_xx onde xx é o endereço. Seria bom pedir pros agentes de IA atribuirem nomes melhores para todas essas variáveis, para deixar o código mais legível.
+[2026-12-20 16:10:09] Felipe "Juca" Sanches: Outra sugestão: Tentar consertar o preenchimento vermelho dos botões PAUSA e DÓ.
+
+E, se possível, adicionar mais uma linha de pixels vermelhos na parte debaixo em todos os botões daquela fileira, pois do jeito que está eu vejo o texto branco encostando na borda inferior dos botões.
+[2026-12-20 16:52:06] Shideravan: Parece termo de cyberpunk
+[2026-12-20 16:53:08] Felipe "Juca" Sanches: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43223.jpg
+[2026-12-20 17:01:21] Shideravan: Quase isso, mas eu revisei o texto antes de mandar lá e creio que eles também, porque não tinha nada incorreto ou que não fizesse sentido kkkkkkkk
+[2026-12-20 17:02:53] Shideravan: Eu não gosto muito dessa nova era de "vibecoding", mas nesse caso, como era o Claude que estava programando e foi a IA, o melhor jeito era usar o próprio Claude para fazer o relatório
+[2026-12-20 17:03:18] Shideravan: Deu certo, mas eu não vou mentir que é uma parada que me deixa incomodado
+[2026-12-20 17:03:47] Shideravan: Odeio ficar na posição de "meat proxy", não é meu estilo kkkkk
+[2026-12-20 17:04:51] Shideravan: Mas como esse é um projeto feito com esse objetivo mesmo (de experimentar com IA) pelo menos tá sendo instrutivo kkkk
+[2026-12-20 17:08:00] Shideravan: Aliás, o 2 eu não faria nem como teste, simplesmente porque não confio na LLM por questão de segurança mesmo. Eu estive conversando com gente que trabalha na parte de engenharia de segurança do Docker e nem com o sistema todo num container eu confio mais da IA não sair. Se nem eles representando a empresa em eventos não garantem segurança, como eu como usuário do docker vou ficar tranquilo? kkkkk
+Uma skill que você colocar num projeto pode fazer ela escapar do container...
+[2026-12-20 17:21:59] Pablo Vasques Bravo-Villalba: Os botões dessa linha estão com 18x16 pixels de tamanho e apenas 6 pixels de margem entre eles. Na metade de cima dos botões isso não é problema, mas na metade de baixo a palavra "PAUSA" não tem como escrever e manter o fundo da tecla vermelho. Inclusive o problema no botão DÓ é causado pelo botão PAUSA
+[2026-12-20 17:22:11] Pablo Vasques Bravo-Villalba: Mas colocar uma linha vermelha na parte de baixo de cada botão seria trivial
+[2026-12-20 17:28:14] Pablo Vasques Bravo-Villalba: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43232.jpg
+[2026-12-20 17:28:14] Pablo Vasques Bravo-Villalba: Aqui dá pra ver o grid
+[2026-12-20 17:28:38] Pablo Vasques Bravo-Villalba: Agora, eu procuraria deixar os botões ABCD um pouco mais simétricos
+[2026-12-20 17:34:03] Pablo Vasques Bravo-Villalba: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43234.jpg
+[2026-12-20 17:34:03] Pablo Vasques Bravo-Villalba: Assim
+[2026-12-20 17:36:26] Shideravan: Eu gostei muito do efeito de dithering nos segmentos não ligados
+[2026-12-20 19:47:19] Pablo Vasques Bravo-Villalba: Isso ficou legal mesmo
+[2026-12-20 20:13:17] Leonardo Roman: Agradeço as sugestões de todos!
+[2026-12-20 20:40:47] Ismael Carvalho: não sei se é tanto o assunto, mas eu tenho usado a IA como pair de estudo e tem sido uma experiência bem maneira
+[2026-12-20 20:41:06] Ismael Carvalho: eu sempre tenho com quem falar e trocar ideia
+[2026-12-20 20:41:35] Ismael Carvalho: e eu tenho umas regras próprias para essa faixa de estudo, eu acabo discutindo muito com ela os testes e os comportamentos do que tô tentando aprender
+[2026-12-20 20:41:50] Ismael Carvalho: depois eu meto marcha sozinho
+[2026-12-20 20:42:25] Ismael Carvalho: não é particularmente produtivo, dado que não é tanto o objetivo mas tenho me divertido bastante fazendo isso
+[2026-12-20 21:53:15] Alexandre Villares: 34 shout-outs for the hackers, translators, preservationists and COOL STUFF that kept emulation vibrant in 2026
+https://readonlymemo.com/2026-emulation-roundup-shoutouts/
+[2026-12-20 22:08:46] Shideravan: Tem a ver sim, que é a gente ver as vantagens e desvantagens dessa nova realidade das IAs e nos adaptarmos a ela
