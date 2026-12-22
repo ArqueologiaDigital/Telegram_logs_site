@@ -15,3 +15,48 @@ https://www.mamedev.org/?p=566
 [2026-12-21 00:48:58] Shideravan: Mas eu gosto que nesse statement eles reconhecem que estão aprendendo como lidar também e isso é bastante positivo por si só (os dinossauros do MAME tem essa fama ruim de serem em geral um pouco arrogantes)
 [2026-12-21 00:51:56] Shideravan: E eu ri com o disclosure, que parece fazer a referência cyberpunk que a gente tava comentando mais cedo kkkkkkk
 [2026-12-21 01:42:13] RicBit: They're made out of meat !
+[2026-12-21 09:03:17] Felipe "Juca" Sanches: [message deleted on 2026-12-21 09:03 by Felipe "Juca" Sanches]
+[2026-12-21 09:03:48] Felipe "Juca" Sanches: document: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43257-access_virus_a_demo_song_in_mame.mp4
+[2026-12-21 09:04:00] Felipe "Juca" Sanches: Access Virus A emulado no MAME tocando a música de demonstração que vem instalada na memória. Usando um core de DSP otimizado por meio de DRC (dynamic re-compilation).
+
+72 commits escritos pelo Claude Code. Vai levar tempra pra eu entender tudo.
+[2026-12-21 09:04:35] Felipe "Juca" Sanches: O código está aqui: https://github.com/felipesanches/mame/tree/acvirus-dsp-speed
+[2026-12-21 09:05:52] Felipe "Juca" Sanches: document: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43260-teaching-a-synthesizer-to-keep-time.pdf
+[2026-12-21 09:05:52] Felipe "Juca" Sanches: Pra poder estudar, pedi pro Claude gerar um livro-didático sobre o tema ;-)
+[2026-12-21 09:07:00] Felipe "Juca" Sanches: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43261.jpg
+[2026-12-21 13:57:38] Shideravan: Arbee está trabalhando na emulação de PS2 e GameCube para o MAME 0.291
+[2026-12-21 13:58:00] Shideravan: Eu fiquei impressionado com a qualidade da emulação e a velocidade com que isso está rolando
+[2026-12-21 13:59:51] Shideravan: Há pouco tempo atrás eu me questionava se hardwares do nível de PS2 para frente seriam algum dia emulados no MAME ou se demorariam sei lá, uns 30+ anos para isso, visto a demora que NAOMI/Dreamcast demoraram para serem suportados
+[2026-12-21 14:00:15] Shideravan: https://www.youtube.com/watch?v=FN3_osTw5OY
+[2026-12-21 14:00:26] Shideravan: https://www.youtube.com/watch?v=N3jRrj29T-M
+[2026-12-21 14:00:38] Shideravan: https://www.youtube.com/watch?v=lKINFbAALbA
+[2026-12-21 14:01:35] Shideravan: Eu sigo sendo um crítico de vibe coding, mas é inegável o progresso que ferramentas de LLM têm trazido ao MAME
+[2026-12-21 14:03:15] Shideravan: A emulação de PowerPC chegou num nível muito satisfatório para possibilitar emulação em 100% da velocidade no MAME (o que óbvio, já possibilita emulação de Wii em breve também)
+[2026-12-21 14:05:59] Shideravan: O PS2 não tem essa velocidade toda ainda (os vídeos foram gravados com -aviwrite)
+Mas ainda assim, bastante impressionante com a velocidade com que estes sistema foram suportados
+[2026-12-21 14:10:33] L.: emuladores específicos de ps2 e ps3 são impressionantes. outro dia mesmo eu tava jogando guitar hero do ps3 no meu PC. :)
+[2026-12-21 14:15:26] Shideravan: Sim, o PS3 em específico tem um hardware muito complexo
+[2026-12-21 14:20:11] Jecel Assumpcao Jr: É complicado de programar, mas relativamente simples de emular
+[2026-12-21 14:29:53] Shideravan: O PS3 não é não, acho que você tá confundindo rs
+[2026-12-21 14:31:06] Shideravan: A arquitetura Cell é bem complexa ainda mais por causa dos diversos SPUs e garantir a sincronização entre os núcleos
+[2026-12-21 14:31:12] Jecel Assumpcao Jr: o processador CELL é muito mais símples que o PowerPC, só que você tem que simular 8 deles contra 1 PowerPC. Ele é de 128 bits mas isso não complica
+[2026-12-21 14:31:33] Jecel Assumpcao Jr: eu quis dizer 8 SPUs
+[2026-12-21 14:31:59] Shideravan: Cara, garantir a sincronização disso tudo é extremamente complexo
+[2026-12-21 14:32:09] Shideravan: Vai por mim, não é nada fácil não rs
+[2026-12-21 14:32:11] Jecel Assumpcao Jr: Eu estudei esta arquitetura em detalhes quando estava sendo desenvolvida
+[2026-12-21 14:33:13] Shideravan: Ele é complexo a ponto de jogos exclusivos de PS3 como o Metal Gear Solid 4 demorarem anos para aparecerem em coletâneas
+[2026-12-21 14:33:32] Jecel Assumpcao Jr: Mas isso é complexidade de programação
+[2026-12-21 14:34:00] Jecel Assumpcao Jr: Você tem que ficar prograqmando os DMAs para copiar entre a memória e os SPUs e entre os SPUs em si
+[2026-12-21 14:35:40] Jecel Assumpcao Jr: Veja o GA144 do Chuck Moore. É quase trivial de simular. Mas programar já outra história
+[2026-12-21 14:36:14] Jecel Assumpcao Jr: O próprio Chuck gastou 6 meses para fazer uns retângulos aparecerem num monitor VGA
+[2026-12-21 14:36:40] Shideravan: Eu acompanhei o desenvolvimento do RPCS3
+
+Concordo que a ISA de uma SPU isolada é mais simples que um PowerPC completo. Mas simplicidade da ISA ≠ facilidade de emulação. No PS3 real, o hardware removeu coerência de cache e empurrou tudo para DMAs explícitos e mailboxes e emular múltiplos fluxos in-order com timing determinístico e sincronização fina em cima de um SO moderno (Windows/Linux) é justamente o que destrói a performance e causa race conditions e softlocks. Soma isso ao RSX, memória dividida (XDR/GDDR3) e jogos usando SPU para pós-processamento gráfico: por isso levou mais de uma década para o RPCS3 ficar maduro.
+[2026-12-21 14:41:26] Shideravan: Falando no MAME, que prioriza precisão e sincronização determinística, um gargalo ferrado é sempre na sincronização e o dia que o PS3 for emulado no MAME eu vou achar quase um milagre rs
+[2026-12-21 14:42:26] Shideravan: Se até o RPCS3, cheio de recompilação pesada e paralelismo, sofre para domar o Cell + SPUs + DMAs + RSX, imagina o MAME? 😱
+[2026-12-21 14:44:38] Shideravan: Sobre o GA144 eu nem comento que ai já foge do meu conhecimento, mas posso imaginar a complexidade
+[2026-12-21 14:45:47] Jecel Assumpcao Jr: Talvez você tenha razão. Tem muitos outros sistemas que vou querer emular antes de chegar ao PS3 então ainda vai demorar muito para eu ver com detalhes os problemas que você mencionou
+[2026-12-21 14:46:09] Shideravan: Sim sim, acho que esse é o melhor caminho mesmo. PS3 é o tipo de coisa que vai levantando complexidade e vai te deixando travado quando estiver trabalhando nele. Se tiver outras coisas que você tenha vontade de fazer também, acho que é uma boa ideia fazer elas primeiro 😊
+[2026-12-21 14:49:35] Shideravan: O bom é que o PS3 como console é meio único nesse sentido. Os sistemas que vêm depois dele são bem menos "alienígenas" em termos de arquitetura.
+[2026-12-21 17:27:23] Shideravan: Que massa! Eu também ando jogando bastante GH ultimamente, porque estou levando uns projetinhos com GH
+[2026-12-21 17:27:46] Shideravan: GH é sucesso para jogar com os amigos
