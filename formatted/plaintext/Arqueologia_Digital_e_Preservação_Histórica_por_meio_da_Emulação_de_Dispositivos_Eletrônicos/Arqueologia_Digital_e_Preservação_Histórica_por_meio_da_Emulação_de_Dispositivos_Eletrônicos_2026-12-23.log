@@ -1,0 +1,260 @@
+[2026-12-23 12:34:42] Shideravan: Estou implementando novos cores (drivers) no ares
+[2026-12-23 12:45:37] Shideravan: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43310.jpg
+[2026-12-23 12:45:37] Shideravan: Atari 5200
+[2026-12-23 12:46:18] Shideravan: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43311.jpg
+[2026-12-23 12:46:18] Shideravan: Casio PV-1000
+[2026-12-23 12:49:05] Shideravan: @fsanches eu já falava de implementar o PV-1000 no ares desde aquela live que fizemos juntos, há uns 5 anos atrás
+[2026-12-23 12:49:22] Shideravan: Você pode ver como minha vida tem sido corrida para eu estar conseguindo implementar só agora
+[2026-12-23 12:53:19] Shideravan: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43314.jpg
+[2026-12-23 13:27:16] Shideravan: Agora querem ver o tipo de coisa que sempre me desmotiva contribuir para a comunidade de emulação?
+[2026-12-23 13:27:37] Shideravan: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43316.jpg
+[2026-12-23 13:28:15] Shideravan: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43317.jpg
+[2026-12-23 13:28:32] Shideravan: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43318.jpg
+[2026-12-23 13:29:35] Shideravan: Quanta fadiga a gente evita não contribuindo em nada...
+[2026-12-23 13:30:50] Shideravan: Sinceramente, esse tipo de comentário me desmotiva de abrir PR
+[2026-12-23 13:31:23] Shideravan: A gente faz por hobby, não estamos ganhando nada para desenvolver e ainda ter que aguentar esses comentários é f*
+[2026-12-23 14:11:42] Leonardo Roman: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43322.jpg
+[2026-12-23 14:11:42] Leonardo Roman: Esse aí daqui a pouco vai se mudar pra uma caverna
+[2026-12-23 14:26:00] L.: Eu na real tô assim também. Usei pra aprender se precisar procurar um emprego e ter local de fala mas não quero usar pra nada, não. O que eu fiz com IA não vou nem publicar.
+[2026-12-23 14:26:51] L.: (teve uma exceção recentemente mas é isso aí. por enquanto os contras da IA tão pesando mais que os a favor na minha balança.)
+[2026-12-23 14:28:44] Shideravan: Eu não estou querendo publicar mais nada
+[2026-12-23 14:30:08] Shideravan: Estou até repensando sobre open-source ultimamente porque anda complicado lidar com a comunidade
+[2026-12-23 14:31:28] Shideravan: Fazer projetos só localmente ou compartilhando com amigos ou coisas em que eu ao menos seja pago
+[2026-12-23 14:31:58] Shideravan: Fazer coisas por hobby e ter que aguentar comentários como esse aí não quero mais
+[2026-12-23 14:35:46] Shideravan: Para mim também. Mas ainda não sei o que pode ser feito para revertermos o mundo para o qual estamos indo, com tudo com ia
+[2026-12-23 14:37:33] Shideravan: Acho que por isso ando tão cansado do trabalho, de tudo 😢
+[2026-12-23 14:50:20] Felipe "Juca" Sanches: https://www.youtube.com/watch?v=H1f-0waj2BI
+[2026-12-23 14:52:11] Tataizinha: tem uma coisa que tem me incomodado mais do que inteligência artificial que é a burrice natural das pessoas
+[2026-12-23 14:52:48] Tataizinha: não tem como defender hostilidade contra pessoas que estejam contribuindo de boa vontade em qualquer projeto
+[2026-12-23 14:54:29] Shideravan: Esse é o motivo que me fez desanimar de contribuir com o mame, mas tem me feito repensar contribuir em qualquer coisa ultimamente
+[2026-12-23 15:08:27] L.: ah, depende. já viu a quantidade de texto que uma IA vomita em PRs e mensagens de commit? até mesmo em projeto que diz: "não aceitamos contribuições feitas por IA"? em projetos que tem poucas pessoas que tem tempo de revisar patch, e recebem um volume grande de coisas? é complicado demais.  um lado acha que tá ajudando, mas não considera as regras de outro (sempre acha um jeito de passar por cima dela), nem o tempo da pessoa que tá revisando.
+[2026-12-23 15:09:07] L.: projeto open source é tanto sobre as pessoas e a comunidade quanto sobre o software em si. IA resolve bastante a parte do software mas não resolve as pessoas nem a comunidade.
+[2026-12-23 15:10:54] Shideravan: Por isso eu não acho mais que tudo deveria ser open-source
+[2026-12-23 15:11:20] L.: ah, sei lá. eu gosto de coisa open source. aprendi demais com elas.
+[2026-12-23 15:11:48] L.: eu devo muita coisa à software open source.
+[2026-12-23 15:12:00] Shideravan: Mas não dá para exigir que todo mundo tenha estrutura psicológica de lidar com comunidade tóxica se não quiser
+[2026-12-23 15:12:26] L.: ah, mas aí são outros 500 né?
+[2026-12-23 15:12:32] Shideravan: Por isso eu passei a entender que nem tudo precise mais ser open-source
+[2026-12-23 15:12:40] L.: eu uso linux mas não contribuí pro kernel por que sei que a comunidade é zoada.
+[2026-12-23 15:13:01] L.: mas eu gosto de usar linux e acho bom que seja open source.
+[2026-12-23 15:13:08] Shideravan: Sim isso sim
+[2026-12-23 15:13:45] Shideravan: Mas eu já fui aqueles caras que defendiam com unhas e dentes o modelo open-source e hoje em dia tenho repensado isso
+[2026-12-23 15:14:17] Shideravan: Passei a enxergar que muitas vezes não cabe
+[2026-12-23 15:15:04] L.: https://www.youtube.com/watch?v=OUcY0FQnvK0
+[2026-12-23 15:15:36] Shideravan: Por exemplo, se eu quiser fazer meus emuladores de PV1000 e distribuir gratuitamente num site pessoal para quem quiser só baixar e jogar, sem abrir um Github para isso, sem abrir o código para cagarem regra... Eu não tenho que lidar com comunidade
+[2026-12-23 15:15:39] L.: eu tenho repensado até a ideia de gostar de tecnologia na real.
+[2026-12-23 15:16:16] Shideravan: Quem quiser só jogar ainda vai ter o trabalho. Mas a alternativa a isso seria eu simplesmente não publicar
+[2026-12-23 15:17:19] Shideravan: Porque eu não quero o Joãozinho que nunca publicou uma linha de código na vida cagando regras do jeito que eu programo ou deixo de programar em um trabalho feito 100% por hobby
+[2026-12-23 15:17:55] Shideravan: Da tecnologia em si não, mas eu definitivamente penso em sumir da internet
+[2026-12-23 15:18:34] L.: ah, sei lá. é foda. eu não sei o que vai ser das gerações que não aprenderam a desenvolver coisas do jeito difícil.
+[2026-12-23 15:18:42] Shideravan: Eu ainda consigo enxergar a IA como ferramenta, apesar dos inúmeros problemas que me frustram no dia a dia
+[2026-12-23 15:19:05] Shideravan: Mas as pessoas na equação são a parte difícil
+[2026-12-23 15:19:22] L.: e o que elas vão fazer quando se depararem com algo que a IA fez — que pode ser certo 99% das vezes mas dependendo do que for, os 1% que sobrarem podem ser até fatais. penso demais nisso, especialmente por que trabalhei em um esforço para certificar um software para uso crítico.
+[2026-12-23 15:20:07] Shideravan: Não tem problema de ter ia para me ajudar no trabalho. Agora esperarem que eu faça o trabalho de 40 pessoas porque elas acham que a ia deveria fazer o trabalho de 30 é um grande problema por exemplo
+[2026-12-23 15:20:42] Shideravan: As pessoas não te respeitarem pelo tempo que você dedica fazendo algo legal esperando contribuir com a comunidade que não é legal
+[2026-12-23 15:20:59] Shideravan: Eu não sei para você, mas para mim a parte técnica sempre foi a mais fácil
+[2026-12-23 15:21:16] Shideravan: Lidar com pessoas sempre é o mais difícil para mim
+[2026-12-23 15:21:29] Shideravan: Porque a parte técnica a gente aprende
+[2026-12-23 15:21:40] L.: depende muito do problema. alguns são mais fáceis, sim, especialmente por que eu geralmente escolho fazer coisas parecidas sempre, aí meio que faço muita coisa no automático.
+[2026-12-23 15:21:51] L.: mas quando é um domínio novo, aí eu dou umas penadas mesmo. :P
+[2026-12-23 15:22:27] Shideravan: Mas em hobby, essas penadas ainda são divertidas, porque estamos aprendendo algo
+[2026-12-23 15:22:54] Shideravan: Lidar com gente chata, a gente só se estressa e vive menos kkkkk
+[2026-12-23 15:33:30] Flávio Amieiro: O problema que eu vejo na maioria dos projetos em que acompanhei uma reação das pessoas a contribuições que não encaixam nas possibilidades do projeto é a assimetria na relação.
+
+Na maioria dos casos que eu vi (e não tô falando do MAME pq nao acompanho bem), uma pessoa chega, joga um troço novo (que atende o caso *dela*) no colo do projeto e ou vai embora ou repete o que o bot dela falou. 
+
+Do outro lado tá a pessoa que mantém o projeto, na maioria dos casos há anos e ganhando nada ou muito pouco, que tá recebendo uma avalanche de coisa que não consegue acompanhar e ainda tem que pensar em como aquilo encaixa no projeto, como afeta outras usuárias etc.
+[2026-12-23 15:34:03] Flávio Amieiro: O que pra uma é uma ajuda de boa vontade sem pretensões, pra outra pessoa é um esforço enorme, que antes era dividido com quem tá contribuindo.
+[2026-12-23 15:35:17] Flávio Amieiro: Ninguém deveria ser escroto com os outros, a princípio. Isso pra mim é óbvio. Agora, que eu consigo entender que muita gente que mantem projetos importantes tá muito estressada, eu consigo muito!
+[2026-12-23 15:36:07] Shideravan: O ponto é esse: ninguém tem o direito de ser escroto. E ser escroto não resolve o problema
+[2026-12-23 15:36:42] Shideravan: Não acho que esse tipo de comportamento tóxico se justifique de quaisquer formas
+[2026-12-23 15:37:28] Flávio Amieiro: Claro que não. Mas a gente tá falando de pessoas. Pessoas fazem o que não deviam quando tão estressadas, cansadas...
+Não tem justificativa, mas exigir que as pessoas não saiam do sério quando tão sofrendo com uma pressão bizarra que vem de fora tbm é irreal
+[2026-12-23 15:38:12] Flávio Amieiro: Achar que chegar num projeto em 2026 fazendo uma contribuição drive-by sem entender aquela comunidade é sem consequências eu acho no mínimo inocente.
+[2026-12-23 15:38:23] Flávio Amieiro: (de novo, não tô falando de nenhum caso específico)
+[2026-12-23 15:38:33] Shideravan: Eu exijo que se as pessoas estiverem saindo do sério por causa disso ou encontrem novos hobbies ou direcionem essa frustração para a origem dela
+[2026-12-23 15:39:07] Shideravan: Posso exigir sim, não trato ninguém mal por questões minhas, exijo ser tratado com respeito também
+[2026-12-23 15:39:20] Flávio Amieiro: Você pode exigir o que quiser pra você mesmo. Você vai se frustrar. As pessoas têm problemas em lidar com as coisas às vezes.
+Todo mundo deveria fazer terapia? Sim. Todo mundo faz? Não.
+[2026-12-23 15:39:39] Flávio Amieiro: Eu não acho maneiro não. Eu mesmo prefiro nem responder algumas pessoas em alguns casos.
+[2026-12-23 15:39:56] Flávio Amieiro: Mas não acho que é um troço que vem do nada também.
+[2026-12-23 15:40:48] Flávio Amieiro: E, assim, falar pra uma pessoa que mantém um projeto há anos sem ganhar nada além de stress com isso que se não gosta da realidade atual é melhor abandonar aquilo e ir embora não é muito legal também não...
+[2026-12-23 15:40:49] Shideravan: Se for no trabalho eu procuro meus direitos. Registro tudo e exijo meu respeito como trabalhador. 
+Agora em projeto de hobby vou aguentar merda? Não vou. 
+De agora em diante vai ser tudo código fechado...
+[2026-12-23 15:41:19] Flávio Amieiro: As pessoas criam relações com os próprios projetos e com as comunidades que existem em volta deles. Se isso muda repentinamente todo mundo vai sentir.
+[2026-12-23 15:42:01] Shideravan: Eu prefiro que se aquilo está estressando ela e fazendo mal, que procure outro hobby ao invés de espalhar frustração na internet. 
+
+Mas nesse caso nem era uma pessoa que contribui. Era um curioso falando merda
+[2026-12-23 15:42:01] Flávio Amieiro: É muito ruim que algumas pessoas tenham como reação ser escrotas com quem tá chegando de boa vontade. Mas é uma coisa que infelizmente acontece. Idealmente não aconteceria, mas acontece.
+[2026-12-23 15:42:24] Flávio Amieiro: E você tem que lembrar que nem todo mundo que chega, chega de boa vontade não.
+[2026-12-23 15:42:38] Shideravan: Não deveria acontecer e se depender de mim desse tipo de comportamento não vai ser validado
+[2026-12-23 15:43:11] Shideravan: Mas aí tem que ser escroto com quem faz merda, não com os outros
+[2026-12-23 15:43:26] Flávio Amieiro: E eu prefiro que a temperatura ambiente da minha cidade seja de 22 graus e não os 40 que tá fazendo agora. Mas tem coisa do mundo que a gente não controla.
+[2026-12-23 15:43:35] Shideravan: Os justos não deveriam pagar pelas atitudes dos injustos
+[2026-12-23 15:43:51] Flávio Amieiro: Eu já disse que eu concordo. Só tô dizendo que achar que não vai acontecer é pedir pra se frustrar.
+[2026-12-23 15:43:58] Flávio Amieiro: São pessoas. Pessoas têm problemas!
+[2026-12-23 15:44:08] Shideravan: Mas se a gente pode escolher não se frustrar eu prefiro sim hahaha
+[2026-12-23 15:44:38] Shideravan: Eu não posso mudar os outros, mas posso escolher não agir com normalidade frente a absurdos
+[2026-12-23 15:44:57] Flávio Amieiro: Eu não gosto disso. E eu acho que a gente tem sim que apontar esses problemas quando eles acontecem. Só que pra ajudar a resolver, tem que entender de onde vem.
+[2026-12-23 15:46:21] Shideravan: Sim, eu entendo a origem do problema que é uma coisa que todos nós estamos passando que é a frustração com a IA.
+
+Mas não vou sair chutando cachorro na rua, os bichinhos não tem culpa nisso, hahaha
+[2026-12-23 15:46:59] Flávio Amieiro: E, de novo, olhar se a gente não tá olhando pra problemas só de um lado da relação.
+Uma contribuição pra um projeto de software livre é (e sempre foi!!) sobre uma relação entre pessoas.
+Cada comunidade tem suas regras escritas e não escritas. Ignorar isso também é zoado. E é o que eu vejo em vários casos recentes.
+[2026-12-23 15:48:37] Shideravan: A maior regra não escrita em qualquer relação humana é o respeito. É básico e não custa nada. Na dúvida, respeito sempre
+[2026-12-23 15:49:10] Flávio Amieiro: Não é só a frustração com IA. É muito a frustração com as pessoas. Que querem jogar um monte de trabalho pra mantenedores e acham que eles não tão fazendo mais que a obrigação.
+
+E eu sei que às vezes isso vai resvalar em gente que não tem nada a ver com a história e que tava contribuindo feliz de participar. Mas não é o caso de todo mundo, e às vezes é difícil mesmo distinguir uma coisa da outra.
+
+A comunicação é truncada, gato escaldado tem medo de água fria, as pessoas tão cansadas...
+[2026-12-23 15:49:29] Flávio Amieiro: Só quem se sai bem nessa história é a NASDAQ
+[2026-12-23 15:49:52] Shideravan: Eu estou cansado também, por isso escolhi não mais fazer contribuições em projetos open-source
+[2026-12-23 15:50:08] Shideravan: Pelo menos não de graça
+[2026-12-23 15:50:22] Shideravan: Se me pagarem, aí podem cagar regra
+[2026-12-23 15:50:45] Flávio Amieiro: O que é seu direito, de boa. Mas não é a solução pra todo mundo...
+[2026-12-23 15:50:51] Flávio Amieiro: E tá tudo bem
+[2026-12-23 15:52:25] Shideravan: Sim sim, exatamente. Estou falando sobre como eu resolvi lidar com isso e sobre eu estar pensando que é bom que nem tudo seja necessariamente open-source, para quem não quiser lidar com isso mais tenha o caminho de continuar fazendo suas coisas por hobby
+[2026-12-23 15:52:58] Shideravan: Não que o open-source tenha deixando de continuar importante
+[2026-12-23 15:53:53] Shideravan: Eu contribui a vida inteira em p projetos open-source
+[2026-12-23 15:54:17] Shideravan: E em muitos projetos de graça, só pelo desejo de fazer ideias boas prosperarem
+[2026-12-23 15:54:50] Flávio Amieiro: Isso sempre foi uma possibilidade, né? Software livre é a exceção. 
+Você sempre pode fazer suas coisas e não publicar, ou publicar sem licenciar.
+
+Software livre pra muita gente (e pra mim) sempre foi sobre muito mais que só fazer um software, e é por isso que esses problemas surgem. Se fosse só sobre o software não teria essas questões.
+[2026-12-23 15:54:54] Shideravan: Mas nem aquilo de "fazer para aprender" tem valido mais, porque até nosso conhecimento técnico tem sido cada vez mais relativizado
+[2026-12-23 15:55:14] Shideravan: Sim, para mim também
+[2026-12-23 15:56:56] Shideravan: Tanto não é sobre software que eu também acho que quem revisa não é obrigado a revistar "n projetos por mês".
+
+A revisão é só um gargalo de um processo que se acelerou e que a comunidade vai precisar definir novas formas melhores de tratar isso
+[2026-12-23 15:57:10] Shideravan: A gente tem discutido sobre como o mame tem feito
+[2026-12-23 15:57:21] Shideravan: A gente discute soluções para o problema
+[2026-12-23 15:58:02] Shideravan: Essa semana, o projeto definiu novas regras para contribuição que eu torço que ajudem no gargalo, mas certamente não serão suficientes
+[2026-12-23 16:03:23] Shideravan: Em compensação, nunca houve quanto progresso. Toda mudança sempre exige transformações no ciclo. 
+
+Você se lembra que há uns anos atrás nem git existia, que doideira? Kkkkkk
+
+Mas o git acelerou a parte das revisões, agora temos uma nova ferramenta que bem utilizada acelera outra etapa.
+
+E assim se segue na tecnologia, novas ferramentas sempre surgindo (e eu não sei vocês, mas eu escolhi essa área justamente pelo dinamismo e evolução constante)
+[2026-12-23 16:06:00] Shideravan: O único motivo de eu estar usando o Claude em alguns projetos de hobby ultimamente não é pelo "amor" que tenho na ferramenta. Sou só eu fazendo algo que sempre fiz: utilizar projetos de hobby para aprender mais. 
+
+E vou seguir fazendo isso, porque um hobby nós fazemos ou porque aquilo é prazeroso ou porque permite aprendermos coisas sem a pressão de um ambiente profissional
+[2026-12-23 17:15:42] Tataizinha: acho que isso foge numa questão importante: quem mantém um projeto open-source espera que pessoas possam contribuir e por uma regra importante de relações humanas, nada dá o direito de sair atacando outra pessoa, ainda mais que se prontificou a ajudar a construir algo que ela queria que outras pessoas ajudarem mesmo, por qualquer motivo que seja. Crie a regra e diga: "só aceito com tal regra"
+[2026-12-23 17:16:33] L.: mas a regra existe geralmente (no caso dos meus projetos por exemplo). mas ela é ignorada.
+[2026-12-23 17:16:37] Tataizinha: fora isso, penso que se a pessoa não tem educação para lidar com outras pessoas, não tome para si a responsabilidade de manter um projeto
+[2026-12-23 17:16:47] L.: é uma situação delicada.
+[2026-12-23 17:17:43] Tataizinha: então só avise a regra para a pessoa e não saia desrespeitando os outros por aí, não dá para passar a mão na cabeça para esse tipo de atitude, ainda mais se você souber o que já aconteceu com a pessoa que criou o ares
+[2026-12-23 17:18:04] L.: ué, mas eu não desrespeitei ninguém
+[2026-12-23 17:18:09] Tataizinha: Isso é um desrespeito até mesmo com o criador do projeto
+[2026-12-23 17:18:16] Tataizinha: Não estou falando de você
+[2026-12-23 17:18:34] L.: cê acabou de dizer pra não sair desrespeitando os outros, ué
+[2026-12-23 17:19:26] Tataizinha: O sujeito oculto é a pessoa que estiver mantendo um determinado projeto rs
+[2026-12-23 17:19:50] Tataizinha: Não é algo pessoal, desculpe se deu essa impressão
+[2026-12-23 17:19:54] L.: beleza.
+[2026-12-23 17:20:11] Tataizinha: Disse "quem estiver mantendo o projeto tem que ter isso em mente"
+[2026-12-23 17:21:15] Tataizinha: É uma dica geral, mas que no contexto do ares tendo o histórico que tem fica mais forte
+[2026-12-23 17:21:43] L.: https://infosec.exchange/@radareorg/117837477326467227 👁️
+[2026-12-23 17:22:15] Tataizinha: Sim, relações humanas são sempre complicadas, né?
+[2026-12-23 17:23:08] L.: é complicado mas é mais importante que qualquer outra coisa né? às vezes a humanidade parece esquecer disso
+[2026-12-23 17:23:09] Tataizinha: Esse grupo é legal, gosto de todo mundo aqui ♥️
+[2026-12-23 17:23:32] Tataizinha: Queria que a internet fosse legal como esse grupo hahaha
+[2026-12-23 17:24:12] Tataizinha: Exatamente!
+[2026-12-23 17:25:21] Shideravan: Concordo com todos vocês e podemos resumir tudo numa frase: "Mais importante que o código em si, são as pessoas por trás dele"
+[2026-12-23 17:25:52] Shideravan: Se a gente "desumanizar" isso, aí sim, já teremos sido trocados pelas máquinas hahaha
+[2026-12-23 17:27:09] Shideravan: Enquanto houver o respeito, a colaboração, o aprendizado, a parte boa da vida em comunidade, não terá tecnologia que será capaz de nos substituir completamente
+[2026-12-23 17:29:20] Shideravan: [message deleted on 2026-12-23 17:31 by Shideravan]
+[2026-12-23 17:56:58] Pablo Vasques Bravo-Villalba: Que pnc esse maluco
+[2026-12-23 17:58:27] Pablo Vasques Bravo-Villalba: O cara esperneando igual uma adolescente possuída por um capeta aleatório e você sendo um lorde
+[2026-12-23 18:49:25] Ismael Carvalho: cara dessa discussão toda, eu acho que como qualquer comunidade, muita coisa é definido por uma moderação
+[2026-12-23 18:49:39] Ismael Carvalho: ter gente que trata mal as outras é mais uma parada de moderação mesmo
+[2026-12-23 18:49:52] Ismael Carvalho: até por que em um trampo acho bem difícil alguém tratar a outra assim
+[2026-12-23 18:49:56] Ismael Carvalho: justamente por que dá ruim
+[2026-12-23 18:50:25] Ismael Carvalho: acho que o open source é muito foda
+[2026-12-23 18:50:33] Ismael Carvalho: não é uma opinião que eu vou mudar independente do que ocorrer
+[2026-12-23 18:50:55] Felipe "Juca" Sanches: "De agora em diante vai ser tudo código fechado..."  <== Entendo a sua frustração, mas acho que não é esse o caminho.
+[2026-12-23 18:51:11] Ismael Carvalho: também concordo que tem sido uma avalanche de revisões que tem sido barril pra todo mundo
+[2026-12-23 18:51:20] Ismael Carvalho: na real em todo ambiente de desenvolvimento isso tem sido um problema grande
+[2026-12-23 18:51:52] Ismael Carvalho: no open source é pior ainda mas inclusive acho que isso faz parte de mudanças que já eram necessárias
+[2026-12-23 18:52:03] Ismael Carvalho: eu tive poucas contribuições open source
+[2026-12-23 18:52:14] Ismael Carvalho: mas já vi muita coisa bizarra na forma de tratar as pessoas
+[2026-12-23 18:52:17] Ismael Carvalho: mesmo antes da IA
+[2026-12-23 18:52:30] Ismael Carvalho: a IA potencializa, muita coisa boa e coisas ruins que se tinha antes
+[2026-12-23 18:53:01] Ismael Carvalho: se eu fosse chutar tecnicamente eu acho que a curadoria dos PR's também vai ser uma forma de contribuição
+[2026-12-23 18:53:34] Ismael Carvalho: e sobre manter tudo fechado, eu realmente acho que não é por aí mesmo não, o open source democratizou muita coisa
+[2026-12-23 18:53:47] Ismael Carvalho: não só o acesso ao software
+[2026-12-23 18:53:55] Shideravan: Open source é maravilhoso mesmo
+[2026-12-23 18:54:01] Ismael Carvalho: mas todas as outras partes dado que software é um exercicio social
+[2026-12-23 18:54:19] Ismael Carvalho: e vai ser algo diferente dependendo de quem olha(o dev que faz, o investidor, o founder)
+[2026-12-23 18:54:20] Shideravan: Mas a minha questão é que eu não tenho estrutura psicológica para lidar com "a comunidade"
+[2026-12-23 18:54:26] Felipe "Juca" Sanches: No caso do Cuavas no MAME não foi exatamente um problema diretamente ligado à IA, pois ele já era escroto com colaboradores há muitos anos atrás. Tem coisas de 10 anos! Ele e outros também.
+[2026-12-23 18:54:33] Ismael Carvalho: respeito isso man
+[2026-12-23 18:54:42] Ismael Carvalho: de verdade
+[2026-12-23 18:54:46] Ismael Carvalho: não acho que você deveria lidar
+[2026-12-23 18:54:57] Ismael Carvalho: contribua da forma que se sentir confortável
+[2026-12-23 18:55:28] Shideravan: Eu gosto de desenvolver as coisas, não quero deixar de desenvolver coisas por hobby por causa de gente escrota
+[2026-12-23 18:55:38] Ismael Carvalho: se você sentir que pode contribuir fazendo a parada e disponibilizando pra a galera que quer contribuir onde você deseja
+[2026-12-23 18:55:42] Ismael Carvalho: é uma opção por exemplo
+[2026-12-23 18:56:13] Ismael Carvalho: eu mesmo, muito do que eu gosto de contribuir é impulsionar uma galera mais nova na área
+[2026-12-23 18:56:13] Shideravan: Isso já é uma opção que seria melhor para mim
+[2026-12-23 18:56:19] Ismael Carvalho: e fazer com que eles tirem a roda da lama
+[2026-12-23 18:56:43] Ismael Carvalho: não vou ser lembrado por isso, mas eu gosto bastante de fazer isso
+[2026-12-23 18:57:15] Ismael Carvalho: atualmente eu realmente engatei em tentar me envolver mais com o open source até por algumas paradas que vi o @fsanches fazer tecnicamente
+[2026-12-23 18:57:29] Shideravan: Eu nunca contribui esperando fama também. Aliás, nem gosto, quanto mais "desconhecido" eu for, melhor hahaha
+[2026-12-23 18:57:29] Ismael Carvalho: mas muito por que tô confortável em fazer isso
+[2026-12-23 18:58:15] Ismael Carvalho: do pouco que te conheço sei que tu tem muito pra contribuir, o @fsanches mesmo tem feito muito material sobre as paradas que ele emula e eu acho esse um bom caminho
+[2026-12-23 18:58:53] Ismael Carvalho: por que dá pra distribuir com uma galera e deixar a galera fazer as contribuições também, ou entender as que são feitas
+[2026-12-23 18:59:14] Ismael Carvalho: sei lá tem bastante coisa, apesar de que eu ainda acho que vale a pena contribuir diretamente
+[2026-12-23 18:59:27] Shideravan: Sim, eu já parei de contribuir com o mame fazem muitos anos, bem antes dos LLM por isso hahaha
+[2026-12-23 18:59:41] Felipe "Juca" Sanches: É importante lembrar que o movimento do software livre tem como objetivo eliminar a violência que é o software proprietário. Então, por mais que eu entenda que há uma crise no convívio em comunidade, acredito que optar por retomar a prática de distribuir software proprietário não é uma solução.
+[2026-12-23 19:00:05] Shideravan: Na verdade, ultimamente eu tenho me sentido motivado a voltar a fazer coisas no mame não por causa do pessoal lá, mas por vocês
+[2026-12-23 19:00:50] Shideravan: Eu tava animado de fazer aquele projeto de engenharia reversa nos brick games porque é massa a gente ir fazendo junto, compartilhando as experiências
+[2026-12-23 19:01:07] Ismael Carvalho: ainda dá pra fazer isso hein
+[2026-12-23 19:01:15] Ismael Carvalho: eu tô meio parado por que tô estudando
+[2026-12-23 19:01:20] Shideravan: Mas veja a "preguiça" que me dá só de pensar em discutir com o pessoal lá
+[2026-12-23 19:01:38] Ismael Carvalho: tenho feito meu próprio emulador e estudado do meu jeito aqui
+[2026-12-23 19:01:38] Felipe "Juca" Sanches: Pronto! Agora estamos falando. Ismael e Shideravan, dêem as mãos e retomem os brick games no MAME!
+[2026-12-23 19:01:45] Ismael Carvalho: mas pretendo voltar ao brick game
+[2026-12-23 19:01:50] Ismael Carvalho: principalmente por que o reset não funciona ainda
+[2026-12-23 19:01:55] Ismael Carvalho: e eu tô derrotado nesse cabrunco
+[2026-12-23 19:02:03] Shideravan: Eu talvez faça ainda, mas acho que eu vou pedir para o @fsanches publicar no mame no meu lugar kkkkk
+[2026-12-23 19:02:04] Ismael Carvalho: se quiser eu lido com os bullshits da galera de lá
+[2026-12-23 19:02:11] Ismael Carvalho: de verdade me incomoda zero
+[2026-12-23 19:02:34] Ismael Carvalho: da ultima vez que tomei um salve lá na real eu só achei engraçado
+[2026-12-23 19:02:51] Shideravan: Eu queria conseguir me incomodar menos
+[2026-12-23 19:03:06] Shideravan: Mas na real me afeta muito ainda
+[2026-12-23 19:03:23] Felipe "Juca" Sanches: tá pra sair uma versão nova do MAME essa semana (ou talvez no Ano Novo). Estou ansioso pra ver se a dinâmica vai mudar nos pull requests imediatamente após o release
+[2026-12-23 19:03:33] Shideravan: Achei que ia ser hoje
+[2026-12-23 19:03:44] Shideravan: É a última quarta do mês, não é?
+[2026-12-23 19:03:45] Felipe "Juca" Sanches: eu não ser quando vai ser
+[2026-12-23 19:04:05] Ismael Carvalho: pior que eu também tô bem ansioso, eu tô vendo como as comunidades tem se comportado quanto a PR's nesse tempo de IA
+[2026-12-23 19:04:24] Shideravan: Eles sempre tentam deixar para a última quarta-feira do mês e eles fizeram o freeze
+[2026-12-23 19:04:24] Ismael Carvalho: como o mame é bem "fechado" eu tô interessado em como eles vão querer lidar com isso
+[2026-12-23 19:04:38] Shideravan: Mas... Esse lançamento foge muito a regra kkkkk
+[2026-12-23 19:04:51] Shideravan: Tem quantos meses sem release? Kkkkk
+[2026-12-23 19:04:56] Shideravan: Mas eu estou animado
+[2026-12-23 19:05:00] Shideravan: Muito progresso
+[2026-12-23 19:05:52] Felipe "Juca" Sanches: photo: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43512.jpg
+[2026-12-23 19:05:52] Felipe "Juca" Sanches: Mas isso aqui me faz crer que não será hoje, não...
+
+https://github.com/mamedev/build
+[2026-12-23 19:06:24] Felipe "Juca" Sanches: veja que o último commit nesse repo de preparação do build é de 5 meses atrás...
+[2026-12-23 19:06:48] Shideravan: 30 de dezembro cai numa quarta? Acho que vai ser lá
+[2026-12-23 19:07:01] Felipe "Juca" Sanches: a não ser que ele esteja trabalhando completamente offline...
+[2026-12-23 19:07:31] Shideravan: Não julgo, até eu estou querendo ficar completamente offline kkkkk
+[2026-12-23 19:08:02] Felipe "Juca" Sanches: 5 meses, eu acho
+[2026-12-23 19:08:10] Felipe "Juca" Sanches: quase 6, se bobear
+[2026-12-23 19:08:16] Shideravan: Um recorde! Kkkkkk
+[2026-12-23 19:08:40] Shideravan: Eu gostei da nota que eles soltaram
+[2026-12-23 19:10:48] Shideravan: Eu tava com medo deles soltarem uma nota atacando a comunidade, mas eles foram mais para "estamos aprendendo juntos o processo e mesmo tendo um progresso fantástico, tem coisas que todos nós precisamos ir adaptando à nova realidade"
+[2026-12-23 19:11:27] Shideravan: Eu acho um caminho mais saudável assim, estabelecer regras bem claras
+[2026-12-23 19:11:48] Shideravan: Ir ajustando no decorrer do processo
+[2026-12-23 19:12:24] Shideravan: Vai ser o melhor lançamento do mame em anos
+[2026-12-23 19:12:47] Shideravan: Talvez o melhor da história em termos de progresso
+[2026-12-23 19:14:26] Shideravan: E eu gosto da ideia de democratizar contribuições, acho que isso é um ponto positivo da ia.
+
+O ponto negativo óbvio é que pessoas que não têm o mesmo hábito que contribuir em projetos open source tendem a fazer coisas erradas, como jogar ia slop o que atrapalha
+[2026-12-23 19:15:00] Shideravan: Mas quero acreditar que as pessoas tendem a melhorar as contribuições delas, se houverem regras bem definidas
+[2026-12-23 20:45:55] Shideravan: [message deleted on 2026-12-23 20:57 by Shideravan]
+[2026-12-23 20:51:30] Shideravan: [message deleted on 2026-12-23 20:57 by Shideravan]
