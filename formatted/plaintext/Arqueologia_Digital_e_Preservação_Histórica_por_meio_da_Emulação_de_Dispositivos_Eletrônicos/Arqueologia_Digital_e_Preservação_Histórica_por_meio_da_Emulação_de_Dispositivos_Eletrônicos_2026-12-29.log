@@ -1,0 +1,53 @@
+[2026-12-29 04:10:25] 🆨: just someone that saw the llvm tlcs900 toolchain and decided todrop by and say hi. how's it going?
+
+@fsanches
+[2026-12-29 04:13:14] 🆨: I make homebrew toolchain for portable electronic devices made by a certain company, and wanted to expand the support to older models which uses toshiba soc built around the tlcs900/h1 processor
+[2026-12-29 07:53:38] Felipe "Juca" Sanches: hey there!
+
+The only handheld I am aware of that uses tlcs900 is neogeo pocket. Is that what you're looking for?
+
+I remember that I was originally guessing that, sooner or later, one of the potential side-effects of my work on this toolchain would be to result in something useful for the neogeo pocket homebrew dev community
+[2026-12-29 07:55:00] Felipe "Juca" Sanches: At the moment my work is extremely focused on Technics keyboards that use those CPUs, but I am glad if it can also be useful for others
+[2026-12-29 15:03:49] Felipe "Juca" Sanches: https://vxtwitter.com/OneBitOnePixel/status/2137530500176805906
+[2026-12-29 15:04:10] 🆨: no it's not neogeo pocket, and it's not a gaming handheld
+[2026-12-29 15:05:46] Felipe "Juca" Sanches: feel free to tell us all what it is then... (or tell me in private chat if you are not feeling ready to mention it in public)
+[2026-12-29 15:08:01] Felipe "Juca" Sanches: we usually have a pretty good guess when someone talks about "a certain company" in the context of emulation and/or homebrew...
+[2026-12-29 15:11:53] 🆨: that certain company is inventec besta, and I'm referring to their electronic dictionaries released between 2003 and 2008
+[2026-12-29 15:12:28] 🆨: later models all switched to arm and these are pretty well-studied at this point
+[2026-12-29 15:13:01] Felipe "Juca" Sanches: cool! I had never heard of them, but I will look them up
+[2026-12-29 15:14:19] 🆨: the tlcs900 version shares a lot of similarities (and I assume actual code) with the later arm version, but different enough to the point that you need separate efforts to draw the link between them manually
+[2026-12-29 15:16:18] 🆨: also besta ported a bunch of cybiko games to the tlcs900 platform exclusively, and they never rereleased them for arm
+[2026-12-29 15:17:14] 🆨: and yes in case you're wondering besta is also the one who manufactured the cybiko handheld, possibly co-designed it together with the cybiko company as well
+[2026-12-29 15:23:46] Felipe "Juca" Sanches: do you also work on emulation? Or just toolchain development?
+[2026-12-29 15:34:00] 🆨: I wrote bad emulators with unicorn. haven't done much in terms of emulation yet but I did want to eventually also emulate these devices, because so far it looks like I'm still the only one who actually cares about these and if anyone would leave a mark in the pretty much empty scene that would be me
+[2026-12-29 15:34:41] Felipe "Juca" Sanches: you should consider contributing to MAME
+[2026-12-29 15:35:14] Felipe "Juca" Sanches: If you like the idea, I can offer some help
+[2026-12-29 15:35:52] 🆨: yes, but also that means I might need to also write a dynarec for arm because those arm-based devices run at insane speed (in terms of odd vintage computers)
+[2026-12-29 15:36:17] Felipe "Juca" Sanches: I like the idea of having more TLCS900 devices in MAME, because it makes the emulation more robust by having more examples of devices that use those CPUs
+[2026-12-29 15:36:41] Felipe "Juca" Sanches: MAME has DRC features as well
+[2026-12-29 15:36:47] 🆨: and for tlcs it should be doable, once I figured out how to do it
+[2026-12-29 15:39:58] 🆨: also I'm prototyping a dynarec in private with llm
+so far it runs simple arm7tdmi code chunks but I plan to expand it to cover arm926ej-s and a subset of arm1176jzf-s as well, then I can reuse the same infra to do tlcs900
+[2026-12-29 15:40:29] 🆨: or the tlcs part can come earlier
+[2026-12-29 15:41:00] 🆨: it's a separate thing not related with mame
+[2026-12-29 15:41:50] Felipe "Juca" Sanches: the fun thing about MAME is that we can reuse CPU cores that were already developed for the emulation of other devices from our codebase. So we dont need to rewrite everything from scratch
+[2026-12-29 15:42:26] Felipe "Juca" Sanches: we can focus our efforts in writing only what is missing (or fixing what is broken or incomplete)
+[2026-12-29 16:02:07] Felipe "Juca" Sanches: Caramba!
+Meu nome aparece 67 vezes no esboço das Release Notes do MAME 0.290 que está prestes a ser lançado! 
+
+https://github.com/mamedev/build/blob/88bc9b2d045e721e1d328c6e300a646be665ef5f/whatsnew/whatsnew_0290.txt
+[2026-12-29 16:27:13] Felipe "Juca" Sanches: "R. Belmont" aparece 447 vezes hahaha
+[2026-12-29 19:47:19] L.: @fsanches https://www.youtube.com/watch?v=45yz18LLhf8
+[2026-12-29 19:47:47] L.: E o claudinho, aparece quantas? :P
+[2026-12-29 19:59:10] Guilherme Ranoya: Estou montando um engine de jogo 2D para a Web para meus alunos usarem para prototipar jogos... acabei fazendo uma versão hackeavel do Asteroids do fliperama com direito a rastro do tubo de fósforo e tudo mais.
+
+https://astr2dengine.vercel.app/superasteroids.html
+
+Se estiverem estressados, coloquem 9 tiros por vez e curtam a brincadeira. É melhor que plástico bolha para desestressar.
+[2026-12-29 20:21:32] L.: https://oldbytes.space/@gloriouscow/117871852186071599
+[2026-12-29 20:21:55] L.: A thread inteira é legal, mas: https://oldbytes.space/@gloriouscow/117871855288489172
+[2026-12-29 20:22:41] L.: tem mais, incluindo essa galera https://oldbytes.space/@gloriouscow/117871926189231144
+[2026-12-29 23:40:53] Pablo Vasques Bravo-Villalba: Ficou maneiro demais
+[2026-12-29 23:58:09] Felipe "Juca" Sanches: Hey, folks! We've been working tonight on these devices and now we have a sketch of emulation drivers for them on MAME ;-) https://github.com/felipesanches/mame/commits/inventec-besta/
+[2026-12-29 23:58:33] Felipe "Juca" Sanches: video: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43594-cd700-session.mp4
+[2026-12-29 23:58:34] Felipe "Juca" Sanches: video: https://raw.githubusercontent.com/ArqueologiaDigital/Telegram_logs_media/main/2026/2026-12/43595-cd628pro-session.mp4
