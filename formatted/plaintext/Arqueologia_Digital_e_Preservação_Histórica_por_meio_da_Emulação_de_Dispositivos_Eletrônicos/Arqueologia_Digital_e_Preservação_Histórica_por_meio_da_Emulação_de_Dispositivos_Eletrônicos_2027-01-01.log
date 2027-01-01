@@ -1,0 +1,18 @@
+[2027-01-01 00:55:08] Shideravan: Quem apostou que o MAME 0.290 não sairia esse ano, faturou kkkkkkkkkkkkkkk
+[2027-01-01 00:55:18] Shideravan: Feliz ano novo galera!!!
+[2027-01-01 00:55:35] Shideravan: 🍾
+[2027-01-01 05:26:27] Ismael Carvalho: Descobri que existe uma flag na rom do pikorin55 onde se ativado aparece o titulo tetris55 no inicio e se estiver desativado não aparece, eu tava procurando por que o mano do mame tinha evitado implementar o reset e acabei caindo nisso pq o claude apontou isso como algo estranho
+[2027-01-01 05:32:41] Ismael Carvalho: o produto original da gametech era o tetrin55 porém quando deu problema com a empresa que tinha o direito do tetris no japão eles mudaram o nome para pikorin 55
+[2027-01-01 05:34:33] Ismael Carvalho: document: (not yet published)
+[2027-01-01 05:34:33] Ismael Carvalho: A notícia da treta
+[2027-01-01 05:35:08] Ismael Carvalho: como eu não sei japonês vou acreditar que está traduzido corretamente
+[2027-01-01 05:35:46] Ismael Carvalho: aí nas minhas pesquisas achei na wikipedia japonesa que o pikorin55 é o tetrin55 só que sem o título tetrin55, o que bateria com essa flag aí
+[2027-01-01 05:36:58] Ismael Carvalho: de novo o claude me ajudando na tradução
+[2027-01-01 05:38:23] Ismael Carvalho: https://q.hatena.ne.jp/1236822171
+aqui esse cara aposta que o motivo de terem mudado e seguirem mudando
+[2027-01-01 05:38:56] Ismael Carvalho: o link da wikipedia japonesa: https://ja.wikipedia.org/wiki/%E3%83%86%E3%83%88%E3%83%AA%E3%83%B355
+[2027-01-01 05:40:59] Ismael Carvalho: se tudo isso estiver certo, a emulação do azya no brickgame emu para o pikorin55(Keychain 55 in 1) precisaria desativar o PP2 para não apresentar o título, só que como não tenho o dispositivo na mão só ele poderia me confirmar isso, caso o pikorin55 dele estivesse ligando antes dele fazer o decap
+[2027-01-01 05:42:00] Ismael Carvalho: inclusive achei um vídeo de um cara mostrando o pikorin55 dele e em momento nenhum aparece o título inicial
+https://www.youtube.com/watch?v=lsLQZkq1EFM
+[2027-01-01 05:43:28] Ismael Carvalho: daí seria uma coisa pra eu melhorar lá no pikorin55 no mame
+[2027-01-01 05:46:22] Ismael Carvalho: eu não consegui nenhum vídeo de alguém usando o tetrin55 só uma imagem dele lacrado
